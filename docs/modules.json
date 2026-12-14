@@ -1,0 +1,228 @@
+[
+  {
+    "id": "dialogue",
+    "title": "Dialogue engine",
+    "summary": "Interpret a visitor turn, retrieve evidence and propose a response.",
+    "entry": "app/fast_agent/engine.py",
+    "paths": [
+      "app/fast_agent/engine.py",
+      "app/fast_agent/controls.py",
+      "app/fast_agent/context.py",
+      "app/fast_agent/prompts.py",
+      "app/fast_agent/model.py",
+      "app/fast_agent/parts.py"
+    ],
+    "doc": "docs/modules/dialogue.md",
+    "tests": [
+      "app/tests/test_answer_quality.py",
+      "app/tests/test_dialogue_controls.py",
+      "app/tests/test_reference_binding.py"
+    ]
+  },
+  {
+    "id": "knowledge",
+    "title": "Knowledge and retrieval",
+    "summary": "Turn reviewed Markdown into citable evidence for the current question.",
+    "entry": "app/fast_agent/knowledge.py",
+    "paths": [
+      "app/fast_agent/corpus.py",
+      "app/fast_agent/knowledge.py",
+      "app/fast_agent/retrieval.py",
+      "app/tools/text_worker.py",
+      "shared_audio/visitor_assistant/models.py",
+      "scripts/kb.py",
+      "app/knowledge/",
+      "app/contacts.yaml",
+      "examples/knowledge/"
+    ],
+    "doc": "docs/modules/knowledge.md"
+  },
+  {
+    "id": "consultation",
+    "title": "Supervisor consultation",
+    "summary": "Bind the visitor question, recipient, consent and delivery state.",
+    "entry": "app/fast_agent/consultation.py",
+    "paths": [
+      "app/fast_agent/consultation.py",
+      "app/fast_agent/state.py",
+      "app/audio_agent/controller.py"
+    ],
+    "doc": "docs/modules/consultation.md"
+  },
+  {
+    "id": "audio",
+    "title": "Speech and audio",
+    "summary": "Capture speech, transcribe, synthesize and track what was played.",
+    "entry": "app/audio_agent/controller.py",
+    "paths": [
+      "app/audio_agent",
+      "app/tools/audio_worker.py",
+      "shared_audio/audio",
+      "shared_audio/config",
+      "shared_audio/conversation",
+      "shared_audio/visitor_assistant/settings.py",
+      "native/supervisor_enrollment/audio_worker.py",
+      "native/visitor_assistant_demo/audio_",
+      "native/visitor_assistant_demo/physical_audio.py",
+      "native/visitor_assistant_demo/conversation_audio.py",
+      "native/visitor_assistant_demo/duplex_recovery.py",
+      "native/visitor_assistant_demo/turn_audio.py",
+      "native/visitor_assistant_demo/stationary.py"
+    ],
+    "doc": "docs/modules/audio.md",
+    "tests": [
+      "app/tests/test_audio_runtime.py"
+    ]
+  },
+  {
+    "id": "mission",
+    "title": "Robot mission",
+    "summary": "Coordinate encounters, conversation, supervisor visits and return to the visitor.",
+    "entry": "app/robot_main.py",
+    "paths": [
+      "app/robot_main.py",
+      "app/robot_agent/flow.py",
+      "app/robot_agent/presence.py",
+      "app/robot_agent/service.py",
+      "app/robot_agent/dialogue.py",
+      "native/visitor_assistant_demo/robot_flow.py",
+      "native/visitor_assistant_demo/robot_mission.py",
+      "native/visitor_assistant_demo/robot_dialogue.py"
+    ],
+    "doc": "docs/modules/mission.md",
+    "tests": [
+      "app/tests/test_robot_flow.py",
+      "app/tests/test_robot_delivery_context.py",
+      "app/tests/test_robot_bridge.py"
+    ]
+  },
+  {
+    "id": "gestures",
+    "title": "Gesture requests",
+    "summary": "Associate a palm or wave with a live body track before admitting a request.",
+    "entry": "native/visitor_assistant_demo/requests.py",
+    "paths": [
+      "app/vision_worker.py",
+      "native/visitor_assistant_demo/gesture_",
+      "native/visitor_assistant_demo/requests.py",
+      "native/visitor_assistant_demo/zed_parameters.py",
+      "native/visitor_assistant_demo/stationary_gesture_test.py"
+    ],
+    "doc": "docs/modules/gestures.md"
+  },
+  {
+    "id": "perception",
+    "title": "People and identity",
+    "summary": "Produce body/face embeddings and match compatible enrolled identities.",
+    "entry": "native/src/go1_navigation/scripts/embedding_worker.py",
+    "paths": [
+      "native/src/go1_navigation/scripts/embedding_",
+      "native/src/go1_navigation/scripts/gpu_embeddings.py",
+      "native/src/go1_navigation/scripts/trt_engine.py",
+      "native/src/go1_navigation/scripts/recognition_",
+      "native/src/go1_navigation/scripts/appearance_memory.py",
+      "native/src/go1_navigation/scripts/model_lifecycle.py",
+      "native/src/go1_navigation/scripts/realsense_source.py",
+      "native/src/go1_navigation/scripts/people_core.py",
+      "native/src/go1_navigation/scripts/capture_pose.py",
+      "native/tools/setup_people_gpu",
+      "native/tools/check_people_gpu.py"
+    ],
+    "doc": "docs/modules/perception.md"
+  },
+  {
+    "id": "enrollment",
+    "title": "Enrollment and roster",
+    "summary": "Associate a configured supervisor with an appearance record and run availability.",
+    "entry": "native/supervisor_enrollment/enroll.py",
+    "paths": [
+      "native/supervisor_enrollment",
+      "native/visitor_assistant_demo/roster.py",
+      "native/visitor_assistant_demo/cli.py",
+      "native/src/go1_navigation/scripts/people_directory.py",
+      "native/visitor_assistant_demo/settings.json"
+    ],
+    "doc": "docs/modules/enrollment.md"
+  },
+  {
+    "id": "navigation",
+    "title": "Navigation and following",
+    "summary": "Transform camera observations into bounded goals and controlled movement.",
+    "entry": "native/src/go1_navigation/scripts/people_mission.py",
+    "paths": [
+      "native/src/go1_navigation/scripts",
+      "native/src/go1_navigation/launch",
+      "native/src/go1_navigation/src/live_world.cpp"
+    ],
+    "doc": "docs/modules/navigation.md",
+    "tests": [
+      "native/tests/test_follower.py",
+      "native/tests/test_follow_routes.py",
+      "native/tests/test_frames.py"
+    ]
+  },
+  {
+    "id": "driver",
+    "title": "Driver and motion guards",
+    "summary": "Apply lease, freshness, telemetry and posture checks at the motor boundary.",
+    "entry": "native/src/go1_navigation/src/go1_driver.cpp",
+    "paths": [
+      "native/src/go1_navigation/src/go1_driver.cpp",
+      "native/src/go1_navigation/include",
+      "native/src/go1_navigation/scripts/lease_bridge.py",
+      "native/src/go1_navigation/scripts/runtime_link.py"
+    ],
+    "doc": "docs/modules/driver.md"
+  },
+  {
+    "id": "workers",
+    "title": "Launch and worker processes",
+    "summary": "Start the required environments and correlate worker requests with responses.",
+    "entry": "app/robot_agent/client.py",
+    "paths": [
+      "app/robot_agent/client.py",
+      "app/robot_worker.py",
+      "native/visitor_assistant_demo/resident_client.py",
+      "app/robot_console.ps1",
+      "app/robot_remote.sh",
+      "app/run.sh",
+      "native/go1_nav_service.py"
+    ],
+    "doc": "docs/modules/workers.md",
+    "tests": [
+      "native/tests/test_worker_shutdown.py"
+    ]
+  },
+  {
+    "id": "state",
+    "title": "State and diagnostics",
+    "summary": "Persist conversation delivery, identity records and per-run diagnostics.",
+    "entry": "native/visitor_assistant_demo/storage.py",
+    "paths": [
+      "native/visitor_assistant_demo/storage.py",
+      "native/visitor_assistant_demo/visitor_names.py",
+      "app/robot_agent/solo.py",
+      "app/fast_agent/logging.py",
+      "app/collect_robot.py",
+      "native/tools/collect_",
+      "native/tools/run_summary.py"
+    ],
+    "doc": "docs/modules/state.md"
+  },
+  {
+    "id": "setup",
+    "title": "Installation tooling",
+    "summary": "Stage source, prepare assets and verify the deployed environment.",
+    "entry": "scripts/setup.py",
+    "paths": [
+      "scripts",
+      "native/tools",
+      "app/integration_check.py",
+      "app/robot_check.py",
+      "app/cli.py",
+      "app/audio_cli.py",
+      "app/fast_agent/live_checks.py"
+    ],
+    "doc": "docs/modules/setup.md"
+  }
+]

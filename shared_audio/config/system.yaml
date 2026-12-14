@@ -1,0 +1,23 @@
+# Microphone capture and playback only. Motion settings live in native/config/.
+project:
+  runtime_dir: runtime
+  log_dir: logs
+audio:
+  capture_source: auto
+  playback_sink: auto
+  preferred_capture_keywords:
+  - EMEET OfficeCore M0 Plus
+  - EMEET
+  - USB
+  preferred_playback_keywords:
+  - EMEET OfficeCore M0 Plus
+  - EMEET
+  - USB
+  sample_rate: 16000
+  channels: 1
+  chunk_ms: 100
+  energy_threshold: 0.01
+  speech_start_chunks: 2
+  end_silence_seconds: 1.0
+  max_utterance_seconds: 15.0
+  preroll_seconds: 0.4

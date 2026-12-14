@@ -1,0 +1,876 @@
+{
+  "cases": [
+    {
+      "case": "CAA layers: explicit ask",
+      "user": "Can you ask that question from a supervisor?",
+      "interpreter": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "handoff_topic": "",
+        "reference": "PREVIOUS_REQUEST"
+      },
+      "context": {
+        "user": "You know the number of layers of it?",
+        "request_text": "You know the number of layers of it?",
+        "query": "You know the number of layers of it?",
+        "related_requests": [
+          "No, I mean CAA GMM architecture."
+        ],
+        "documents": [
+          "papers-caa-gmm"
+        ],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "anchor_documents": [
+          "papers-caa-gmm"
+        ],
+        "assistant": "The records do not specify that additional detail.",
+        "passages": []
+      },
+      "pending": null,
+      "contact": {
+        "person": "arash",
+        "document": "papers-caa-gmm"
+      }
+    },
+    {
+      "case": "Already queued: different approval wording",
+      "user": "Okay, go ahead then.",
+      "interpreter": {
+        "act": "SEND",
+        "content": "CONTACT",
+        "detail": false,
+        "handoff_topic": "",
+        "reference": "PREVIOUS_REQUEST"
+      },
+      "context": {
+        "user": "You know the number of layers of it?",
+        "request_text": "You know the number of layers of it?",
+        "query": "You know the number of layers of it?",
+        "related_requests": [
+          "No, I mean CAA GMM architecture."
+        ],
+        "documents": [
+          "papers-caa-gmm"
+        ],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "anchor_documents": [
+          "papers-caa-gmm"
+        ],
+        "assistant": "The records do not specify that additional detail.",
+        "passages": []
+      },
+      "pending": {
+        "id": "ee2d2f23ab",
+        "person": "arash",
+        "name": "Dr. Arash Raftari",
+        "question": "You know the number of layers of it?\nSubject: Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction\nEarlier visitor question: No, I mean CAA GMM architecture.\nVisitor follow-up: Can you ask that question from a supervisor?",
+        "question_context": {
+          "question": "You know the number of layers of it?",
+          "related_questions": [
+            "No, I mean CAA GMM architecture."
+          ],
+          "documents": [
+            "papers-caa-gmm"
+          ],
+          "subjects": [
+            "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction"
+          ],
+          "origin": "SAVED",
+          "previous_assistant_answer": "The records do not specify that additional detail."
+        },
+        "question_id": "SAVED",
+        "visitor_words": "Can you ask that question from a supervisor?",
+        "discussion": [],
+        "documents": [
+          "papers-caa-gmm"
+        ],
+        "evidence": [
+          {
+            "source_id": "S1",
+            "passage_id": "papers-caa-gmm:f4ca2483f802b3",
+            "document": "papers-caa-gmm",
+            "title": "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction",
+            "authority": [],
+            "origin": "HISTORY_HINT"
+          },
+          {
+            "source_id": "S2",
+            "passage_id": "papers-caa-gmm:522bc7f0e2a6e8",
+            "document": "papers-caa-gmm",
+            "title": "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction",
+            "authority": [],
+            "origin": "HISTORY_HINT"
+          },
+          {
+            "source_id": "S3",
+            "passage_id": "papers-caa-gmm:2fd82ac286f978",
+            "document": "papers-caa-gmm",
+            "title": "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction",
+            "authority": [],
+            "origin": "HISTORY_HINT"
+          }
+        ],
+        "status": "OFFERED",
+        "offer_text": "Would you like me to ask Dr. Arash Raftari about that and bring back their answer?",
+        "task_key": "15faebb3070bfc72951c5802b7a214174ccdda1ef45e0512ca9b47f127e3d393"
+      },
+      "contact": {
+        "person": "arash",
+        "document": "papers-caa-gmm"
+      }
+    },
+    {
+      "case": "CAA architecture: more details",
+      "user": "I want to know more details. Can you ask a supervisor?",
+      "interpreter": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "handoff_topic": "",
+        "reference": "PREVIOUS_REQUEST"
+      },
+      "context": {
+        "user": "I want to know the CAA GMM architecture.",
+        "request_text": "I want to know the CAA GMM architecture.",
+        "query": "I want to know the CAA GMM architecture.",
+        "related_requests": [],
+        "documents": [
+          "papers-caa-gmm"
+        ],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "anchor_documents": [
+          "papers-caa-gmm"
+        ],
+        "assistant": "The records do not specify that additional detail.",
+        "passages": []
+      },
+      "pending": null,
+      "contact": {
+        "person": "arash",
+        "document": "papers-caa-gmm"
+      }
+    },
+    {
+      "case": "CAA architecture: confirmation or queued acknowledgment",
+      "user": "Yes, that is the question. Please ask.",
+      "interpreter": {
+        "act": "SEND",
+        "content": "CONTACT",
+        "detail": false,
+        "handoff_topic": "CAA GMM architecture",
+        "reference": "PREVIOUS_REQUEST"
+      },
+      "context": {
+        "user": "I want to know the CAA GMM architecture.",
+        "request_text": "I want to know the CAA GMM architecture.",
+        "query": "I want to know the CAA GMM architecture.",
+        "related_requests": [],
+        "documents": [
+          "papers-caa-gmm"
+        ],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "anchor_documents": [
+          "papers-caa-gmm"
+        ],
+        "assistant": "The records do not specify that additional detail.",
+        "passages": []
+      },
+      "pending": {
+        "id": "36c92eb35a",
+        "person": "arash",
+        "name": "Dr. Arash Raftari",
+        "question": "I want to know the CAA GMM architecture.\nSubject: Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction\nVisitor follow-up: I want to know more details. Can you ask a supervisor?",
+        "question_context": {
+          "question": "I want to know the CAA GMM architecture.",
+          "related_questions": [],
+          "documents": [
+            "papers-caa-gmm"
+          ],
+          "subjects": [
+            "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction"
+          ],
+          "origin": "SAVED",
+          "previous_assistant_answer": "The records do not specify that additional detail."
+        },
+        "question_id": "SAVED",
+        "visitor_words": "I want to know more details. Can you ask a supervisor?",
+        "discussion": [],
+        "documents": [
+          "papers-caa-gmm"
+        ],
+        "evidence": [
+          {
+            "source_id": "S1",
+            "passage_id": "papers-caa-gmm:522bc7f0e2a6e8",
+            "document": "papers-caa-gmm",
+            "title": "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction",
+            "authority": [],
+            "origin": "EXPLICIT_CURRENT_SUBJECT"
+          },
+          {
+            "source_id": "S2",
+            "passage_id": "papers-caa-gmm:2fd82ac286f978",
+            "document": "papers-caa-gmm",
+            "title": "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction",
+            "authority": [],
+            "origin": "EXPLICIT_CURRENT_SUBJECT"
+          },
+          {
+            "source_id": "S3",
+            "passage_id": "papers-caa-gmm:f4ca2483f802b3",
+            "document": "papers-caa-gmm",
+            "title": "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction",
+            "authority": [],
+            "origin": "EXPLICIT_CURRENT_SUBJECT"
+          }
+        ],
+        "status": "OFFERED",
+        "offer_text": "Would you like me to ask Dr. Arash Raftari about that and bring back their answer?",
+        "task_key": "69c2a4c6e2c49a08746ebd0280ebf98dd5047f30993d8813030e665b23f7dfba"
+      },
+      "contact": {
+        "person": null,
+        "document": null
+      }
+    },
+    {
+      "case": "FS-COD: recommend human",
+      "user": "Can someone answer that question?",
+      "interpreter": {
+        "act": "RESPOND",
+        "content": "CONTACT",
+        "detail": false,
+        "handoff_topic": "",
+        "reference": "PREVIOUS_REQUEST"
+      },
+      "context": {
+        "user": "Do you know the number of layers it has?",
+        "request_text": "Do you know the number of layers it has?",
+        "query": "Do you know the number of layers it has?",
+        "related_requests": [
+          "Can you explain the FS-COD architecture?"
+        ],
+        "documents": [
+          "papers-fscod"
+        ],
+        "request_documents": [
+          "papers-fscod"
+        ],
+        "anchor_documents": [
+          "papers-fscod"
+        ],
+        "assistant": "The records do not specify that additional detail.",
+        "passages": []
+      },
+      "pending": null,
+      "contact": {
+        "person": "arash",
+        "document": "papers-fscod"
+      }
+    },
+    {
+      "case": "Accept the FS-COD offer",
+      "user": "Okay, do it then.",
+      "interpreter": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "handoff_topic": "",
+        "reference": "PREVIOUS_REQUEST"
+      },
+      "context": {
+        "user": "Do you know the number of layers it has?",
+        "request_text": "Do you know the number of layers it has?",
+        "query": "Do you know the number of layers it has?",
+        "related_requests": [
+          "Can you explain the FS-COD architecture?"
+        ],
+        "documents": [
+          "papers-fscod"
+        ],
+        "request_documents": [
+          "papers-fscod"
+        ],
+        "anchor_documents": [
+          "papers-fscod"
+        ],
+        "assistant": "The records do not specify that additional detail.",
+        "passages": []
+      },
+      "pending": {
+        "id": "dd4017fd23",
+        "person": "arash",
+        "name": "Dr. Arash Raftari",
+        "question": "Do you know the number of layers it has?\nSubject: Cooperative LIDAR Object Detection via Feature Sharing in Deep Networks\nEarlier visitor question: Can you explain the FS-COD architecture?\nVisitor follow-up: Can someone answer that question?",
+        "question_context": {
+          "question": "Do you know the number of layers it has?",
+          "related_questions": [
+            "Can you explain the FS-COD architecture?"
+          ],
+          "documents": [
+            "papers-fscod"
+          ],
+          "subjects": [
+            "Cooperative LIDAR Object Detection via Feature Sharing in Deep Networks"
+          ],
+          "origin": "SAVED",
+          "previous_assistant_answer": "The records do not specify that additional detail."
+        },
+        "question_id": "SAVED",
+        "visitor_words": "Can someone answer that question?",
+        "discussion": [],
+        "documents": [
+          "papers-fscod"
+        ],
+        "evidence": [
+          {
+            "source_id": "S1",
+            "passage_id": "papers-fscod:9dd4805f056bb0",
+            "document": "papers-fscod",
+            "title": "Cooperative LIDAR Object Detection via Feature Sharing in Deep Networks",
+            "authority": [],
+            "origin": "CURRENT_QUERY"
+          },
+          {
+            "source_id": "S2",
+            "passage_id": "papers-fscod:bf260458cf5f00",
+            "document": "papers-fscod",
+            "title": "Cooperative LIDAR Object Detection via Feature Sharing in Deep Networks",
+            "authority": [],
+            "origin": "HISTORY_HINT"
+          }
+        ],
+        "status": "OFFERED",
+        "offer_text": "Would you like me to ask Dr. Arash Raftari about that and bring back their answer?",
+        "task_key": "e804fddffb957ee123b11ce75c553c26f193c7c6a06f05e47a7439e548b8c43b"
+      },
+      "contact": {
+        "person": "arash",
+        "document": "papers-fscod"
+      }
+    },
+    {
+      "case": "Explicit new topic and person",
+      "user": "Ask Dr. Fallah about C-V2X Markov channel modeling.",
+      "interpreter": {
+        "act": "SEND",
+        "content": "CONTACT",
+        "detail": false,
+        "handoff_topic": "C-V2X Markov channel modeling",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "How many layers does CAA-GMM have?",
+        "request_text": "How many layers does CAA-GMM have?",
+        "query": "How many layers does CAA-GMM have?",
+        "related_requests": [],
+        "documents": [
+          "papers-caa-gmm"
+        ],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "anchor_documents": [
+          "papers-caa-gmm"
+        ],
+        "assistant": "The records do not specify that additional detail.",
+        "passages": []
+      },
+      "pending": null,
+      "contact": {
+        "person": "fallah",
+        "document": "papers-markov-links"
+      }
+    },
+    {
+      "case": "No earlier question",
+      "user": "Can you ask a supervisor?",
+      "interpreter": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "handoff_topic": "",
+        "reference": "NONE"
+      },
+      "context": null,
+      "pending": null,
+      "contact": {
+        "person": null,
+        "document": null
+      }
+    },
+    {
+      "case": "Person but no question",
+      "user": "Please ask Arash.",
+      "interpreter": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "handoff_topic": "",
+        "reference": "NONE"
+      },
+      "context": null,
+      "pending": null,
+      "contact": {
+        "person": null,
+        "document": null
+      }
+    },
+    {
+      "case": "No earlier question, different wording",
+      "user": "Could you check with someone for me?",
+      "interpreter": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "handoff_topic": "",
+        "reference": "NONE"
+      },
+      "context": null,
+      "pending": null,
+      "contact": {
+        "person": null,
+        "document": null
+      }
+    },
+    {
+      "case": "Fresh explicit question",
+      "user": "Ask Fallah about C-V2X Markov channel modeling.",
+      "interpreter": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "handoff_topic": "C-V2X Markov channel modeling",
+        "reference": "NONE"
+      },
+      "context": null,
+      "pending": null,
+      "contact": {
+        "person": "fallah",
+        "document": "papers-markov-links"
+      }
+    },
+    {
+      "case": "Cancel one question, keep visit",
+      "user": "Never mind, forget that question.",
+      "interpreter": {
+        "act": "DECLINE",
+        "content": "NONE",
+        "detail": false,
+        "handoff_topic": "",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "How many layers does CAA-GMM have?",
+        "request_text": "How many layers does CAA-GMM have?",
+        "query": "How many layers does CAA-GMM have?",
+        "related_requests": [],
+        "documents": [
+          "papers-caa-gmm"
+        ],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "anchor_documents": [
+          "papers-caa-gmm"
+        ],
+        "assistant": "The records do not specify that additional detail.",
+        "passages": []
+      },
+      "pending": null,
+      "contact": {
+        "person": null,
+        "document": null
+      }
+    },
+    {
+      "case": "Saved C-V2X question selects its expert",
+      "user": "Can you ask a supervisor about that?",
+      "interpreter": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "handoff_topic": "",
+        "reference": "PREVIOUS_REQUEST"
+      },
+      "context": {
+        "user": "Which parameters should I use for the C-V2X erasure-link model?",
+        "request_text": "Which parameters should I use for the C-V2X erasure-link model?",
+        "query": "Which parameters should I use for the C-V2X erasure-link model?",
+        "related_requests": [],
+        "documents": [
+          "papers-markov-links"
+        ],
+        "request_documents": [
+          "papers-markov-links"
+        ],
+        "anchor_documents": [
+          "papers-markov-links"
+        ],
+        "assistant": "The records do not specify that additional detail.",
+        "passages": []
+      },
+      "pending": null,
+      "contact": {
+        "person": "fallah",
+        "document": "papers-markov-links"
+      }
+    },
+    {
+      "case": "Named person with a saved question",
+      "user": "Please ask Arash.",
+      "interpreter": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "handoff_topic": "",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "How many layers does CAA-GMM have?",
+        "request_text": "How many layers does CAA-GMM have?",
+        "query": "How many layers does CAA-GMM have?",
+        "related_requests": [],
+        "documents": [
+          "papers-caa-gmm"
+        ],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "anchor_documents": [
+          "papers-caa-gmm"
+        ],
+        "assistant": "The records do not specify that additional detail.",
+        "passages": []
+      },
+      "pending": null,
+      "contact": {
+        "person": "arash",
+        "document": "papers-caa-gmm"
+      }
+    },
+    {
+      "case": "Named person: confirm exact question",
+      "user": "Yes, please ask him that.",
+      "interpreter": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "handoff_topic": "",
+        "reference": "PREVIOUS_REQUEST"
+      },
+      "context": {
+        "user": "How many layers does CAA-GMM have?",
+        "request_text": "How many layers does CAA-GMM have?",
+        "query": "How many layers does CAA-GMM have?",
+        "related_requests": [],
+        "documents": [
+          "papers-caa-gmm"
+        ],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "anchor_documents": [
+          "papers-caa-gmm"
+        ],
+        "assistant": "The records do not specify that additional detail.",
+        "passages": []
+      },
+      "pending": {
+        "id": "38fe760211",
+        "person": "arash",
+        "name": "Dr. Arash Raftari",
+        "question": "How many layers does CAA-GMM have?\nSubject: Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction\nVisitor follow-up: Please ask Arash.",
+        "question_context": {
+          "question": "How many layers does CAA-GMM have?",
+          "related_questions": [],
+          "documents": [
+            "papers-caa-gmm"
+          ],
+          "subjects": [
+            "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction"
+          ],
+          "origin": "SAVED",
+          "previous_assistant_answer": "The records do not specify that additional detail.",
+          "needs_question_confirmation": true
+        },
+        "question_id": "SAVED",
+        "visitor_words": "Please ask Arash.",
+        "discussion": [],
+        "documents": [
+          "papers-caa-gmm"
+        ],
+        "evidence": [
+          {
+            "source_id": "S1",
+            "passage_id": "papers-caa-gmm:f4ca2483f802b3",
+            "document": "papers-caa-gmm",
+            "title": "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction",
+            "authority": [],
+            "origin": "EXPLICIT_CURRENT_SUBJECT"
+          },
+          {
+            "source_id": "S2",
+            "passage_id": "papers-caa-gmm:522bc7f0e2a6e8",
+            "document": "papers-caa-gmm",
+            "title": "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction",
+            "authority": [],
+            "origin": "EXPLICIT_CURRENT_SUBJECT"
+          },
+          {
+            "source_id": "S3",
+            "passage_id": "papers-caa-gmm:2fd82ac286f978",
+            "document": "papers-caa-gmm",
+            "title": "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction",
+            "authority": [],
+            "origin": "EXPLICIT_CURRENT_SUBJECT"
+          }
+        ],
+        "status": "OFFERED",
+        "offer_text": "Your earlier question was: How many layers does CAA-GMM have? Its recorded topic is Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction. Should I ask Dr. Arash Raftari that question?",
+        "task_key": "908d68952e193ddd0eb3e2124f93ac1798013535a336334b71f286820fdda264"
+      },
+      "contact": {
+        "person": "arash",
+        "document": "papers-caa-gmm"
+      }
+    },
+    {
+      "case": "New project excludes old subject",
+      "user": "Ask Arash whether the Lunabotics actuator tolerates abrasive dust.",
+      "interpreter": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "handoff_topic": "abrasive dust",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "How many layers does CAA-GMM have?",
+        "request_text": "How many layers does CAA-GMM have?",
+        "query": "How many layers does CAA-GMM have?",
+        "related_requests": [],
+        "documents": [
+          "papers-caa-gmm"
+        ],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "anchor_documents": [
+          "papers-caa-gmm"
+        ],
+        "assistant": "The records do not specify that additional detail.",
+        "passages": []
+      },
+      "pending": null,
+      "contact": {
+        "person": "arash",
+        "document": "projects-lunabotics"
+      }
+    },
+    {
+      "case": "Unseeded conversation: project",
+      "user": "What is CAA-GMM?",
+      "interpreter": {
+        "act": "RESPOND",
+        "content": "CONTENT",
+        "detail": false,
+        "handoff_topic": "CAA-GMM",
+        "reference": "NONE"
+      },
+      "context": null,
+      "pending": null,
+      "contact": {
+        "person": null,
+        "document": null
+      }
+    },
+    {
+      "case": "Unseeded conversation: detail",
+      "user": "How many layers does it have?",
+      "interpreter": {
+        "act": "RESPOND",
+        "content": "CONTENT",
+        "detail": true,
+        "handoff_topic": "",
+        "reference": "PREVIOUS_REQUEST"
+      },
+      "context": {
+        "user": "What is CAA-GMM?",
+        "request_text": "What is CAA-GMM?",
+        "query": "What is CAA-GMM?",
+        "related_requests": [],
+        "documents": [
+          "papers-caa-gmm"
+        ],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "anchor_documents": [
+          "papers-caa-gmm"
+        ],
+        "assistant": "CAA-GMM is a context-aware attention-based Gaussian Mixture Model that predicts vehicular trajectories by combining probabilistic motion modes with scene and interaction attention, using rasterized context and motion history.\n\nIt evaluates performance on datasets like nuScenes and Argoverse 2, reporting metrics such as minADE6 and minFDE6, with res",
+        "passages": []
+      },
+      "pending": null,
+      "contact": {
+        "person": null,
+        "document": null
+      }
+    },
+    {
+      "case": "Unseeded conversation: handoff",
+      "user": "Please ask Arash about that.",
+      "interpreter": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "handoff_topic": "",
+        "reference": "PREVIOUS_REQUEST"
+      },
+      "context": {
+        "user": "How many layers does it have?",
+        "request_text": "How many layers does it have?",
+        "query": "How many layers does it have?",
+        "related_requests": [
+          "What is CAA-GMM?"
+        ],
+        "documents": [
+          "papers-caa-gmm"
+        ],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "anchor_documents": [
+          "papers-caa-gmm"
+        ],
+        "assistant": "The supplied records do not specify the number of layers in any model or system within CAVREL.",
+        "passages": []
+      },
+      "pending": null,
+      "contact": {
+        "person": "arash",
+        "document": "papers-caa-gmm"
+      }
+    },
+    {
+      "case": "Recommendation paraphrase",
+      "user": "Is there anyone who might know the answer?",
+      "interpreter": {
+        "act": "SEND",
+        "content": "CONTACT",
+        "detail": false,
+        "handoff_topic": "",
+        "reference": "PREVIOUS_REQUEST"
+      },
+      "context": {
+        "user": "Which parameters should I use for the C-V2X erasure-link model?",
+        "request_text": "Which parameters should I use for the C-V2X erasure-link model?",
+        "query": "Which parameters should I use for the C-V2X erasure-link model?",
+        "related_requests": [],
+        "documents": [
+          "papers-markov-links"
+        ],
+        "request_documents": [
+          "papers-markov-links"
+        ],
+        "anchor_documents": [
+          "papers-markov-links"
+        ],
+        "assistant": "The records do not specify that additional detail.",
+        "passages": []
+      },
+      "pending": null,
+      "contact": {
+        "person": "fallah",
+        "document": "papers-markov-links"
+      }
+    },
+    {
+      "case": "Approve recommended expert",
+      "user": "Please take that question to him.",
+      "interpreter": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "handoff_topic": "",
+        "reference": "PREVIOUS_REQUEST"
+      },
+      "context": {
+        "user": "Which parameters should I use for the C-V2X erasure-link model?",
+        "request_text": "Which parameters should I use for the C-V2X erasure-link model?",
+        "query": "Which parameters should I use for the C-V2X erasure-link model?",
+        "related_requests": [],
+        "documents": [
+          "papers-markov-links"
+        ],
+        "request_documents": [
+          "papers-markov-links"
+        ],
+        "anchor_documents": [
+          "papers-markov-links"
+        ],
+        "assistant": "The records do not specify that additional detail.",
+        "passages": []
+      },
+      "pending": {
+        "id": "1820374a2b",
+        "person": "fallah",
+        "name": "Dr. Yaser Fallah",
+        "question": "Which parameters should I use for the C-V2X erasure-link model?\nSubject: Finite State Markov Modeling of C-V2X Erasure Links For Performance and Stability Analysis of Platooning Applications\nVisitor follow-up: Is there anyone who might know the answer?",
+        "question_context": {
+          "question": "Which parameters should I use for the C-V2X erasure-link model?",
+          "related_questions": [],
+          "documents": [
+            "papers-markov-links"
+          ],
+          "subjects": [
+            "Finite State Markov Modeling of C-V2X Erasure Links For Performance and Stability Analysis of Platooning Applications"
+          ],
+          "origin": "SAVED",
+          "previous_assistant_answer": "The records do not specify that additional detail."
+        },
+        "question_id": "SAVED",
+        "visitor_words": "Is there anyone who might know the answer?",
+        "discussion": [],
+        "documents": [
+          "papers-markov-links"
+        ],
+        "evidence": [
+          {
+            "source_id": "S1",
+            "passage_id": "papers-markov-links:e1736f7404175b",
+            "document": "papers-markov-links",
+            "title": "Finite State Markov Modeling of C-V2X Erasure Links For Performance and Stability Analysis of Platooning Applications",
+            "authority": [],
+            "origin": "CURRENT_QUERY"
+          },
+          {
+            "source_id": "S2",
+            "passage_id": "papers-markov-links:7638ee1d4ef2b5",
+            "document": "papers-markov-links",
+            "title": "Finite State Markov Modeling of C-V2X Erasure Links For Performance and Stability Analysis of Platooning Applications",
+            "authority": [],
+            "origin": "HISTORY_HINT"
+          }
+        ],
+        "status": "OFFERED",
+        "offer_text": "Would you like me to ask Dr. Yaser Fallah about that and bring back their answer?",
+        "task_key": "6beef9f118b26d67b9b7dbbb0e09348a7ceac8816775693091da7bf0e0573e74"
+      },
+      "contact": {
+        "person": "fallah",
+        "document": "papers-markov-links"
+      }
+    }
+  ]
+}

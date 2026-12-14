@@ -1,0 +1,1170 @@
+[
+  {
+    "id": "functional",
+    "title": "Functional architecture",
+    "mermaid": "flowchart TD\n    O[Operator console] --> M[Robot mission]\n    P[People and gestures] --> M\n    E[Enrollment and availability] --> M\n    M --> D[Dialogue and consultation]\n    D --> K[Knowledge retrieval]\n    D --> A[Speech and playback]\n    M --> N[Navigation and following]\n    N --> G[Guarded Go1 driver]",
+    "nodes": [
+      {
+        "id": "O",
+        "label": "Operator console",
+        "x": 40,
+        "y": 20,
+        "module": "workers"
+      },
+      {
+        "id": "M",
+        "label": "Robot mission",
+        "x": 340,
+        "y": 132,
+        "module": "mission"
+      },
+      {
+        "id": "P",
+        "label": "People and gestures",
+        "x": 340,
+        "y": 20,
+        "module": "perception"
+      },
+      {
+        "id": "E",
+        "label": "Enrollment and availability",
+        "x": 640,
+        "y": 20,
+        "module": "enrollment"
+      },
+      {
+        "id": "D",
+        "label": "Dialogue and consultation",
+        "x": 40,
+        "y": 244,
+        "module": "consultation"
+      },
+      {
+        "id": "K",
+        "label": "Knowledge retrieval",
+        "x": 40,
+        "y": 356,
+        "module": "knowledge"
+      },
+      {
+        "id": "A",
+        "label": "Speech and playback",
+        "x": 340,
+        "y": 356,
+        "module": "audio"
+      },
+      {
+        "id": "N",
+        "label": "Navigation and following",
+        "x": 640,
+        "y": 244,
+        "module": "navigation"
+      },
+      {
+        "id": "G",
+        "label": "Guarded Go1 driver",
+        "x": 640,
+        "y": 356,
+        "module": "driver"
+      }
+    ],
+    "edges": [
+      [
+        "O",
+        "M"
+      ],
+      [
+        "P",
+        "M"
+      ],
+      [
+        "E",
+        "M"
+      ],
+      [
+        "M",
+        "D"
+      ],
+      [
+        "D",
+        "K"
+      ],
+      [
+        "D",
+        "A"
+      ],
+      [
+        "M",
+        "N"
+      ],
+      [
+        "N",
+        "G"
+      ]
+    ],
+    "width": 900,
+    "height": 448
+  },
+  {
+    "id": "processes",
+    "title": "Process architecture",
+    "mermaid": "flowchart TD\n    C[PowerShell console] --> R[ROS mission process]\n    R --> D[Dialogue worker]\n    R --> V[Gesture worker]\n    D --> S[Speech worker]\n    D --> T[Text retrieval worker]\n    R --> N[Native ROS service]\n    I[Identity worker] --> N\n    D --> L[Local Ollama service]",
+    "nodes": [
+      {
+        "id": "C",
+        "label": "PowerShell console",
+        "x": 340,
+        "y": 20,
+        "module": "workers"
+      },
+      {
+        "id": "R",
+        "label": "ROS mission process",
+        "x": 340,
+        "y": 132,
+        "module": "mission"
+      },
+      {
+        "id": "D",
+        "label": "Dialogue worker",
+        "x": 40,
+        "y": 244,
+        "module": "workers"
+      },
+      {
+        "id": "V",
+        "label": "Gesture worker",
+        "x": 340,
+        "y": 244,
+        "module": "gestures"
+      },
+      {
+        "id": "S",
+        "label": "Speech worker",
+        "x": 40,
+        "y": 356,
+        "module": "audio"
+      },
+      {
+        "id": "T",
+        "label": "Text retrieval worker",
+        "x": 340,
+        "y": 356,
+        "module": "knowledge"
+      },
+      {
+        "id": "N",
+        "label": "Native ROS service",
+        "x": 640,
+        "y": 244,
+        "module": "navigation"
+      },
+      {
+        "id": "I",
+        "label": "Identity worker",
+        "x": 640,
+        "y": 132,
+        "module": "perception"
+      },
+      {
+        "id": "L",
+        "label": "Local Ollama service",
+        "x": 640,
+        "y": 356,
+        "module": "dialogue"
+      }
+    ],
+    "edges": [
+      [
+        "C",
+        "R"
+      ],
+      [
+        "R",
+        "D"
+      ],
+      [
+        "R",
+        "V"
+      ],
+      [
+        "D",
+        "S"
+      ],
+      [
+        "D",
+        "T"
+      ],
+      [
+        "R",
+        "N"
+      ],
+      [
+        "I",
+        "N"
+      ],
+      [
+        "D",
+        "L"
+      ]
+    ],
+    "width": 900,
+    "height": 448
+  },
+  {
+    "id": "retrieval",
+    "title": "Knowledge retrieval",
+    "mermaid": "flowchart TD\n    A[Reviewed Markdown] --> B[Passages and source references]\n    B --> C[Lexical index]\n    B --> D[Frozen encoder vectors]\n    Q[Current visitor question] --> C\n    Q --> D\n    C --> E[Rank fusion]\n    D --> E\n    E --> F[Cross-encoder reranking]\n    F --> G[Evidence and contact selection]\n    G --> H[Answer or bound supervisor request]",
+    "nodes": [
+      {
+        "id": "A",
+        "label": "Reviewed Markdown",
+        "x": 40,
+        "y": 20,
+        "module": "knowledge"
+      },
+      {
+        "id": "B",
+        "label": "Passages and source references",
+        "x": 40,
+        "y": 132,
+        "module": "knowledge"
+      },
+      {
+        "id": "C",
+        "label": "Lexical index",
+        "x": 40,
+        "y": 244,
+        "module": "knowledge"
+      },
+      {
+        "id": "D",
+        "label": "Frozen encoder vectors",
+        "x": 640,
+        "y": 244,
+        "module": "knowledge"
+      },
+      {
+        "id": "Q",
+        "label": "Current visitor question",
+        "x": 640,
+        "y": 132,
+        "module": "dialogue"
+      },
+      {
+        "id": "E",
+        "label": "Rank fusion",
+        "x": 340,
+        "y": 356,
+        "module": "knowledge"
+      },
+      {
+        "id": "F",
+        "label": "Cross-encoder reranking",
+        "x": 340,
+        "y": 468,
+        "module": "knowledge"
+      },
+      {
+        "id": "G",
+        "label": "Evidence and contact selection",
+        "x": 340,
+        "y": 580,
+        "module": "knowledge"
+      },
+      {
+        "id": "H",
+        "label": "Answer or bound supervisor request",
+        "x": 340,
+        "y": 692,
+        "module": "consultation"
+      }
+    ],
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "B",
+        "D"
+      ],
+      [
+        "Q",
+        "C"
+      ],
+      [
+        "Q",
+        "D"
+      ],
+      [
+        "C",
+        "E"
+      ],
+      [
+        "D",
+        "E"
+      ],
+      [
+        "E",
+        "F"
+      ],
+      [
+        "F",
+        "G"
+      ],
+      [
+        "G",
+        "H"
+      ]
+    ],
+    "width": 900,
+    "height": 784
+  },
+  {
+    "id": "dialogue-internal",
+    "title": "Dialogue engine \u00b7 turn graph",
+    "mermaid": "flowchart TD\n    R[resolve] -->|Query present| K[read]\n    R -->|No query| F[finalize]\n    K -->|Information| A[answer]\n    K -->|Contact selection needed| C[contact]\n    C -->|Additional information question| X[extra_answer]\n    C -->|Contact only| F\n    A --> F\n    X --> F",
+    "nodes": [
+      {
+        "id": "R",
+        "label": "resolve",
+        "x": 340,
+        "y": 20,
+        "module": "dialogue",
+        "source": "app/fast_agent/engine.py",
+        "description": "Interpret intent and reference, validate control language and build the query.",
+        "line": 143,
+        "section": "resolve-intent-content-and-reference-separately"
+      },
+      {
+        "id": "K",
+        "label": "read",
+        "x": 340,
+        "y": 160,
+        "module": "dialogue",
+        "source": "app/fast_agent/engine.py",
+        "description": "Retrieve information evidence, or bind the consultation question before contact retrieval.",
+        "line": 391,
+        "section": "retrieval-and-answer-generation"
+      },
+      {
+        "id": "A",
+        "label": "answer",
+        "x": 40,
+        "y": 300,
+        "module": "dialogue",
+        "source": "app/fast_agent/engine.py",
+        "description": "Generate informational response parts. The answer writer cannot send a consultation.",
+        "line": 555,
+        "section": "retrieval-and-answer-generation"
+      },
+      {
+        "id": "C",
+        "label": "contact",
+        "x": 640,
+        "y": 300,
+        "module": "dialogue",
+        "source": "app/fast_agent/engine.py",
+        "description": "Select and validate a source-owned contact for the fixed question.",
+        "line": 653,
+        "section": "how-a-supervisor-request-keeps-its-subject"
+      },
+      {
+        "id": "X",
+        "label": "extra_answer",
+        "x": 640,
+        "y": 440,
+        "module": "dialogue",
+        "source": "app/fast_agent/engine.py",
+        "description": "Answer the separate information question with A-prefixed evidence while preserving the consultation.",
+        "line": 745,
+        "section": "retrieval-and-answer-generation"
+      },
+      {
+        "id": "F",
+        "label": "finalize",
+        "x": 340,
+        "y": 600,
+        "module": "dialogue",
+        "source": "app/fast_agent/engine.py",
+        "description": "Apply pending/duplicate/availability rules and assemble the proposed result and copied session.",
+        "line": 921,
+        "section": "state-belongs-to-several-layers"
+      }
+    ],
+    "edges": [
+      {
+        "start": "R",
+        "finish": "K",
+        "label": "Query present",
+        "label_x": 525,
+        "label_y": 122
+      },
+      {
+        "start": "R",
+        "finish": "F",
+        "label": "No query",
+        "label_x": 844,
+        "label_y": 78,
+        "path": "M560,50 H925 V630 H560"
+      },
+      {
+        "start": "K",
+        "finish": "A",
+        "label": "Information",
+        "label_x": 235,
+        "label_y": 267
+      },
+      {
+        "start": "K",
+        "finish": "C",
+        "label": "Contact selection",
+        "label_x": 674,
+        "label_y": 267
+      },
+      {
+        "start": "C",
+        "finish": "X",
+        "label": "Additional question",
+        "label_x": 750,
+        "label_y": 410
+      },
+      {
+        "start": "C",
+        "finish": "F",
+        "label": "Contact only",
+        "label_x": 833,
+        "label_y": 549,
+        "path": "M860,330 H895 V560 H500 V600"
+      },
+      {
+        "start": "A",
+        "finish": "F",
+        "path": "M150,360 V550 H400 V600"
+      },
+      {
+        "start": "X",
+        "finish": "F",
+        "path": "M750,500 V535 H450 V600"
+      }
+    ],
+    "width": 960,
+    "height": 700
+  },
+  {
+    "id": "consultation-internal",
+    "title": "Consultation \u00b7 delivery phases",
+    "mermaid": "flowchart TD\n    V[VISITOR] -->|Visitor receipt played| W[WAIT_SUPERVISOR]\n    W -->|Question played to staff| R[STAFF_REPLY]\n    R -->|Reply readback played| C[STAFF_CONFIRM]\n    C -->|Correction readback| C\n    C -->|Confirm and play acknowledgement| B[WAIT_VISITOR]\n    B -->|Reply played to visitor| V\n    V -->|Closing response played| N[WAIT_NEW]",
+    "nodes": [
+      {
+        "id": "V",
+        "label": "VISITOR",
+        "x": 340,
+        "y": 20,
+        "module": "audio",
+        "source": "app/audio_agent/controller.py",
+        "description": "Queue the visitor response and its proposed session. Enter the next phase only after delivery.",
+        "line": 108,
+        "section": "delivery-is-a-transaction"
+      },
+      {
+        "id": "W",
+        "label": "WAIT_SUPERVISOR",
+        "x": 340,
+        "y": 160,
+        "module": "audio",
+        "source": "app/audio_agent/controller.py",
+        "description": "Require the selected available supervisor before queuing the bound question.",
+        "line": 191
+      },
+      {
+        "id": "R",
+        "label": "STAFF_REPLY",
+        "x": 340,
+        "y": 300,
+        "module": "audio",
+        "source": "app/audio_agent/controller.py",
+        "description": "Capture the supervisor reply as a draft and queue a readback.",
+        "line": 222
+      },
+      {
+        "id": "C",
+        "label": "STAFF_CONFIRM",
+        "x": 340,
+        "y": 440,
+        "module": "audio",
+        "source": "app/audio_agent/controller.py",
+        "description": "Confirm, replace, append, cancel or retry the reply. A draft alone is not a confirmed answer.",
+        "line": 232,
+        "section": "supervisor-readback"
+      },
+      {
+        "id": "B",
+        "label": "WAIT_VISITOR",
+        "x": 340,
+        "y": 580,
+        "module": "audio",
+        "source": "app/audio_agent/controller.py",
+        "description": "Queue the confirmed reply for the returning visitor.",
+        "line": 275
+      },
+      {
+        "id": "N",
+        "label": "WAIT_NEW",
+        "x": 640,
+        "y": 680,
+        "module": "audio",
+        "source": "app/audio_agent/controller.py",
+        "description": "Finish the delivered closing turn and wait for another visitor.",
+        "line": 124,
+        "section": "delivery-is-a-transaction"
+      }
+    ],
+    "edges": [
+      {
+        "start": "V",
+        "finish": "W",
+        "label": "Visitor receipt played",
+        "label_x": 565,
+        "label_y": 120
+      },
+      {
+        "start": "W",
+        "finish": "R",
+        "label": "Question played to staff",
+        "label_x": 572,
+        "label_y": 260
+      },
+      {
+        "start": "R",
+        "finish": "C",
+        "label": "Reply readback played",
+        "label_x": 568,
+        "label_y": 400
+      },
+      {
+        "start": "C",
+        "finish": "C",
+        "label": "Correction readback",
+        "label_x": 640,
+        "label_y": 528,
+        "path": "M560,470 H750 V540 H450 V500"
+      },
+      {
+        "start": "C",
+        "finish": "B",
+        "label": "Confirm + acknowledgement",
+        "label_x": 250,
+        "label_y": 553
+      },
+      {
+        "start": "B",
+        "finish": "V",
+        "label": "Reply delivered",
+        "label_x": 158,
+        "label_y": 398,
+        "path": "M340,610 H70 V50 H340"
+      },
+      {
+        "start": "V",
+        "finish": "N",
+        "label": "Closing response played",
+        "label_x": 780,
+        "label_y": 650,
+        "path": "M560,50 H900 V710 H860"
+      }
+    ],
+    "width": 940,
+    "height": 770
+  },
+  {
+    "id": "mission-internal",
+    "title": "Robot mission \u00b7 asynchronous work",
+    "mermaid": "flowchart TD\n    T[Mission tick] -->|No active job| S[Submit worker job]\n    S --> P[Wait for completion]\n    P -->|Current encounter| C[Handle result]\n    P -->|Retired encounter| D[Drain and discard]\n    C -->|Spoken output| A[Play and acknowledge]\n    C -->|No speech pending| N[Advance stage]\n    A -->|Committed delivery| N\n    A -->|Incomplete delivery| P",
+    "nodes": [
+      {
+        "id": "T",
+        "label": "Mission tick",
+        "x": 340,
+        "y": 20,
+        "module": "mission",
+        "source": "native/visitor_assistant_demo/robot_flow.py",
+        "description": "Maintain the physical stage while background workers execute.",
+        "line": 10,
+        "section": "one-outstanding-job"
+      },
+      {
+        "id": "S",
+        "label": "Submit worker job",
+        "x": 340,
+        "y": 160,
+        "module": "mission",
+        "source": "native/visitor_assistant_demo/robot_flow.py",
+        "description": "Keep one outstanding operation with the current session/task and encounter.",
+        "line": 44,
+        "section": "one-outstanding-job"
+      },
+      {
+        "id": "P",
+        "label": "Wait for completion",
+        "x": 340,
+        "y": 300,
+        "module": "mission",
+        "source": "native/visitor_assistant_demo/robot_flow.py",
+        "description": "Poll the operation without blocking the ROS navigation tick.",
+        "line": 10,
+        "section": "one-outstanding-job"
+      },
+      {
+        "id": "C",
+        "label": "Handle result",
+        "x": 40,
+        "y": 440,
+        "module": "mission",
+        "source": "native/visitor_assistant_demo/robot_flow.py",
+        "description": "Interpret the completed result and queue speech before the next physical stage.",
+        "line": 409,
+        "section": "one-outstanding-job"
+      },
+      {
+        "id": "D",
+        "label": "Drain and discard",
+        "x": 640,
+        "y": 440,
+        "module": "mission",
+        "source": "app/robot_agent/presence.py",
+        "description": "Retire the old encounter and drain work so a late result cannot attach to the next visitor.",
+        "line": 96,
+        "section": "presence-and-loss-windows"
+      },
+      {
+        "id": "A",
+        "label": "Play and acknowledge",
+        "x": 40,
+        "y": 600,
+        "module": "mission",
+        "source": "app/robot_agent/flow.py",
+        "description": "Require matching playback and fresh physical proof before the base flow advances.",
+        "line": 7,
+        "section": "speech-acknowledgement-and-physical-identity"
+      },
+      {
+        "id": "N",
+        "label": "Advance stage",
+        "x": 640,
+        "y": 600,
+        "module": "mission",
+        "source": "native/visitor_assistant_demo/robot_flow.py",
+        "description": "Continue to the selected supervisor, returning visitor or next permitted stage.",
+        "line": 579
+      }
+    ],
+    "edges": [
+      {
+        "start": "T",
+        "finish": "S",
+        "label": "No active job",
+        "label_x": 538,
+        "label_y": 122
+      },
+      {
+        "start": "S",
+        "finish": "P"
+      },
+      {
+        "start": "P",
+        "finish": "C",
+        "label": "Current encounter",
+        "label_x": 234,
+        "label_y": 408
+      },
+      {
+        "start": "P",
+        "finish": "D",
+        "label": "Retired encounter",
+        "label_x": 677,
+        "label_y": 408
+      },
+      {
+        "start": "C",
+        "finish": "A",
+        "label": "Spoken output",
+        "label_x": 235,
+        "label_y": 560
+      },
+      {
+        "start": "C",
+        "finish": "N",
+        "label": "No speech pending",
+        "label_x": 492,
+        "label_y": 545,
+        "path": "M260,470 H530 V630 H640"
+      },
+      {
+        "start": "A",
+        "finish": "N",
+        "label": "Committed delivery",
+        "label_x": 450,
+        "label_y": 650,
+        "path": "M260,630 H640"
+      },
+      {
+        "start": "A",
+        "finish": "P",
+        "label": "Incomplete delivery",
+        "label_x": 120,
+        "label_y": 255,
+        "path": "M40,630 H15 V330 H340"
+      }
+    ],
+    "width": 940,
+    "height": 710
+  },
+  {
+    "id": "perception-internal",
+    "title": "People recognition \u00b7 capture and identity",
+    "mermaid": "flowchart TD\n    R[Capture request] --> J[Match image and geometry]\n    J --> B[Body crop and embedding]\n    J --> F[Find uniquely owned face]\n    F -->|Usable face| E[Face embedding]\n    F -->|Missing or ambiguous| O[Body only]\n    B --> G[Compatible gallery comparison]\n    E --> G\n    O --> G\n    G --> M[Recognition result to mission]",
+    "nodes": [
+      {
+        "id": "R",
+        "label": "Capture request",
+        "x": 340,
+        "y": 20,
+        "module": "perception",
+        "source": "native/src/go1_navigation/scripts/embedding_worker.py",
+        "description": "Validate protocol, readiness, one-job ownership and capture freshness.",
+        "line": 164,
+        "section": "capture-association-before-recognition"
+      },
+      {
+        "id": "J",
+        "label": "Match image and geometry",
+        "x": 340,
+        "y": 150,
+        "module": "perception",
+        "source": "native/src/go1_navigation/scripts/embedding_worker.py",
+        "description": "Match image time, frame and intrinsics to the requested capture.",
+        "line": 187,
+        "section": "capture-association-before-recognition"
+      },
+      {
+        "id": "B",
+        "label": "Body crop and embedding",
+        "x": 40,
+        "y": 290,
+        "module": "perception",
+        "source": "native/src/go1_navigation/scripts/embedding_worker.py",
+        "description": "Reject ambiguous/occluded target crops and compute the body embedding.",
+        "line": 211
+      },
+      {
+        "id": "F",
+        "label": "Find uniquely owned face",
+        "x": 640,
+        "y": 290,
+        "module": "perception",
+        "source": "native/src/go1_navigation/scripts/embedding_worker.py",
+        "description": "Associate a face with the selected body in ZED or through calibrated RealSense projection.",
+        "line": 276,
+        "section": "zed-and-optional-realsense-face-paths"
+      },
+      {
+        "id": "E",
+        "label": "Face embedding",
+        "x": 340,
+        "y": 440,
+        "module": "perception",
+        "source": "native/src/go1_navigation/scripts/embedding_worker.py",
+        "description": "Use the uniquely associated, usable face as additional evidence.",
+        "line": 211
+      },
+      {
+        "id": "O",
+        "label": "Body only",
+        "x": 640,
+        "y": 440,
+        "module": "perception",
+        "source": "native/src/go1_navigation/scripts/embedding_worker.py",
+        "description": "Keep a valid body embedding when optional face evidence is unavailable.",
+        "line": 211
+      },
+      {
+        "id": "G",
+        "label": "Compatible gallery comparison",
+        "x": 340,
+        "y": 610,
+        "module": "perception",
+        "source": "native/src/go1_navigation/scripts/recognition_gallery.py",
+        "description": "Compare compatible model vectors, threshold/margin and face-assisted candidates.",
+        "line": 115,
+        "section": "gallery-comparison"
+      },
+      {
+        "id": "M",
+        "label": "Recognition result to mission",
+        "x": 340,
+        "y": 740,
+        "module": "perception",
+        "source": "native/src/go1_navigation/scripts/recognition_gallery.py",
+        "description": "Apply revisit/continuity logic; a candidate is not by itself the physical encounter proof.",
+        "line": 171
+      }
+    ],
+    "edges": [
+      {
+        "start": "R",
+        "finish": "J"
+      },
+      {
+        "start": "J",
+        "finish": "B"
+      },
+      {
+        "start": "J",
+        "finish": "F"
+      },
+      {
+        "start": "F",
+        "finish": "E",
+        "label": "Usable face",
+        "label_x": 530,
+        "label_y": 404
+      },
+      {
+        "start": "F",
+        "finish": "O",
+        "label": "Missing or ambiguous",
+        "label_x": 790,
+        "label_y": 404
+      },
+      {
+        "start": "B",
+        "finish": "G",
+        "path": "M150,350 V565 H390 V610"
+      },
+      {
+        "start": "E",
+        "finish": "G"
+      },
+      {
+        "start": "O",
+        "finish": "G",
+        "path": "M750,500 V565 H510 V610"
+      },
+      {
+        "start": "G",
+        "finish": "M"
+      }
+    ],
+    "width": 940,
+    "height": 830
+  },
+  {
+    "id": "navigation-internal",
+    "title": "Navigation \u00b7 velocity and permission",
+    "mermaid": "flowchart TD\n    N[Nav2 controller] --> S[Velocity smoother]\n    S --> P[Mission profile cap]\n    P --> W[Live-world collision check]\n    W --> L[Lease and health gate]\n    H[Operator heartbeat] --> L\n    T[Telemetry and posture] --> L\n    L --> D[Go1 driver]",
+    "nodes": [
+      {
+        "id": "N",
+        "label": "Nav2 controller",
+        "x": 340,
+        "y": 20,
+        "module": "navigation",
+        "source": "native/src/go1_navigation/launch/navigation.launch.py",
+        "description": "Plan and control movement toward goals selected by native following.",
+        "section": "following-is-a-goal-management-problem"
+      },
+      {
+        "id": "S",
+        "label": "Velocity smoother",
+        "x": 340,
+        "y": 150,
+        "module": "navigation",
+        "source": "native/src/go1_navigation/config/navigation.yaml",
+        "description": "Configured smoothing of the upstream Nav2 velocity command."
+      },
+      {
+        "id": "P",
+        "label": "Mission profile cap",
+        "x": 340,
+        "y": 280,
+        "module": "driver",
+        "source": "native/src/go1_navigation/scripts/lease_bridge.py",
+        "description": "Cap upstream intent once per sample before collision prediction.",
+        "line": 110,
+        "section": "command-path-and-final-gates"
+      },
+      {
+        "id": "W",
+        "label": "Live-world collision check",
+        "x": 340,
+        "y": 410,
+        "module": "navigation",
+        "source": "native/src/go1_navigation/src/live_world.cpp",
+        "description": "Check the profiled intent against the live world and return a checked command."
+      },
+      {
+        "id": "L",
+        "label": "Lease and health gate",
+        "x": 340,
+        "y": 610,
+        "module": "driver",
+        "source": "native/src/go1_navigation/scripts/lease_bridge.py",
+        "description": "Start at zero; require active lease, fresh command and healthy dependencies.",
+        "line": 408,
+        "section": "command-path-and-final-gates"
+      },
+      {
+        "id": "H",
+        "label": "Operator heartbeat",
+        "x": 40,
+        "y": 480,
+        "module": "driver",
+        "source": "native/src/go1_navigation/scripts/lease_bridge.py",
+        "description": "Maintain the live operator link used by motion permission.",
+        "line": 178
+      },
+      {
+        "id": "T",
+        "label": "Telemetry and posture",
+        "x": 640,
+        "y": 480,
+        "module": "driver",
+        "source": "native/src/go1_navigation/scripts/lease_bridge.py",
+        "description": "Require fresh driver, perception, map guard, navigation and odometry state.",
+        "line": 217
+      },
+      {
+        "id": "D",
+        "label": "Go1 driver",
+        "x": 340,
+        "y": 740,
+        "module": "driver",
+        "source": "native/src/go1_navigation/src/go1_driver.cpp",
+        "description": "Own Unitree SDK command transport, command deadlines, telemetry and posture checks."
+      }
+    ],
+    "edges": [
+      {
+        "start": "N",
+        "finish": "S"
+      },
+      {
+        "start": "S",
+        "finish": "P"
+      },
+      {
+        "start": "P",
+        "finish": "W"
+      },
+      {
+        "start": "W",
+        "finish": "L"
+      },
+      {
+        "start": "H",
+        "finish": "L",
+        "path": "M150,540 V575 H390 V610"
+      },
+      {
+        "start": "T",
+        "finish": "L",
+        "path": "M750,540 V575 H510 V610"
+      },
+      {
+        "start": "L",
+        "finish": "D"
+      }
+    ],
+    "width": 940,
+    "height": 830
+  },
+  {
+    "id": "dialogue-stack",
+    "title": "Dialogue stack \u00b7 collaborators and delivery boundary",
+    "mermaid": "flowchart TD\n    I[Utterance and committed session] --> E[Engine.turn]\n    E --> R[Intent and reference controls]\n    E --> K[Knowledge and evidence]\n    E --> C[Consultation binding]\n    E --> L[Local model adapter]\n    K --> T[Text inference worker]\n    E --> P[Proposed response and session]\n    P --> O[Controller outbox]\n    O --> A[Playback acknowledgement]\n    A --> S[Committed conversation state]\n    S --> I",
+    "width": 1010,
+    "height": 710,
+    "nodes": [
+      {
+        "id": "I",
+        "label": "Utterance + committed session",
+        "x": 390,
+        "y": 20,
+        "module": "dialogue",
+        "source": "app/fast_agent/engine.py",
+        "line": 27,
+        "section": "state-belongs-to-several-layers",
+        "description": "The current visitor words and delivered session enter a turn. This input is distinct from a generated answer or a pending outbox."
+      },
+      {
+        "id": "E",
+        "label": "Engine.turn",
+        "x": 390,
+        "y": 130,
+        "module": "dialogue",
+        "source": "app/fast_agent/engine.py",
+        "line": 1307,
+        "section": "internal-architecture",
+        "description": "Serialize the turn, copy the session, run the six-node graph within its deadline and assemble a proposed result. Collaborator arrows show dependencies, not execution order."
+      },
+      {
+        "id": "R",
+        "label": "Intent + reference controls",
+        "x": 40,
+        "y": 280,
+        "module": "dialogue",
+        "source": "app/fast_agent/controls.py",
+        "line": 231,
+        "section": "resolve-intent-content-and-reference-separately",
+        "description": "Constrain the interpreted act, bind references and separate the information question from permission to consult someone. Engine.resolve also calls context.choices/bind."
+      },
+      {
+        "id": "K",
+        "label": "Knowledge + evidence",
+        "x": 390,
+        "y": 280,
+        "module": "knowledge",
+        "source": "app/fast_agent/knowledge.py",
+        "line": 249,
+        "section": "ranking-and-evidence-assembly",
+        "description": "Select reviewed passages and documented contact evidence for the current question, with explicit context anchors and source provenance."
+      },
+      {
+        "id": "C",
+        "label": "Consultation binding",
+        "x": 740,
+        "y": 280,
+        "module": "consultation",
+        "source": "app/fast_agent/consultation.py",
+        "line": 179,
+        "section": "request-record",
+        "description": "Keep the visitor question, documented recipient, permission and task identity together. This is a logical request record, not proof that a supervisor heard it."
+      },
+      {
+        "id": "L",
+        "label": "Local model adapter",
+        "x": 40,
+        "y": 450,
+        "module": "dialogue",
+        "source": "app/fast_agent/model.py",
+        "line": 80,
+        "section": "deadlines-and-interrupted-generation",
+        "description": "Use local Ollama with a JSON schema for interpretation, answer writing and contact selection when needed. Calls share bounded turn time; partial actions cannot authorize a handoff."
+      },
+      {
+        "id": "T",
+        "label": "Text inference worker",
+        "x": 390,
+        "y": 450,
+        "module": "knowledge",
+        "source": "app/fast_agent/retrieval.py",
+        "line": 110,
+        "section": "ranking-and-evidence-assembly",
+        "description": "The retrieval client reaches the separate text worker for encoder and cross-encoder inference. The application owns evidence selection and fallback handling."
+      },
+      {
+        "id": "P",
+        "label": "Proposed response + session",
+        "x": 740,
+        "y": 450,
+        "module": "dialogue",
+        "source": "app/fast_agent/engine.py",
+        "line": 921,
+        "section": "state-belongs-to-several-layers",
+        "description": "Return answer parts, diagnostics and a copied session, with a bound consultation receipt when appropriate. Delivered conversation state has not changed yet."
+      },
+      {
+        "id": "O",
+        "label": "Controller outbox",
+        "x": 740,
+        "y": 620,
+        "module": "audio",
+        "source": "app/audio_agent/controller.py",
+        "line": 108,
+        "section": "delivery-is-a-transaction",
+        "description": "Save the proposed visitor turn and its speech in an outbox. Store the next phase but wait for a matching completion before committing it."
+      },
+      {
+        "id": "A",
+        "label": "Playback acknowledgement",
+        "x": 390,
+        "y": 620,
+        "module": "mission",
+        "source": "app/robot_agent/service.py",
+        "line": 420,
+        "section": "speech-acknowledgement-and-physical-identity",
+        "description": "In robot mode, match completed playback, outbox ID and fresh physical identity proof before asking the controller to commit. Interrupted speech remains pending."
+      },
+      {
+        "id": "S",
+        "label": "Committed conversation state",
+        "x": 40,
+        "y": 620,
+        "module": "audio",
+        "source": "app/audio_agent/controller.py",
+        "line": 124,
+        "section": "delivery-is-a-transaction",
+        "description": "Successful visitor-turn playback commits the proposed session and next phase. The next turn reads that committed state. Text-console and stationary delivery use their own documented boundary."
+      }
+    ],
+    "edges": [
+      [
+        "I",
+        "E"
+      ],
+      {
+        "start": "E",
+        "finish": "R",
+        "path": "M390,155 H150 V280"
+      },
+      [
+        "E",
+        "K"
+      ],
+      {
+        "start": "E",
+        "finish": "C",
+        "path": "M610,155 H850 V280"
+      },
+      {
+        "start": "E",
+        "finish": "L",
+        "path": "M390,140 H24 V480 H40"
+      },
+      [
+        "K",
+        "T"
+      ],
+      {
+        "start": "E",
+        "finish": "P",
+        "path": "M610,140 H988 V480 H960"
+      },
+      [
+        "P",
+        "O"
+      ],
+      {
+        "start": "O",
+        "finish": "A",
+        "path": "M740,650 H610"
+      },
+      {
+        "start": "A",
+        "finish": "S",
+        "path": "M390,650 H260"
+      },
+      {
+        "start": "S",
+        "finish": "I",
+        "path": "M40,650 H9 V50 H390"
+      }
+    ]
+  }
+]

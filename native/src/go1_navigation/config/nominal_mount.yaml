@@ -1,0 +1,26 @@
+source: 2026-09-30 user clarification; trunk centre to midpoint between lens centres
+parent_frame: base_link
+measurement_reference: stereo_lens_midpoint
+published_child_frame: zed_camera_link
+reference_offset_source: installed zed_description left/right camera frames
+mount_rotation_calibrated: false
+remount_orientation_variation_deg: 2.0
+xyz_m:
+- 0.18
+- 0.0
+- 0.12
+rpy_rad:
+- 0.0
+- 0.0
+- 0.0
+nominal_standing_body_height_m: 0.28
+footprint_xy_m:
+- - 0.4
+  - 0.3
+- - 0.4
+  - -0.3
+- - -0.4
+  - -0.3
+- - -0.4
+  - 0.3
+footprint_measured: false

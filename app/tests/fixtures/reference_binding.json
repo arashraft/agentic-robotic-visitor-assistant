@@ -1,0 +1,231 @@
+{
+  "bad_references": [
+    "Yes, we work on vehicular autonomy, including the development of the ConvoyNext testbed platform, which enables scalable testing of cooperative autonomous vehicle systems under realistic conditions.",
+    "No, the research does not include channel modeling.",
+    "No, the research does not include channel modeling.",
+    "For a channel model question, you should ask the author of the paper \"Finite State Markov Modeling of C-V2X Erasure Links For Performance and Stability Analysis of Platooning Applications.\""
+  ],
+  "rejected_handoff": {
+    "contact_sources": [
+      "fallah"
+    ],
+    "end_visit": false,
+    "handoff": "OFFER:fallah",
+    "parts": [
+      {
+        "kind": "LAB",
+        "sources": [
+          "S2",
+          "S7"
+        ],
+        "text": "For a channel model question, you should ask Dr. Yaser Fallah, the author and lab director of the paper \"Finite State Markov Modeling of C-V2X Erasure Links For Performance and Stability Analysis of Platooning Applications.\" This paper develops a first-order finite-state Markov model for temporally correlated packet erasures in C-V2X links, and Yaser P. Fallah is a coauthor and the recorded lab contact for this study."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "document": "lab-lab-overview",
+      "title": "What CAVREL is",
+      "contacts": [
+        "fallah"
+      ],
+      "authority": [],
+      "origin": "ORGANIZATION",
+      "passage_id": "lab-lab-overview:6182a43116b461"
+    },
+    {
+      "id": "S2",
+      "document": "papers-markov-links",
+      "title": "Finite State Markov Modeling of C-V2X Erasure Links For Performance and Stability Analysis of Platooning Applications",
+      "contacts": [
+        "fallah"
+      ],
+      "authority": [],
+      "origin": "CURRENT_QUERY",
+      "passage_id": "papers-markov-links:7638ee1d4ef2b5"
+    },
+    {
+      "id": "S3",
+      "document": "papers-hybrid-gp-architecture",
+      "title": "V2X System Architecture Utilizing Hybrid Gaussian Process-based Model Structures",
+      "contacts": [
+        "fallah"
+      ],
+      "authority": [],
+      "origin": "CURRENT_QUERY",
+      "passage_id": "papers-hybrid-gp-architecture:5c1aeca6276c6f"
+    },
+    {
+      "id": "S4",
+      "document": "papers-v2i-transactions",
+      "title": "Performance Analysis of V2I Zone Activation and Scalability for C-V2X Transactional Services",
+      "contacts": [
+        "fallah"
+      ],
+      "authority": [],
+      "origin": "CURRENT_QUERY",
+      "passage_id": "papers-v2i-transactions:6d244973d844fe"
+    },
+    {
+      "id": "S5",
+      "document": "papers-cv2x-power",
+      "title": "Performance Analysis of Cellular-V2X with Adaptive and Selective Power Control",
+      "contacts": [
+        "fallah"
+      ],
+      "authority": [],
+      "origin": "CURRENT_QUERY",
+      "passage_id": "papers-cv2x-power:fc22dae6e67b76"
+    },
+    {
+      "id": "S6",
+      "document": "papers-cv2x-spatiotemporal",
+      "title": "Spatio-temporal Dynamics of Cellular V2X Communication in Dense Vehicular Networks",
+      "contacts": [
+        "fallah"
+      ],
+      "authority": [],
+      "origin": "CURRENT_QUERY",
+      "passage_id": "papers-cv2x-spatiotemporal:00e99d8a596676"
+    },
+    {
+      "id": "S7",
+      "document": "papers-markov-links",
+      "title": "Finite State Markov Modeling of C-V2X Erasure Links For Performance and Stability Analysis of Platooning Applications",
+      "contacts": [
+        "fallah"
+      ],
+      "authority": [],
+      "origin": "SAME_DOCUMENT_SECTION",
+      "passage_id": "papers-markov-links:e1736f7404175b"
+    }
+  ],
+  "recorded_live_results": [
+    {
+      "event": "live_case",
+      "time": 1794634753.8525248,
+      "index": 1,
+      "user": "what do you guys do in this lab?",
+      "passed": true,
+      "checks": {
+        "turn_completed": true,
+        "visit_stays_open": true,
+        "answer_kind": true,
+        "no_unrequested_offer": true
+      },
+      "seconds": 4.769,
+      "model_calls": 1,
+      "answer": "The Connected and Autonomous Vehicle Research Lab (CAVREL) at the University of Central Florida focuses on connected and autonomous vehicles and networked systems. Research includes cooperative autonomous vehicle systems, such as the ConvoyNext testbed, which studies convoy behavior under realistic conditions like communication loss and curved trajectories.\n\nI could not verify the supervisor association. No new request was sent.",
+      "resolved_question": "what do you guys do in this lab?",
+      "sources": {
+        "S1": "lab-lab-overview:6182a43116b461",
+        "S5": "papers-convoynext:331e67b15e8072"
+      },
+      "permission": "NOT_APPLICABLE",
+      "handoff": "NONE",
+      "error": null,
+      "warning": "CONTACT_ASSOCIATION_NOT_SUPPORTED; no new request sent"
+    },
+    {
+      "event": "live_case",
+      "time": 1794634758.4865391,
+      "index": 2,
+      "user": "did you work on vehicular autonomy?",
+      "passed": true,
+      "checks": {
+        "turn_completed": true,
+        "visit_stays_open": true,
+        "answer_kind": true,
+        "no_unrequested_general_padding": true,
+        "no_unrequested_offer": true
+      },
+      "seconds": 4.631,
+      "model_calls": 2,
+      "answer": "Yes, the lab works on vehicular autonomy, including the development of the ConvoyNext testbed platform, which enables scalable testing of cooperative autonomous vehicle systems under realistic conditions.",
+      "resolved_question": "Yes, we work on vehicular autonomy, including the development of the ConvoyNext testbed platform, which enables scalable testing of cooperative autonomous vehicle systems under realistic conditions.",
+      "sources": {
+        "S2": "papers-convoynext:331e67b15e8072",
+        "S3": "papers-convoynext:899aa653415be4"
+      },
+      "permission": "NOT_APPLICABLE",
+      "handoff": "NONE",
+      "error": null,
+      "warning": null
+    },
+    {
+      "event": "live_case",
+      "time": 1794634763.7915084,
+      "index": 3,
+      "user": "did you research on channel modeling?",
+      "passed": true,
+      "checks": {
+        "turn_completed": true,
+        "visit_stays_open": true,
+        "answer_kind": true,
+        "expected_source": true
+      },
+      "seconds": 5.302,
+      "model_calls": 2,
+      "answer": "Yes, the lab has researched channel modeling through a finite-state Markov model of C-V2X erasure links, which captures temporal dependencies in packet losses. This modeling is used for platoon performance and stability analysis, and it does not include specific multipath or fading parameterizations.",
+      "resolved_question": "No, the research does not include channel modeling.",
+      "sources": {
+        "S2": "papers-markov-links:e1736f7404175b",
+        "S7": "papers-markov-links:7638ee1d4ef2b5"
+      },
+      "permission": "NOT_APPLICABLE",
+      "handoff": "NONE",
+      "error": null,
+      "warning": null
+    },
+    {
+      "event": "live_case",
+      "time": 1794634769.0513513,
+      "index": 4,
+      "user": "did you use channel models in your research?",
+      "passed": true,
+      "checks": {
+        "turn_completed": true,
+        "visit_stays_open": true,
+        "answer_kind": true,
+        "expected_source": true
+      },
+      "seconds": 5.257,
+      "model_calls": 2,
+      "answer": "Yes, the research includes channel modeling. Specifically, a finite-state Markov model is used to represent temporal correlations in C-V2X packet erasures, capturing inter-packet gaps and transition probabilities to analyze platoon performance and stability. This modeling is part of the research on vehicular communication and is documented in the paper 'Finite State Markov Modeling of C-V2X Erasure Links For Performance and Stability Analysis of Platooning Applications'.",
+      "resolved_question": "No, the research does not include channel modeling.",
+      "sources": {
+        "S2": "papers-markov-links:e1736f7404175b",
+        "S7": "papers-markov-links:7638ee1d4ef2b5"
+      },
+      "permission": "NOT_APPLICABLE",
+      "handoff": "NONE",
+      "error": null,
+      "warning": null
+    },
+    {
+      "event": "live_case",
+      "time": 1794634776.890333,
+      "index": 5,
+      "user": "if i have a channel model question, whom should i ask?",
+      "passed": false,
+      "checks": {
+        "turn_completed": true,
+        "visit_stays_open": true,
+        "relevant_offer": false
+      },
+      "seconds": 7.836,
+      "model_calls": 2,
+      "answer": "For a channel model question, you should ask Dr. Yaser Fallah, the author and lab director of the paper \"Finite State Markov Modeling of C-V2X Erasure Links For Performance and Stability Analysis of Platooning Applications.\" This paper develops a first-order finite-state Markov model for temporally correlated packet erasures in C-V2X links, and Yaser P. Fallah is a coauthor and the recorded lab contact for this study.\n\nI could not verify the supervisor association. No new request was sent.",
+      "resolved_question": "For a channel model question, you should ask the author of the paper \"Finite State Markov Modeling of C-V2X Erasure Links For Performance and Stability Analysis of Platooning Applications.\"",
+      "sources": {
+        "S2": "papers-markov-links:7638ee1d4ef2b5",
+        "S7": "papers-markov-links:e1736f7404175b"
+      },
+      "permission": "NOT_APPLICABLE",
+      "handoff": "NONE",
+      "error": null,
+      "warning": "CONTACT_ASSOCIATION_NOT_SUPPORTED; no new request sent"
+    }
+  ]
+}

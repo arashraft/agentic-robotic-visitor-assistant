@@ -1,0 +1,17 @@
+{
+  "commit": "47534e27c9851bb1128ccc0102f1145e27f23f98",
+  "models": [
+    {
+      "file": "palm_detection_mediapipe_2023feb.onnx",
+      "sha256": "78ff51c38496b7fc8b8ebdb6cc8c1abb02fa6c38427c6848254cdaba57fcce7c",
+      "size": 3905734,
+      "url": "https://media.githubusercontent.com/media/opencv/opencv_zoo/47534e27c9851bb1128ccc0102f1145e27f23f98/models/palm_detection_mediapipe/palm_detection_mediapipe_2023feb.onnx"
+    },
+    {
+      "file": "handpose_estimation_mediapipe_2023feb.onnx",
+      "sha256": "db0898ae717b76b075d9bf563af315b29562e11f8df5027a1ef07b02bef6d81c",
+      "size": 4099621,
+      "url": "https://media.githubusercontent.com/media/opencv/opencv_zoo/47534e27c9851bb1128ccc0102f1145e27f23f98/models/handpose_estimation_mediapipe/handpose_estimation_mediapipe_2023feb.onnx"
+    }
+  ]
+}

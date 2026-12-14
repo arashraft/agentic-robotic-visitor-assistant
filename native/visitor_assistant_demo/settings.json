@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "audio_root": "/mnt/nvme/projects/go1_simple_demo",
+  "supervisors": {
+    "arash": {
+      "name": "Dr. Arash Raftari",
+      "aliases": [
+        "Arash",
+        "Arash Raftari"
+      ]
+    },
+    "fallah": {
+      "name": "Dr. Yaser Fallah",
+      "aliases": [
+        "Yaser",
+        "Yaser Fallah",
+        "Yaser P. Fallah",
+        "Yaser Pourmohammadi Fallah"
+      ]
+    }
+  }
+}

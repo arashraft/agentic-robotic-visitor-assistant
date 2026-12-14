@@ -1,0 +1,5 @@
+{
+  "asr_model": "medium.en",
+  "asr_compute_type": "float16",
+  "models_dir": "models/visitor_assistant"
+}

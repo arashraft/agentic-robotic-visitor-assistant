@@ -1,0 +1,74 @@
+/**:
+  ros__parameters:
+    general:
+      pub_frame_rate: 30.0
+      pub_resolution: NATIVE
+      pub_downscale_factor: 1.0
+    depth:
+      point_cloud_freq: 15.0
+      max_depth: 6.0
+      depth_mode: NEURAL
+      point_cloud_res: REDUCED
+      depth_stabilization: 0
+    pos_tracking:
+      pos_tracking_enabled: true
+      publish_tf: false
+      publish_map_tf: false
+      imu_fusion: true
+      area_memory: true
+      set_gravity_as_origin: true
+      floor_alignment: true
+      two_d_mode: false
+      reset_odom_with_loop_closure: false
+      map_frame: go1_map
+      odometry_frame: zed_odom_raw
+    sensors:
+      publish_imu_tf: false
+    object_detection:
+      od_enabled: true
+      enable_tracking: true
+      detection_model: MULTI_CLASS_BOX_FAST
+      max_range: 6.0
+      filtering_mode: NMS3D
+      prediction_timeout: 0.0
+      allow_reduced_precision_inference: true
+      class:
+        people:
+          enabled: true
+          confidence_threshold: 65.0
+        vehicle:
+          enabled: false
+          confidence_threshold: 65.0
+        bag:
+          enabled: false
+          confidence_threshold: 65.0
+        animal:
+          enabled: false
+          confidence_threshold: 65.0
+        electronics:
+          enabled: false
+          confidence_threshold: 65.0
+        fruit_vegetable:
+          enabled: false
+          confidence_threshold: 65.0
+        sport:
+          enabled: false
+          confidence_threshold: 65.0
+    body_tracking:
+      bt_enabled: false
+    region_of_interest:
+      automatic_roi: false
+      manual_polygon: '[[0.0, 0.0], [0.0, 0.9991666666666666], [0.5442708333333334,
+        0.9991666666666666], [0.5442708333333334, 0.9333333333333333], [0.5520833333333334,
+        0.8366666666666667], [0.5916666666666667, 0.7691666666666667], [0.653125,
+        0.7241666666666666], [0.6645833333333333, 0.6883333333333334], [0.6901041666666666,
+        0.6716666666666666], [0.7567708333333333, 0.6716666666666666], [0.8057291666666667,
+        0.6775], [0.8583333333333333, 0.7058333333333333], [0.8838541666666667, 0.7158333333333333],
+        [0.9385416666666667, 0.7508333333333334], [0.9557291666666666, 0.7683333333333333],
+        [0.9729166666666667, 0.7925], [0.9822916666666667, 0.8225], [0.9921875, 0.8433333333333334],
+        [0.9994791666666667, 0.8525], [0.9994791666666667, 0.0]]'
+      apply_to_depth: true
+      apply_to_positional_tracking: true
+      publish_roi_mask: true
+    debug:
+      use_pub_timestamps: false

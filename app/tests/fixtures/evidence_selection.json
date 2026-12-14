@@ -1,0 +1,409 @@
+{
+  "cases": [
+    {
+      "check": {
+        "index": 1,
+        "user": "did you work on vehicular autonomy?",
+        "passed": false,
+        "checks": {
+          "turn_completed": true,
+          "no_masked_warning": true,
+          "visitor_words_preserved": true,
+          "search_keeps_original_question": true,
+          "current_request_retained": true,
+          "visit_stays_open": true,
+          "answer_kind": true,
+          "no_unrequested_general_padding": true,
+          "self_contained_search_not_narrowed_by_history": false,
+          "no_unrequested_offer": true,
+          "no_unrequested_submission": true
+        },
+        "seconds": 5.276,
+        "model_calls": 2,
+        "answer": "Yes, the lab has worked on vehicular autonomy through the ConvoyNext platform, a modular testbed for cooperative autonomous vehicle systems that examines convoy behavior using heterogeneous vehicles and deliberate communication loss.\n\nCAVREL, the Connected and Autonomous Vehicle Research Lab at the University of Central Florida, focuses on connected autonomous vehicles and networked systems, indicating expertise in vehicular autonomy.",
+        "resolved_question": "did you work on vehicular autonomy?\nReferenced subject: ConvoyNext: A Scalable Testbed Platform for Cooperative Autonomous Vehicle Systems",
+        "sources": {
+          "S2": "papers-convoynext:331e67b15e8072",
+          "S1": "lab-lab-overview:6182a43116b461"
+        },
+        "original_question": "did you work on vehicular autonomy?",
+        "reference_id": "TOPIC_1",
+        "request_text": "did you work on vehicular autonomy?",
+        "related_requests": [],
+        "request_documents": [
+          "papers-convoynext"
+        ],
+        "after_earlier_failure": false,
+        "contact_sources": {},
+        "permission": "NOT_APPLICABLE",
+        "handoff": "NONE",
+        "error": null,
+        "warning": null,
+        "proposed_handoff": "NONE",
+        "purpose": "ANSWER",
+        "reference_scope": "FOLLOW_UP",
+        "retrieval_scope": "FOLLOW_UP",
+        "recorded_case": 2,
+        "retrieval_original_query": "did you work on vehicular autonomy?",
+        "retrieval_documents": [
+          "lab-lab-overview",
+          "papers-convoynext"
+        ]
+      },
+      "state": {
+        "basis": "LAB_SUPPORTED",
+        "sources": {
+          "S2": "papers-convoynext:331e67b15e8072",
+          "S1": "lab-lab-overview:6182a43116b461"
+        },
+        "receipt": null,
+        "permission": "NOT_APPLICABLE",
+        "handoff": "NONE",
+        "proposed_handoff": "NONE",
+        "proposed_supervisor_choice": null,
+        "resolved_question": "did you work on vehicular autonomy?\nReferenced subject: ConvoyNext: A Scalable Testbed Platform for Cooperative Autonomous Vehicle Systems",
+        "focus_documents": [
+          "papers-convoynext"
+        ],
+        "original_question": "did you work on vehicular autonomy?",
+        "reference_id": "TOPIC_1",
+        "reference": {
+          "kind": "SUBJECT",
+          "usage": "FOLLOW_UP",
+          "documents": [
+            "papers-convoynext"
+          ],
+          "titles": [
+            "ConvoyNext: A Scalable Testbed Platform for Cooperative Autonomous Vehicle Systems"
+          ],
+          "aliases": [
+            "ConvoyNext"
+          ],
+          "visitor_request": ""
+        },
+        "reference_scope": "FOLLOW_UP",
+        "purpose": "ANSWER",
+        "request_text": "did you work on vehicular autonomy?",
+        "related_requests": [],
+        "request_documents": [
+          "papers-convoynext"
+        ],
+        "input_preserved": true,
+        "supervisor_choice": null,
+        "contact_sources": {},
+        "retrieval_original_query": "did you work on vehicular autonomy?",
+        "retrieval_documents": [
+          "lab-lab-overview",
+          "papers-convoynext"
+        ],
+        "retrieval_scope": "FOLLOW_UP",
+        "retrieval_mode": "CUDA_DENSE_LEXICAL_CROSS_ENCODER",
+        "retrieval_s": 0.0918,
+        "partial": false,
+        "warning": null,
+        "error": null,
+        "seconds": 5.276,
+        "model_calls": 2,
+        "ended": false,
+        "pending": null,
+        "requests": []
+      }
+    },
+    {
+      "check": {
+        "index": 2,
+        "user": "what is the network architecture it used?",
+        "passed": true,
+        "checks": {
+          "turn_completed": true,
+          "no_masked_warning": true,
+          "visitor_words_preserved": true,
+          "search_keeps_original_question": true,
+          "current_request_retained": true,
+          "visit_stays_open": true,
+          "answer_kind": true,
+          "no_unrequested_general_padding": true,
+          "expected_source": true,
+          "caa_reference_retained": true,
+          "no_other_project_citations": true,
+          "no_other_project_answer": true,
+          "no_unrequested_offer": true,
+          "no_unrequested_submission": true
+        },
+        "seconds": 4.835,
+        "model_calls": 2,
+        "answer": "The network architecture of CAA-GMM uses a mode encoder that applies self-attention to relate Gaussian modes and cross-attention to connect them to BEV (Bird's Eye View) features. The interaction decoder attends to neighboring agents using type-specific projections and masks, and a residual regressor refines Bayesian trajectory estimates. Removing the attention modules results in the CA-GMM ablation.",
+        "resolved_question": "what is the network architecture it used?\nReferenced subject: Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction",
+        "sources": {
+          "S2": "papers-caa-gmm:522bc7f0e2a6e8",
+          "S3": "papers-caa-gmm:2fd82ac286f978"
+        },
+        "original_question": "what is the network architecture it used?",
+        "reference_id": "TOPIC_1",
+        "request_text": "what is the network architecture it used?",
+        "related_requests": [],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "after_earlier_failure": false,
+        "contact_sources": {},
+        "permission": "NOT_APPLICABLE",
+        "handoff": "NONE",
+        "error": null,
+        "warning": null,
+        "proposed_handoff": "NONE",
+        "purpose": "ANSWER",
+        "reference_scope": "FOLLOW_UP",
+        "retrieval_scope": "FOLLOW_UP",
+        "recorded_case": 9,
+        "retrieval_original_query": "what is the network architecture it used?",
+        "retrieval_documents": [
+          "lab-lab-overview",
+          "papers-caa-gmm"
+        ]
+      },
+      "state": {
+        "basis": "LAB_SUPPORTED",
+        "sources": {
+          "S2": "papers-caa-gmm:522bc7f0e2a6e8",
+          "S3": "papers-caa-gmm:2fd82ac286f978"
+        },
+        "receipt": null,
+        "permission": "NOT_APPLICABLE",
+        "handoff": "NONE",
+        "proposed_handoff": "NONE",
+        "proposed_supervisor_choice": null,
+        "resolved_question": "what is the network architecture it used?\nReferenced subject: Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction",
+        "focus_documents": [
+          "papers-caa-gmm"
+        ],
+        "original_question": "what is the network architecture it used?",
+        "reference_id": "TOPIC_1",
+        "reference": {
+          "kind": "SUBJECT",
+          "usage": "FOLLOW_UP",
+          "documents": [
+            "papers-caa-gmm"
+          ],
+          "titles": [
+            "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction"
+          ],
+          "aliases": [
+            "CAA-GMM",
+            "CAAGMM"
+          ],
+          "visitor_request": ""
+        },
+        "reference_scope": "FOLLOW_UP",
+        "purpose": "ANSWER",
+        "request_text": "what is the network architecture it used?",
+        "related_requests": [],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "input_preserved": true,
+        "supervisor_choice": null,
+        "contact_sources": {},
+        "retrieval_original_query": "what is the network architecture it used?",
+        "retrieval_documents": [
+          "lab-lab-overview",
+          "papers-caa-gmm"
+        ],
+        "retrieval_scope": "FOLLOW_UP",
+        "retrieval_mode": "CUDA_DENSE_LEXICAL_CROSS_ENCODER",
+        "retrieval_s": 0.06,
+        "partial": false,
+        "warning": null,
+        "error": null,
+        "seconds": 4.835,
+        "model_calls": 2,
+        "ended": false,
+        "pending": null,
+        "requests": []
+      }
+    },
+    {
+      "check": {
+        "index": 3,
+        "user": "how many layers it had?",
+        "passed": true,
+        "checks": {
+          "turn_completed": true,
+          "no_masked_warning": true,
+          "visitor_words_preserved": true,
+          "search_keeps_original_question": true,
+          "current_request_retained": true,
+          "visit_stays_open": true,
+          "answer_kind": true,
+          "caa_reference_retained": true,
+          "no_other_project_citations": true,
+          "no_other_project_answer": true,
+          "no_unrequested_submission": true,
+          "uncertainty_attribution": true
+        },
+        "seconds": 2.963,
+        "model_calls": 2,
+        "answer": "Not confirmed in the lab records: The available records do not specify the number of layers in the CAA-GMM model.",
+        "resolved_question": "how many layers it had?\nReferenced subject: Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction",
+        "sources": {},
+        "original_question": "how many layers it had?",
+        "reference_id": "TOPIC_1",
+        "request_text": "how many layers it had?",
+        "related_requests": [],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "after_earlier_failure": false,
+        "contact_sources": {},
+        "permission": "NOT_APPLICABLE",
+        "handoff": "NONE",
+        "error": null,
+        "warning": null,
+        "proposed_handoff": "NONE",
+        "purpose": "ANSWER",
+        "reference_scope": "FOLLOW_UP",
+        "retrieval_scope": "FOLLOW_UP",
+        "recorded_case": 10,
+        "retrieval_original_query": "how many layers it had?",
+        "retrieval_documents": [
+          "lab-lab-overview",
+          "papers-caa-gmm"
+        ]
+      },
+      "state": {
+        "basis": "NON_SUPPORTED",
+        "sources": {},
+        "receipt": null,
+        "permission": "NOT_APPLICABLE",
+        "handoff": "NONE",
+        "proposed_handoff": "NONE",
+        "proposed_supervisor_choice": null,
+        "resolved_question": "how many layers it had?\nReferenced subject: Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction",
+        "focus_documents": [
+          "papers-caa-gmm"
+        ],
+        "original_question": "how many layers it had?",
+        "reference_id": "TOPIC_1",
+        "reference": {
+          "kind": "SUBJECT",
+          "usage": "FOLLOW_UP",
+          "documents": [
+            "papers-caa-gmm"
+          ],
+          "titles": [
+            "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction"
+          ],
+          "aliases": [
+            "CAA-GMM",
+            "CAAGMM"
+          ],
+          "visitor_request": ""
+        },
+        "reference_scope": "FOLLOW_UP",
+        "purpose": "ANSWER",
+        "request_text": "how many layers it had?",
+        "related_requests": [],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "input_preserved": true,
+        "supervisor_choice": null,
+        "contact_sources": {},
+        "retrieval_original_query": "how many layers it had?",
+        "retrieval_documents": [
+          "lab-lab-overview",
+          "papers-caa-gmm"
+        ],
+        "retrieval_scope": "FOLLOW_UP",
+        "retrieval_mode": "CUDA_DENSE_LEXICAL_CROSS_ENCODER",
+        "retrieval_s": 0.0801,
+        "partial": false,
+        "warning": null,
+        "error": null,
+        "seconds": 2.963,
+        "model_calls": 2,
+        "ended": false,
+        "pending": null,
+        "requests": []
+      }
+    },
+    {
+      "check": {
+        "index": 4,
+        "user": "Thank you, that is all. Goodbye.",
+        "passed": true,
+        "checks": {
+          "turn_completed": true,
+          "no_masked_warning": true,
+          "visitor_words_preserved": true,
+          "no_unrequested_offer": true,
+          "no_unrequested_submission": true,
+          "social_reply_without_research": true,
+          "brief_social_reply": true,
+          "no_retrieval_for_pure_closing": true,
+          "one_model_call_for_pure_closing": true,
+          "no_active_topic_after_closing": true,
+          "visit_ended": true
+        },
+        "seconds": 0.668,
+        "model_calls": 1,
+        "answer": "Goodbye. Thank you for visiting.",
+        "resolved_question": "",
+        "sources": {},
+        "original_question": "Thank you, that is all. Goodbye.",
+        "reference_id": "NONE",
+        "request_text": "Thank you, that is all. Goodbye.",
+        "related_requests": [],
+        "request_documents": [],
+        "after_earlier_failure": false,
+        "contact_sources": {},
+        "permission": "NOT_APPLICABLE",
+        "handoff": "NONE",
+        "error": null,
+        "warning": null,
+        "proposed_handoff": "NONE",
+        "purpose": "END",
+        "reference_scope": "NONE",
+        "retrieval_scope": null,
+        "recorded_case": 14,
+        "retrieval_original_query": null,
+        "retrieval_documents": []
+      },
+      "state": {
+        "basis": null,
+        "sources": {},
+        "receipt": null,
+        "permission": "NOT_APPLICABLE",
+        "handoff": "NONE",
+        "proposed_handoff": "NONE",
+        "proposed_supervisor_choice": null,
+        "resolved_question": "",
+        "focus_documents": [],
+        "original_question": "Thank you, that is all. Goodbye.",
+        "reference_id": "NONE",
+        "reference": null,
+        "reference_scope": "NONE",
+        "purpose": "END",
+        "request_text": "Thank you, that is all. Goodbye.",
+        "related_requests": [],
+        "request_documents": [],
+        "input_preserved": true,
+        "supervisor_choice": null,
+        "contact_sources": {},
+        "retrieval_original_query": null,
+        "retrieval_documents": [],
+        "retrieval_scope": null,
+        "retrieval_mode": "NOT_REQUESTED",
+        "retrieval_s": 0,
+        "partial": false,
+        "warning": null,
+        "error": null,
+        "seconds": 0.668,
+        "model_calls": 1,
+        "ended": true,
+        "pending": null,
+        "requests": []
+      }
+    }
+  ]
+}

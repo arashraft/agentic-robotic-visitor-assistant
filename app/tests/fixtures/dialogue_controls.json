@@ -1,0 +1,1320 @@
+{
+  "cases": [
+    {
+      "turn": 1,
+      "user": "What type of projects do you have in the lab?",
+      "decision": {
+        "act": "RECOMMEND",
+        "content": "CONTENT",
+        "detail": false,
+        "handoff_topic": "projects in the lab",
+        "recipient": "NONE",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "What type of projects do you have in the lab?",
+        "query": "What type of projects do you have in the lab?",
+        "request_text": "What type of projects do you have in the lab?",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "The lab focuses on connected autonomous vehicles and networked systems, including the Unitree Go1 visitor assistant and a custom excavation quadruped for UCF Lunabotics.\n\nThese projects involve robotics, perception, autonomy, and real-time environmental awareness, with ongoing development and integration work.",
+        "passages": [
+          "lab-lab-overview:6182a43116b461",
+          "projects-go1-visitor-assistant:2af9c4d0ba2562",
+          "projects-lunabotics:4755c17f3fa35c",
+          "lab-research-overview:87c8ca9934ab77",
+          "projects-go1-visitor-assistant:7dcf068824c5a8"
+        ],
+        "documents": [
+          "projects-go1-visitor-assistant",
+          "projects-lunabotics"
+        ],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 2,
+      "user": "Can you explain that quadruped project?",
+      "decision": {
+        "act": "RECOMMEND",
+        "content": "CONTENT",
+        "detail": true,
+        "handoff_topic": "UCF Lunabotics: custom excavation quadruped",
+        "recipient": "arash",
+        "reference": "TOPIC_2"
+      },
+      "context": {
+        "user": "Can you explain that quadruped project?",
+        "query": "Can you explain that quadruped project?\nReferenced visitor request: What type of projects do you have in the lab?",
+        "request_text": "Can you explain that quadruped project?",
+        "related_requests": [
+          "What type of projects do you have in the lab?"
+        ],
+        "request_documents": [],
+        "assistant": "The quadruped project is UCF Lunabotics, developing a custom legged robot for excavation tasks. It involves physical robot design, locomotion, control, and intelligent autonomy. The robot is still in development and aims to participate in NASA Lunabotics competitions, with research focused on task coordination and information sharing among robots.\n\nThe project combines robotics, software integration, and intelligent autonomy to enable a robot to interpret requests, manage tasks, and seek human guidance. It is part of broader research in cooperative robotics, not yet deployed or validated for real-world excavation.\n\nThe lab's work on this quadruped is ongoing; details like excavation tools, digging depth, or payload are not specified in available records. Arash Raftari is the technical contact for this project.",
+        "passages": [
+          "projects-lunabotics:1aa2aa3b142ff6",
+          "projects-lunabotics:4755c17f3fa35c",
+          "projects-lunabotics:6a296c95f7309b",
+          "projects-lunabotics:5230ffc9aa4b37"
+        ],
+        "documents": [
+          "projects-lunabotics"
+        ],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": {
+          "kind": "REQUEST",
+          "usage": "FOLLOW_UP",
+          "documents": [],
+          "titles": [],
+          "visitor_request": "What type of projects do you have in the lab?",
+          "related_requests": []
+        }
+      }
+    },
+    {
+      "turn": 3,
+      "user": "I want to know about the details of the excavation tools. Can you ask the supervisor?",
+      "decision": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "handoff_topic": "excavation tools",
+        "recipient": "arash",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "Can you explain that quadruped project?",
+        "query": "Can you explain that quadruped project?\nReferenced visitor request: What type of projects do you have in the lab?",
+        "request_text": "Can you explain that quadruped project?",
+        "related_requests": [
+          "What type of projects do you have in the lab?"
+        ],
+        "request_documents": [],
+        "assistant": "The quadruped project is UCF Lunabotics, developing a custom legged robot for excavation tasks. It involves physical robot design, locomotion, control, and intelligent autonomy. The robot is still in development and aims to participate in NASA Lunabotics competitions, with research focused on task coordination and information sharing among robots.\n\nThe project combines robotics, software integration, and intelligent autonomy to enable a robot to interpret requests, manage tasks, and seek human guidance. It is part of broader research in cooperative robotics, not yet deployed or validated for real-world excavation.\n\nThe lab's work on this quadruped is ongoing; details like excavation tools, digging depth, or payload are not specified in available records. Arash Raftari is the technical contact for this project.",
+        "passages": [
+          "projects-lunabotics:1aa2aa3b142ff6",
+          "projects-lunabotics:4755c17f3fa35c",
+          "projects-lunabotics:6a296c95f7309b",
+          "projects-lunabotics:5230ffc9aa4b37"
+        ],
+        "documents": [
+          "projects-lunabotics"
+        ],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": {
+          "kind": "REQUEST",
+          "usage": "FOLLOW_UP",
+          "documents": [],
+          "titles": [],
+          "visitor_request": "What type of projects do you have in the lab?",
+          "related_requests": []
+        }
+      }
+    },
+    {
+      "turn": 4,
+      "user": "The details of the excavation tools in the quadruped.",
+      "decision": {
+        "act": "RECOMMEND",
+        "content": "CONTENT",
+        "detail": true,
+        "handoff_topic": "excavation tools in the quadruped",
+        "recipient": "arash",
+        "reference": "TOPIC_1"
+      },
+      "context": {
+        "user": "The details of the excavation tools in the quadruped.",
+        "query": "The details of the excavation tools in the quadruped.",
+        "request_text": "The details of the excavation tools in the quadruped.",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "The excavation tools in the quadruped are not specified in the available records. Details such as tool type, material, or mechanism require confirmation from the mechanics and locomotion team, led by Liam.\n\nArash Raftari, the autonomy lead and technical contact, has described simulation work using CARA2 and MuJoCo, but this does not confirm physical tool implementation or validated hardware performance.\n\nThe project is still in development, and specific excavation tool details are pending finalization by the mechanics and locomotion team.",
+        "passages": [
+          "projects-lunabotics:1d22c2abe4cd45",
+          "projects-lunabotics:1aa2aa3b142ff6",
+          "projects-lunabotics:4755c17f3fa35c",
+          "projects-lunabotics:d46734cf86fa2b",
+          "projects-lunabotics:06003d920b4495"
+        ],
+        "documents": [
+          "projects-lunabotics"
+        ],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 5,
+      "user": "Can you ask the supervisor that question?",
+      "decision": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "handoff_topic": null,
+        "recipient": "arash",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "The details of the excavation tools in the quadruped.",
+        "query": "The details of the excavation tools in the quadruped.\nSubject: UCF Lunabotics: custom excavation quadruped",
+        "request_text": "The details of the excavation tools in the quadruped.",
+        "related_requests": [],
+        "request_documents": [
+          "projects-lunabotics"
+        ],
+        "assistant": "The excavation tools in the quadruped are not specified in the available records. Details such as tool type, material, or mechanism require confirmation from the mechanics and locomotion team, led by Liam.\n\nArash Raftari, the autonomy lead and technical contact, has described simulation work using CARA2 and MuJoCo, but this does not confirm physical tool implementation or validated hardware performance.\n\nThe project is still in development, and specific excavation tool details are pending finalization by the mechanics and locomotion team.",
+        "passages": [],
+        "documents": [
+          "projects-lunabotics"
+        ],
+        "anchor_documents": [
+          "projects-lunabotics"
+        ],
+        "source": "CONSULTATION_QUESTION",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 6,
+      "user": "Have another question. Are you working on vehicular autonomy?",
+      "decision": {
+        "act": "RECOMMEND",
+        "content": "CONTENT",
+        "detail": false,
+        "handoff_topic": "vehicular autonomy",
+        "recipient": "NONE",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "Have another question. Are you working on vehicular autonomy?",
+        "query": "Have another question. Are you working on vehicular autonomy?",
+        "request_text": "Have another question. Are you working on vehicular autonomy?",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "Yes, CAVREL is actively working on vehicular autonomy, including cooperative perception, trajectory prediction, and vehicular communication.\n\nThe research involves AI-driven systems like cooperative LiDAR detection and trajectory prediction, led by Professor Yaser Fallah.",
+        "passages": [
+          "lab-lab-overview:6182a43116b461",
+          "lab-research-overview:e958ff5e8e2da7",
+          "papers-robustness-marl:60d342785b7a00",
+          "papers-congestion-fairness:0cf3a6cf817e53"
+        ],
+        "documents": [],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 7,
+      "user": "Can you explain the cooperative perception project?",
+      "decision": {
+        "act": "RESPOND",
+        "content": "CONTENT",
+        "detail": true,
+        "handoff_topic": null,
+        "recipient": "NONE",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "Can you explain the cooperative perception project?",
+        "query": "Can you explain the cooperative perception project?",
+        "request_text": "Can you explain the cooperative perception project?",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "The cooperative perception project involves vehicles sharing intermediate neural features, like LiDAR detections, to improve object recognition accuracy. This method reduces sensitivity to GPS noise and enhances performance with more collaborators, as studied in FS-COD and PolyCode frameworks.\n\nIt enables vehicles to jointly perceive their environment by exchanging and fusing perception data, improving reliability and robustness in autonomous driving scenarios.\n\nYaser Fallah leads this research, focusing on cooperative AI for automated driving and wireless networking.",
+        "passages": [
+          "papers-dfs-volumetric:29b109d64bbdaf",
+          "lab-research-overview:e958ff5e8e2da7",
+          "papers-polycode:7f165efcc38725",
+          "lab-fallah-research:bf7875eba42c98",
+          "lab-lab-overview:6182a43116b461"
+        ],
+        "documents": [
+          "papers-fscod",
+          "papers-polycode"
+        ],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 8,
+      "user": "Can you explain FSCOD more?",
+      "decision": {
+        "act": "RESPOND",
+        "content": "CONTENT",
+        "detail": true,
+        "handoff_topic": null,
+        "recipient": "NONE",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "Can you explain FSCOD more?",
+        "query": "Can you explain FSCOD more?",
+        "request_text": "Can you explain FSCOD more?",
+        "related_requests": [],
+        "request_documents": [
+          "papers-fscod"
+        ],
+        "assistant": "FSCOD stands for Cooperative LIDAR Object Detection via Feature Sharing in Deep Networks. It allows vehicles to share processed LiDAR features instead of raw sensor data, improving object detection when individual sensors have limited visibility. The system rotates LiDAR points into a bird's-eye view, extracts features using a convolutional network, and combines shared features with local data for detection.\n\nThe number of output channels in the feature extractor controls how much data is transmitted between vehicles, balancing communication load and detection accuracy.\n\nFSCOD does not switch between raw-data and final-detection sharing; it consistently shares intermediate neural features for cooperative detection.",
+        "passages": [
+          "papers-fscod:bf260458cf5f00",
+          "papers-fscod:9dd4805f056bb0"
+        ],
+        "documents": [
+          "papers-fscod"
+        ],
+        "anchor_documents": [
+          "papers-fscod"
+        ],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 9,
+      "user": "Can you explain its architecture?",
+      "decision": {
+        "act": "RESPOND",
+        "content": "CONTENT",
+        "detail": true,
+        "handoff_topic": null,
+        "recipient": "NONE",
+        "reference": "PREVIOUS_REQUEST"
+      },
+      "context": {
+        "user": "Can you explain its architecture?",
+        "query": "Can you explain its architecture?\nReferenced subject: Cooperative LIDAR Object Detection via Feature Sharing in Deep Networks\nReferenced visitor request: Can you explain FSCOD more?",
+        "request_text": "Can you explain its architecture?",
+        "related_requests": [
+          "Can you explain FSCOD more?"
+        ],
+        "request_documents": [
+          "papers-fscod"
+        ],
+        "assistant": "The architecture rotates LiDAR points into a bird's-eye view, extracts features via a convolutional network, and shares these intermediate neural features between vehicles. Received features are translated to each vehicle's frame and combined with local data before detection. The number of output channels in the feature extractor controls transmitted data volume, balancing communication load and detection accuracy.\n\nThis design allows vehicles to improve object detection when sensors have limited visibility by sharing processed features, reducing raw data transmission and computational burden.\n\nThe system does not switch between raw-data and final-detection sharing; it consistently uses intermediate neural features for cooperative detection.",
+        "passages": [
+          "papers-fscod:9dd4805f056bb0",
+          "papers-fscod:bf260458cf5f00"
+        ],
+        "documents": [
+          "papers-fscod"
+        ],
+        "anchor_documents": [
+          "papers-fscod"
+        ],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": {
+          "kind": "REQUEST",
+          "usage": "FOLLOW_UP",
+          "documents": [
+            "papers-fscod"
+          ],
+          "titles": [
+            "Cooperative LIDAR Object Detection via Feature Sharing in Deep Networks"
+          ],
+          "visitor_request": "Can you explain FSCOD more?",
+          "related_requests": []
+        }
+      }
+    },
+    {
+      "turn": 10,
+      "user": "Do you know the number of convolutional layers in that architecture?",
+      "decision": {
+        "act": "RECOMMEND",
+        "content": "CONTENT",
+        "detail": true,
+        "handoff_topic": "Cooperative LIDAR Object Detection via Feature Sharing in Deep Networks",
+        "recipient": "arash",
+        "reference": "TOPIC_1"
+      },
+      "context": {
+        "user": "Do you know the number of convolutional layers in that architecture?",
+        "query": "Do you know the number of convolutional layers in that architecture?",
+        "request_text": "Do you know the number of convolutional layers in that architecture?",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "The records do not specify the number of convolutional layers in the architecture.\n\nGENERAL",
+        "passages": [
+          "papers-fscod:9dd4805f056bb0",
+          "papers-convoynext:899aa653415be4",
+          "projects-lunabotics:4755c17f3fa35c",
+          "lab-lab-overview:6182a43116b461",
+          "papers-dom-architecture:6bd66b64af7970",
+          "papers-hybrid-gp-architecture:5c1aeca6276c6f"
+        ],
+        "documents": [],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 11,
+      "user": "Can you ask that from a supervisor?",
+      "decision": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "handoff_topic": "none",
+        "recipient": "NONE",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "Do you know the number of convolutional layers in that architecture?",
+        "query": "Do you know the number of convolutional layers in that architecture?",
+        "request_text": "Do you know the number of convolutional layers in that architecture?",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "The records do not specify the number of convolutional layers in the architecture.\n\nGENERAL",
+        "passages": [
+          "papers-fscod:9dd4805f056bb0",
+          "papers-convoynext:899aa653415be4",
+          "projects-lunabotics:4755c17f3fa35c",
+          "lab-lab-overview:6182a43116b461",
+          "papers-dom-architecture:6bd66b64af7970",
+          "papers-hybrid-gp-architecture:5c1aeca6276c6f"
+        ],
+        "documents": [],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 12,
+      "user": "who is available as supervisor.",
+      "decision": {
+        "act": "RECOMMEND",
+        "content": "CONTACT",
+        "detail": false,
+        "handoff_topic": "supervisor",
+        "recipient": "NONE",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "who is available as supervisor.",
+        "query": "who is available as supervisor.",
+        "request_text": "who is available as supervisor.",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "The current supervisor availability is not specified in the records. Arash is the technical contact for the Go1 assistant, but live availability status is not documented.\n\nFor real-time supervisor availability, please consult the lab's live system or contact Professor Yaser Fallah directly.",
+        "passages": [
+          "projects-go1-visitor-assistant:56e17efab28edc",
+          "projects-go1-visitor-assistant:7dcf068824c5a8",
+          "projects-go1-visitor-assistant:2af9c4d0ba2562",
+          "lab-lab-overview:6182a43116b461",
+          "lab-fallah-research:bf7875eba42c98",
+          "operations-lab-administration:25828b276a9689"
+        ],
+        "documents": [
+          "projects-go1-visitor-assistant"
+        ],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 13,
+      "user": "So can you ask that question from someone?",
+      "decision": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "handoff_topic": "none",
+        "recipient": "arash",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "So can you ask that question from someone?",
+        "query": "So can you ask that question from someone?",
+        "request_text": "So can you ask that question from someone?",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "Yes, the Unitree Go1 visitor assistant can ask supported questions and seek a relevant available supervisor when the knowledge base is insufficient.\n\nThe robot uses the visitor’s saved identity to request help and does not require a new gesture to return with a supervisor’s answer.",
+        "passages": [
+          "projects-go1-visitor-assistant:7dcf068824c5a8",
+          "projects-go1-visitor-assistant:2af9c4d0ba2562",
+          "projects-go1-visitor-assistant:04f9ddcbbee037",
+          "projects-go1-visitor-assistant:593a83a7a5a52b"
+        ],
+        "documents": [
+          "projects-go1-visitor-assistant"
+        ],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 14,
+      "user": "I meant my question about the number of convolutional layers.",
+      "decision": {
+        "act": "RECOMMEND",
+        "content": "CONTENT",
+        "detail": false,
+        "handoff_topic": "number of convolutional layers",
+        "recipient": "arash",
+        "reference": "TOPIC_1"
+      },
+      "context": {
+        "user": "I meant my question about the number of convolutional layers.",
+        "query": "I meant my question about the number of convolutional layers.",
+        "request_text": "I meant my question about the number of convolutional layers.",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "The records do not specify the number of convolutional layers in the lab's systems.\n\nYou are welcome.",
+        "passages": [
+          "papers-fscod:9dd4805f056bb0",
+          "papers-fscod:bf260458cf5f00",
+          "lab-lab-overview:6182a43116b461"
+        ],
+        "documents": [
+          "papers-fscod"
+        ],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 15,
+      "user": "Can you ask that question from someone?",
+      "decision": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "handoff_topic": null,
+        "recipient": "NONE",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "I meant my question about the number of convolutional layers.",
+        "query": "I meant my question about the number of convolutional layers.\nSubject: Cooperative LIDAR Object Detection via Feature Sharing in Deep Networks",
+        "request_text": "I meant my question about the number of convolutional layers.",
+        "related_requests": [],
+        "request_documents": [
+          "papers-fscod"
+        ],
+        "assistant": "The records do not specify the number of convolutional layers in the lab's systems.\n\nYou are welcome.",
+        "passages": [],
+        "documents": [
+          "papers-fscod"
+        ],
+        "anchor_documents": [
+          "papers-fscod"
+        ],
+        "source": "CONSULTATION_QUESTION",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 16,
+      "user": "I have another question. Do you have any available position for hiring?",
+      "decision": {
+        "act": "RECOMMEND",
+        "content": "CONTACT",
+        "detail": false,
+        "handoff_topic": "hiring positions",
+        "recipient": "arash",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "I have another question. Do you have any available position for hiring?",
+        "query": "I have another question. Do you have any available position for hiring?",
+        "request_text": "I have another question. Do you have any available position for hiring?",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "The lab does not currently have open positions for hiring. For updates, please contact Dr. Yaser Fallah directly.\n\nGENERAL",
+        "passages": [
+          "operations-lab-administration:25828b276a9689",
+          "operations-lab-administration:de98ef18e4a6b8",
+          "lab-lab-overview:6182a43116b461"
+        ],
+        "documents": [
+          "operations-lab-administration"
+        ],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 17,
+      "user": "Do you need to cook in the lab?",
+      "decision": {
+        "act": "RESPOND",
+        "content": "CONTENT",
+        "detail": false,
+        "handoff_topic": null,
+        "recipient": "NONE",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "Do you need to cook in the lab?",
+        "query": "Do you need to cook in the lab?",
+        "request_text": "Do you need to cook in the lab?",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "No, cooking is not required or available in the lab.\n\nThe lab focuses on autonomous vehicle and robotics research, not food preparation.",
+        "passages": [
+          "lab-lab-overview:6182a43116b461",
+          "projects-go1-visitor-assistant:2af9c4d0ba2562",
+          "projects-lunabotics:6a296c95f7309b",
+          "papers-convoynext:331e67b15e8072",
+          "operations-lab-administration:de98ef18e4a6b8",
+          "projects-go1-visitor-assistant:7dcf068824c5a8"
+        ],
+        "documents": [],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 18,
+      "user": "What about someone cooking the cooperative vehicle?",
+      "decision": {
+        "act": "RECOMMEND",
+        "content": "CONTACT",
+        "detail": false,
+        "handoff_topic": "cooking the cooperative vehicle",
+        "recipient": "arash",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "What about someone cooking the cooperative vehicle?",
+        "query": "What about someone cooking the cooperative vehicle?",
+        "request_text": "What about someone cooking the cooperative vehicle?",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "The cooperative vehicle does not involve cooking; it refers to autonomous vehicles sharing data for safe, efficient driving. No lab activity includes cooking as a function.\n\nGENERAL",
+        "passages": [
+          "lab-lab-overview:6182a43116b461",
+          "papers-adaptive-content:96b78627839d00",
+          "papers-convoynext:331e67b15e8072",
+          "papers-fscod:bf260458cf5f00",
+          "papers-altruistic-a2c:37ceb4ddc3c0f1",
+          "papers-prediction-context:104f6e0e20745f"
+        ],
+        "documents": [],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 19,
+      "user": "Can you give me a recipe for basil?",
+      "decision": {
+        "act": "RESPOND",
+        "content": "CONTENT",
+        "detail": false,
+        "handoff_topic": null,
+        "recipient": "NONE",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "Can you give me a recipe for basil?",
+        "query": "Can you give me a recipe for basil?",
+        "request_text": "Can you give me a recipe for basil?",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "I'm sorry, but the lab records do not contain a recipe for basil.",
+        "passages": [
+          "lab-lab-overview:6182a43116b461",
+          "papers-convoynext:331e67b15e8072",
+          "papers-error-driven:317711b0a35b80"
+        ],
+        "documents": [],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 20,
+      "user": "So what can you give me a recipe for pizza?",
+      "decision": {
+        "act": "RESPOND",
+        "content": "CONTENT",
+        "detail": false,
+        "handoff_topic": null,
+        "recipient": "NONE",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "So what can you give me a recipe for pizza?",
+        "query": "So what can you give me a recipe for pizza?",
+        "request_text": "So what can you give me a recipe for pizza?",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "I cannot provide a pizza recipe as it is not related to CAVREL's research or documented activities.",
+        "passages": [
+          "lab-lab-overview:6182a43116b461",
+          "papers-dfs-volumetric:29b109d64bbdaf",
+          "papers-caa-gmm:522bc7f0e2a6e8"
+        ],
+        "documents": [],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 21,
+      "user": "What is adaptive control?",
+      "decision": {
+        "act": "RESPOND",
+        "content": "CONTENT",
+        "detail": false,
+        "handoff_topic": null,
+        "recipient": "NONE",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "What is adaptive control?",
+        "query": "What is adaptive control?",
+        "request_text": "What is adaptive control?",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "Adaptive control is a method where a system adjusts its control parameters in real time based on changing conditions or uncertainties, ensuring stable and effective performance without requiring precise models of the system.\n\nIt is used in vehicle systems to reduce unnecessary communication by transmitting data only when needed, improving efficiency and responsiveness.",
+        "passages": [
+          "papers-control-centric:c5ff7518f24460",
+          "papers-mpc-loss:a8369102a1adb7",
+          "papers-channel-occupancy:956e6df3c97acb"
+        ],
+        "documents": [],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 22,
+      "user": "Did you have a project on that in your lab?",
+      "decision": {
+        "act": "RECOMMEND",
+        "content": "CONTACT",
+        "detail": false,
+        "handoff_topic": "project on adaptive control",
+        "recipient": "arash",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "Did you have a project on that in your lab?",
+        "query": "Did you have a project on that in your lab?",
+        "request_text": "Did you have a project on that in your lab?",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "Yes, we have a project on visitor interaction using a Unitree Go1 robot, which helps answer visitor questions and connects them to available supervisors.\n\nGENERAL",
+        "passages": [
+          "projects-go1-visitor-assistant:2af9c4d0ba2562",
+          "projects-lunabotics:98b5109c5c0775",
+          "lab-research-overview:87c8ca9934ab77",
+          "lab-lab-overview:6182a43116b461"
+        ],
+        "documents": [
+          "projects-go1-visitor-assistant"
+        ],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 23,
+      "user": "Was it related to auto-optive control?",
+      "decision": {
+        "act": "RECOMMEND",
+        "content": "CONTENT",
+        "detail": false,
+        "handoff_topic": "auto-optive control",
+        "recipient": "arash",
+        "reference": "TOPIC_1"
+      },
+      "context": {
+        "user": "Was it related to auto-optive control?",
+        "query": "Was it related to auto-optive control?",
+        "request_text": "Was it related to auto-optive control?",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "No, the research at CAVREL is not related to auto-optive control. The lab focuses on communication and control in connected and autonomous vehicles, such as cooperative adaptive cruise control and information flow topologies, as detailed in the papers.\n\nGENERAL",
+        "passages": [
+          "papers-control-centric:c5ff7518f24460",
+          "papers-adaptive-content:96b78627839d00",
+          "papers-platoon-network:c2f01ac65276e5",
+          "lab-lab-overview:6182a43116b461"
+        ],
+        "documents": [],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 24,
+      "user": "Can you explain that Cooperative Adoptive Cruise Control project?",
+      "decision": {
+        "act": "RESPOND",
+        "content": "CONTENT",
+        "detail": true,
+        "handoff_topic": null,
+        "recipient": "NONE",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "Can you explain that Cooperative Adoptive Cruise Control project?",
+        "query": "Can you explain that Cooperative Adoptive Cruise Control project?\nReferenced visitor request: Was it related to auto-optive control?",
+        "request_text": "Can you explain that Cooperative Adoptive Cruise Control project?",
+        "related_requests": [
+          "Was it related to auto-optive control?"
+        ],
+        "request_documents": [],
+        "assistant": "Cooperative Adaptive Cruise Control (CACC) is a system where vehicles communicate to maintain safe distances and smooth traffic flow. It uses event-triggered communication based on control needs, reducing transmission frequency by 47% in simulations while keeping speed variation under 1%. The research at CAVREL focuses on optimizing communication and control in such systems, including handling communication loss and adaptive content selection.\n\nThe project involves vehicles sharing data like velocity and position to coordinate movements. It uses model-based prediction and control-aware communication, allowing for efficient, responsive driving with minimal communication overhead. Experiments show improved string stability and comfort under disturbances.\n\nCAVREL's work on CACC emphasizes separating communication and control systems, enabling flexible testing with different network topologies. This allows researchers to study how vehicles cooperate in real-world traffic scenarios.",
+        "passages": [
+          "papers-control-centric:c5ff7518f24460",
+          "papers-mpc-loss:a8369102a1adb7",
+          "papers-adaptive-content:96b78627839d00",
+          "papers-convoynext:899aa653415be4"
+        ],
+        "documents": [],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": {
+          "kind": "REQUEST",
+          "usage": "FOLLOW_UP",
+          "documents": [],
+          "titles": [],
+          "visitor_request": "Was it related to auto-optive control?",
+          "related_requests": []
+        }
+      }
+    },
+    {
+      "turn": 25,
+      "user": "If I have a question about that project, whom should I talk to?",
+      "decision": {
+        "act": "RECOMMEND",
+        "content": "CONTACT",
+        "detail": false,
+        "handoff_topic": "that project",
+        "recipient": "arash",
+        "reference": "PREVIOUS_REQUEST"
+      },
+      "context": {
+        "user": "If I have a question about that project, whom should I talk to?",
+        "query": "If I have a question about that project, whom should I talk to?",
+        "request_text": "If I have a question about that project, whom should I talk to?",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "For the UCF Lunabotics project, you should talk to Arash. He is the technical contact for both the Go1 visitor-assistant integration and the custom quadruped project.\n\nFor lab-level matters like funding or hiring, contact Dr. Yaser Fallah.",
+        "passages": [
+          "lab-research-overview:87c8ca9934ab77",
+          "projects-lunabotics:79ce6f49ff3a9e",
+          "projects-lunabotics:f9b3c64503b318",
+          "operations-lab-administration:de98ef18e4a6b8"
+        ],
+        "documents": [
+          "projects-go1-visitor-assistant",
+          "projects-lunabotics"
+        ],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 26,
+      "user": "I meant the Cooperative Adoptive Cruise Control project.",
+      "decision": {
+        "act": "RECOMMEND",
+        "content": "CONTACT",
+        "detail": false,
+        "handoff_topic": "Cooperative Adoptive Cruise Control project",
+        "recipient": "arash",
+        "reference": "TOPIC_2"
+      },
+      "context": {
+        "user": "I meant the Cooperative Adoptive Cruise Control project.",
+        "query": "I meant the Cooperative Adoptive Cruise Control project.",
+        "request_text": "I meant the Cooperative Adoptive Cruise Control project.",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "The Cooperative Adaptive Cruise Control (CACC) project focuses on optimizing vehicle communication based on control needs, reducing transmission frequency by 47% in simulations while maintaining less than 1% speed variation.\n\nIt uses model-based prediction and event-triggered communication, allowing vehicles to share only necessary data, improving efficiency and responsiveness.",
+        "passages": [
+          "papers-control-centric:c5ff7518f24460",
+          "papers-control-centric:4bff247606a3af",
+          "papers-convoynext:899aa653415be4"
+        ],
+        "documents": [],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 27,
+      "user": "What type of prediction model they use in that project?",
+      "decision": {
+        "act": "RECOMMEND",
+        "content": "CONTENT",
+        "detail": true,
+        "handoff_topic": "prediction model in Cooperative Adaptive Cruise Control project",
+        "recipient": "arash",
+        "reference": "PREVIOUS_REQUEST"
+      },
+      "context": {
+        "user": "What type of prediction model they use in that project?",
+        "query": "What type of prediction model they use in that project?\nReferenced visitor request: I meant the Cooperative Adoptive Cruise Control project.",
+        "request_text": "What type of prediction model they use in that project?",
+        "related_requests": [
+          "I meant the Cooperative Adoptive Cruise Control project."
+        ],
+        "request_documents": [],
+        "assistant": "The project uses model-based prediction, specifically hybrid Gaussian process (HGP) prediction, to forecast vehicle trajectories. This model compensates for missing or noisy sensor data and integrates context-aware maps and online driver model updates for improved accuracy.\n\nIn the Cooperative Adaptive Cruise Control (CACC) system, hybrid Gaussian process (HGP) models are used to predict vehicle motion, combining context-aware maps with dynamic driver behavior modeling for robust trajectory forecasting.\n\nThe prediction model is a hybrid Gaussian process (HGP) that integrates context-aware maps and online driver model adaptation. It forecasts trajectories under missing or noisy observations, ensuring reliable safety and coordination among vehicles.",
+        "passages": [
+          "papers-prediction-context:6add9fc9b0c990",
+          "papers-prediction-context:104f6e0e20745f",
+          "papers-control-centric:c5ff7518f24460"
+        ],
+        "documents": [],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": {
+          "kind": "REQUEST",
+          "usage": "FOLLOW_UP",
+          "documents": [],
+          "titles": [],
+          "visitor_request": "I meant the Cooperative Adoptive Cruise Control project.",
+          "related_requests": []
+        }
+      }
+    },
+    {
+      "turn": 28,
+      "user": "What was their kernel in the Gaussian process?",
+      "decision": {
+        "act": "RECOMMEND",
+        "content": "CONTENT",
+        "detail": true,
+        "handoff_topic": "kernel in the Gaussian process",
+        "recipient": "arash",
+        "reference": "PREVIOUS_REQUEST"
+      },
+      "context": {
+        "user": "What was their kernel in the Gaussian process?",
+        "query": "What was their kernel in the Gaussian process?",
+        "request_text": "What was their kernel in the Gaussian process?",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "The paper does not specify the exact kernel used in the Gaussian process; it references a 'finite size Gaussian process kernel bank' but does not define or name the kernels.\n\nGeneral Gaussian process kernels like RBF (Radial Basis Function) are commonly used, but the specific kernel is not documented in the provided records.\n\nUnknown.",
+        "passages": [
+          "papers-prediction-gp:80ebc65fefb11c",
+          "papers-hybrid-gp-architecture:5c1aeca6276c6f",
+          "papers-prediction-context:6add9fc9b0c990",
+          "papers-caa-gmm:2fd82ac286f978"
+        ],
+        "documents": [],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 29,
+      "user": "Can Young ask that question from a supervisor and bring me the reply?",
+      "decision": {
+        "act": "SEND",
+        "content": "CONTACT",
+        "detail": false,
+        "handoff_topic": "ask that question from a supervisor",
+        "recipient": "arash",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "Can Young ask that question from a supervisor and bring me the reply?",
+        "query": "Can Young ask that question from a supervisor and bring me the reply?\nReferenced visitor request: What was their kernel in the Gaussian process?",
+        "request_text": "Can Young ask that question from a supervisor and bring me the reply?",
+        "related_requests": [
+          "What was their kernel in the Gaussian process?"
+        ],
+        "request_documents": [],
+        "assistant": "The records do not specify if Young is a supervisor or has the authority to ask questions. The visitor assistant can seek a supervisor’s reply, but no record confirms Young’s role or capability in this process.\n\nUnknown.",
+        "passages": [
+          "lab-lab-overview:6182a43116b461",
+          "projects-go1-visitor-assistant:593a83a7a5a52b",
+          "projects-lunabotics:98b5109c5c0775",
+          "projects-go1-visitor-assistant:04f9ddcbbee037"
+        ],
+        "documents": [],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": {
+          "kind": "REQUEST",
+          "usage": "FOLLOW_UP",
+          "documents": [],
+          "titles": [],
+          "visitor_request": "What was their kernel in the Gaussian process?",
+          "related_requests": []
+        }
+      }
+    },
+    {
+      "turn": 30,
+      "user": "What is Inverse Kinematics?",
+      "decision": {
+        "act": "RESPOND",
+        "content": "CONTENT",
+        "detail": false,
+        "handoff_topic": null,
+        "recipient": "NONE",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "What is Inverse Kinematics?",
+        "query": "What is Inverse Kinematics?",
+        "request_text": "What is Inverse Kinematics?",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "Inverse kinematics is the process of determining the joint angles of a robotic system needed to place its end-effector at a desired position and orientation. It's the reverse of forward kinematics, which calculates position from angles.\n\nThe lab's Go1 platform uses such methods for perception and interaction, though specific implementation details are not documented.",
+        "passages": [
+          "lab-lab-overview:6182a43116b461",
+          "papers-prediction-altruism:9b59f551f26903",
+          "projects-lunabotics:79ce6f49ff3a9e",
+          "projects-go1-visitor-assistant:2af9c4d0ba2562",
+          "lab-research-overview:87c8ca9934ab77"
+        ],
+        "documents": [
+          "projects-go1-visitor-assistant"
+        ],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 31,
+      "user": "Did you use Inverse Kinematics in the Lunabotics Quadruple?",
+      "decision": {
+        "act": "RECOMMEND",
+        "content": "CONTACT",
+        "detail": false,
+        "handoff_topic": "Lunabotics Quadruple",
+        "recipient": "arash",
+        "reference": "TOPIC_1"
+      },
+      "context": {
+        "user": "Did you use Inverse Kinematics in the Lunabotics Quadruple?",
+        "query": "Did you use Inverse Kinematics in the Lunabotics Quadruple?",
+        "request_text": "Did you use Inverse Kinematics in the Lunabotics Quadruple?",
+        "related_requests": [],
+        "request_documents": [
+          "projects-lunabotics"
+        ],
+        "assistant": "The lab records do not specify whether inverse kinematics was used in the Lunabotics Quadruple. However, it is a key technique in legged robot control for determining joint angles to achieve desired foot positions.\n\nGENERAL",
+        "passages": [
+          "projects-lunabotics:f9b3c64503b318",
+          "projects-lunabotics:79ce6f49ff3a9e",
+          "projects-lunabotics:d46734cf86fa2b",
+          "lab-lab-overview:6182a43116b461"
+        ],
+        "documents": [
+          "projects-lunabotics"
+        ],
+        "anchor_documents": [
+          "projects-lunabotics"
+        ],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 32,
+      "user": "Can you ask that question from a supervisor?",
+      "decision": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "handoff_topic": null,
+        "recipient": "NONE",
+        "reference": "PREVIOUS_REQUEST"
+      },
+      "context": {
+        "user": "Did you use Inverse Kinematics in the Lunabotics Quadruple?",
+        "query": "Did you use Inverse Kinematics in the Lunabotics Quadruple?\nSubject: UCF Lunabotics: custom excavation quadruped",
+        "request_text": "Did you use Inverse Kinematics in the Lunabotics Quadruple?",
+        "related_requests": [],
+        "request_documents": [
+          "projects-lunabotics"
+        ],
+        "assistant": "The lab records do not specify whether inverse kinematics was used in the Lunabotics Quadruple. However, it is a key technique in legged robot control for determining joint angles to achieve desired foot positions.\n\nGENERAL",
+        "passages": [],
+        "documents": [
+          "projects-lunabotics"
+        ],
+        "anchor_documents": [
+          "projects-lunabotics"
+        ],
+        "source": "CONSULTATION_QUESTION",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 33,
+      "user": "Did you work on CB2X channel modeling?",
+      "decision": {
+        "act": "RECOMMEND",
+        "content": "CONTACT",
+        "detail": false,
+        "handoff_topic": "CB2X channel modeling",
+        "recipient": "arash",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "Did you work on CB2X channel modeling?",
+        "query": "Did you work on CB2X channel modeling?",
+        "request_text": "Did you work on CB2X channel modeling?",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "The lab has not documented work on CB2X channel modeling. However, it has conducted research on C-V2X erasure links and packet-level channel modeling using Markov models and Gaussian processes.\n\nCB2X is not mentioned in the records, and no specific modeling of CB2X channels is documented. The lab's work focuses on C-V2X, not CB2X.",
+        "passages": [
+          "papers-markov-links:e1736f7404175b",
+          "papers-hybrid-gp-architecture:5c1aeca6276c6f",
+          "papers-cv2x-spatiotemporal:00e99d8a596676"
+        ],
+        "documents": [],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 34,
+      "user": "Can you explain that channel modeling for CV2X?",
+      "decision": {
+        "act": "RESPOND",
+        "content": "CONTENT",
+        "detail": true,
+        "handoff_topic": null,
+        "recipient": "NONE",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "Can you explain that channel modeling for CV2X?",
+        "query": "Can you explain that channel modeling for CV2X?\nReferenced visitor request: Did you work on CB2X channel modeling?",
+        "request_text": "Can you explain that channel modeling for CV2X?",
+        "related_requests": [
+          "Did you work on CB2X channel modeling?"
+        ],
+        "request_documents": [],
+        "assistant": "Channel modeling for CV2X involves simulating how wireless signals behave in vehicle-to-everything (V2X) communications. It uses models like finite-state Markov chains to represent packet erasures and their temporal patterns, and Gaussian processes to predict communication performance. These models help analyze stability and reliability in dense traffic, especially for safety-critical applications.\n\nThe lab focuses on C-V2X, not CB2X. No specific CB2X channel modeling is documented. Research includes packet-level erasure modeling and spatio-temporal dynamics to ensure reliable communication in real-world traffic conditions.\n\nThis modeling helps evaluate platoon stability, message delivery under congestion, and the timing of safety messages. It supports designing robust V2X systems for autonomous vehicles by predicting how signals behave under varying conditions.",
+        "passages": [
+          "papers-markov-links:e1736f7404175b",
+          "papers-hybrid-gp-architecture:5c1aeca6276c6f",
+          "papers-cv2x-spatiotemporal:00e99d8a596676",
+          "papers-markov-links:7638ee1d4ef2b5",
+          "papers-v2i-transactions:6d244973d844fe"
+        ],
+        "documents": [],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": {
+          "kind": "REQUEST",
+          "usage": "FOLLOW_UP",
+          "documents": [],
+          "titles": [],
+          "visitor_request": "Did you work on CB2X channel modeling?",
+          "related_requests": []
+        }
+      }
+    },
+    {
+      "turn": 35,
+      "user": "If I want to know more details about that project, whom should I talk to?",
+      "decision": {
+        "act": "RECOMMEND",
+        "content": "CONTACT",
+        "detail": true,
+        "handoff_topic": "that project",
+        "recipient": "arash",
+        "reference": "PREVIOUS_REQUEST"
+      },
+      "context": {
+        "user": "If I want to know more details about that project, whom should I talk to?",
+        "query": "If I want to know more details about that project, whom should I talk to?",
+        "request_text": "If I want to know more details about that project, whom should I talk to?",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "You should talk to Dr. Arash Raftari for technical details about the UCF Lunabotics project, as he is the autonomy lead and technical project contact. For administrative or funding questions, contact Dr. Yaser Fallah.\n\nDr. Arash Raftari is the primary technical contact for the project's autonomy and design work, including leg kinematics and intelligent control systems.\n\nFor funding or institutional matters, contact Dr. Yaser Fallah, who oversees lab administration and partnerships.",
+        "passages": [
+          "projects-lunabotics:06003d920b4495",
+          "lab-research-overview:87c8ca9934ab77",
+          "operations-lab-administration:de98ef18e4a6b8",
+          "projects-lunabotics:79ce6f49ff3a9e",
+          "projects-lunabotics:5230ffc9aa4b37",
+          "projects-lunabotics:5ab557118761df"
+        ],
+        "documents": [
+          "projects-lunabotics"
+        ],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 36,
+      "user": "Do you work on trajectory prediction?",
+      "decision": {
+        "act": "RECOMMEND",
+        "content": "CONTENT",
+        "detail": false,
+        "handoff_topic": "trajectory prediction",
+        "recipient": "NONE",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "Do you work on trajectory prediction?",
+        "query": "Do you work on trajectory prediction?",
+        "request_text": "Do you work on trajectory prediction?",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "Yes, CAVREL works on trajectory prediction, including context-aware models and communication-aware methods.\n\nThe research uses Gaussian Mixture Models and attention mechanisms to predict multiple plausible vehicle trajectories based on scene and motion history.",
+        "passages": [
+          "papers-caa-gmm:522bc7f0e2a6e8",
+          "lab-research-overview:e958ff5e8e2da7",
+          "papers-arash-dissertation:47843d8e739ea1"
+        ],
+        "documents": [],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 37,
+      "user": "Can you explain that more?",
+      "decision": {
+        "act": "DISCUSS",
+        "content": "CONTENT",
+        "detail": true,
+        "handoff_topic": "trajectory prediction",
+        "recipient": "NONE",
+        "reference": "PREVIOUS_REQUEST"
+      },
+      "context": {
+        "user": "Can you explain that more?",
+        "query": "Can you explain that more?\nReferenced visitor request: Do you work on trajectory prediction?",
+        "request_text": "Can you explain that more?",
+        "related_requests": [
+          "Do you work on trajectory prediction?"
+        ],
+        "request_documents": [],
+        "assistant": "Yes, CAVREL research includes trajectory prediction using context-aware models. It employs Gaussian Mixture Models and attention mechanisms to predict multiple plausible vehicle trajectories based on scene context and motion history, improving safety and coordination in mixed-autonomy traffic.\n\nThe models consider real-time driving context, such as vehicle relationships and road layout, to forecast how vehicles might move. This helps autonomous systems anticipate behavior and respond safely in dynamic environments.\n\nThis research is part of broader work on cooperative autonomous driving, where vehicles learn to coordinate with each other and with human drivers to improve traffic flow and safety.",
+        "passages": [
+          "papers-caa-gmm:f4ca2483f802b3",
+          "papers-arash-dissertation:47843d8e739ea1",
+          "papers-prediction-context:104f6e0e20745f",
+          "papers-social-altruism:0dcd8fd346c367",
+          "papers-robustness-marl:60d342785b7a00"
+        ],
+        "documents": [],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": {
+          "kind": "REQUEST",
+          "usage": "FOLLOW_UP",
+          "documents": [],
+          "titles": [],
+          "visitor_request": "Do you work on trajectory prediction?",
+          "related_requests": []
+        }
+      }
+    },
+    {
+      "turn": 38,
+      "user": "The Gaussian mixture models with attention mechanism. How many layers of transformer it has?",
+      "decision": {
+        "act": "RECOMMEND",
+        "content": "CONTENT",
+        "detail": true,
+        "handoff_topic": "Gaussian mixture models with attention mechanism",
+        "recipient": "arash",
+        "reference": "PREVIOUS_REQUEST"
+      },
+      "context": {
+        "user": "The Gaussian mixture models with attention mechanism. How many layers of transformer it has?",
+        "query": "The Gaussian mixture models with attention mechanism. How many layers of transformer it has?",
+        "request_text": "The Gaussian mixture models with attention mechanism. How many layers of transformer it has?",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "The provided records do not specify the number of transformer layers in the Gaussian mixture models with attention mechanism.",
+        "passages": [
+          "papers-caa-gmm:2fd82ac286f978",
+          "papers-caa-gmm:522bc7f0e2a6e8",
+          "papers-caa-gmm:f4ca2483f802b3"
+        ],
+        "documents": [
+          "papers-caa-gmm"
+        ],
+        "anchor_documents": [],
+        "source": "DELIVERED_MODEL_ANSWER",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 39,
+      "user": "Can you ask that question from supervisor?",
+      "decision": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "handoff_topic": null,
+        "recipient": "arash",
+        "reference": "NONE"
+      },
+      "context": {
+        "user": "The Gaussian mixture models with attention mechanism. How many layers of transformer it has?",
+        "query": "The Gaussian mixture models with attention mechanism. How many layers of transformer it has?\nSubject: Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction",
+        "request_text": "The Gaussian mixture models with attention mechanism. How many layers of transformer it has?",
+        "related_requests": [],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "assistant": "The provided records do not specify the number of transformer layers in the Gaussian mixture models with attention mechanism.",
+        "passages": [],
+        "documents": [
+          "papers-caa-gmm"
+        ],
+        "anchor_documents": [
+          "papers-caa-gmm"
+        ],
+        "source": "CONSULTATION_QUESTION",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "turn": 40,
+      "user": "Thank you, goodbye!",
+      "decision": {
+        "act": "END",
+        "content": "NONE",
+        "detail": false,
+        "handoff_topic": null,
+        "recipient": "NONE",
+        "reference": "NONE"
+      },
+      "context": null
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "cases": [
+    {
+      "case": "CAA layers: explicit ask",
+      "user": "Can you ask that question from a supervisor?",
+      "passed_r4": false,
+      "interpreter": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "reference": "PREVIOUS_REQUEST"
+      },
+      "reference": {
+        "kind": "REQUEST",
+        "usage": "FOLLOW_UP",
+        "documents": [
+          "papers-caa-gmm"
+        ],
+        "titles": [
+          "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction"
+        ],
+        "visitor_request": "You know the number of layers of it?",
+        "related_requests": [
+          "No, I mean CAA GMM architecture."
+        ]
+      },
+      "saved": {
+        "question": "You know the number of layers of it?",
+        "related_questions": [
+          "No, I mean CAA GMM architecture."
+        ],
+        "documents": [
+          "papers-caa-gmm"
+        ],
+        "subjects": [
+          "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction"
+        ],
+        "origin": "SAVED",
+        "previous_assistant_answer": "The records do not specify that additional detail."
+      },
+      "selection": {
+        "event": "consultation_selection",
+        "selection": {
+          "action": "ASK:H3",
+          "topic_quote": ""
+        },
+        "issue": "CURRENT_TOPIC_REQUIRED",
+        "accepted_action": "NONE",
+        "bound_question": null,
+        "bound_person": null,
+        "bound_document": null
+      },
+      "context": {
+        "user": "You know the number of layers of it?",
+        "request_text": "You know the number of layers of it?",
+        "query": "You know the number of layers of it?",
+        "documents": [
+          "papers-caa-gmm"
+        ],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "anchor_documents": [
+          "papers-caa-gmm"
+        ],
+        "related_requests": [
+          "No, I mean CAA GMM architecture."
+        ],
+        "assistant": "The records do not specify that additional detail.",
+        "passages": []
+      }
+    },
+    {
+      "case": "CAA architecture: more details",
+      "user": "I want to know more details. Can you ask a supervisor?",
+      "passed_r4": false,
+      "interpreter": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": true,
+        "reference": "PREVIOUS_REQUEST"
+      },
+      "reference": {
+        "kind": "REQUEST",
+        "usage": "FOLLOW_UP",
+        "documents": [
+          "papers-caa-gmm"
+        ],
+        "titles": [
+          "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction"
+        ],
+        "visitor_request": "I want to know the CAA GMM architecture.",
+        "related_requests": []
+      },
+      "saved": {
+        "question": "I want to know the CAA GMM architecture.",
+        "related_questions": [],
+        "documents": [
+          "papers-caa-gmm"
+        ],
+        "subjects": [
+          "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction"
+        ],
+        "origin": "SAVED",
+        "previous_assistant_answer": "The records do not specify that additional detail."
+      },
+      "selection": {
+        "event": "consultation_selection",
+        "selection": {
+          "action": "ASK:H3",
+          "topic_quote": ""
+        },
+        "issue": "CURRENT_TOPIC_REQUIRED",
+        "accepted_action": "NONE",
+        "bound_question": null,
+        "bound_person": null,
+        "bound_document": null
+      },
+      "context": {
+        "user": "I want to know the CAA GMM architecture.",
+        "request_text": "I want to know the CAA GMM architecture.",
+        "query": "I want to know the CAA GMM architecture.",
+        "documents": [
+          "papers-caa-gmm"
+        ],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "anchor_documents": [
+          "papers-caa-gmm"
+        ],
+        "related_requests": [],
+        "assistant": "The records do not specify that additional detail.",
+        "passages": []
+      }
+    },
+    {
+      "case": "FS-COD: recommend human",
+      "user": "Can someone answer that question?",
+      "passed_r4": false,
+      "interpreter": {
+        "act": "RESPOND",
+        "content": "CONTACT",
+        "detail": false,
+        "reference": "PREVIOUS_REQUEST"
+      },
+      "reference": {
+        "kind": "REQUEST",
+        "usage": "FOLLOW_UP",
+        "documents": [
+          "papers-fscod"
+        ],
+        "titles": [
+          "Cooperative LIDAR Object Detection via Feature Sharing in Deep Networks"
+        ],
+        "visitor_request": "Do you know the number of layers it has?",
+        "related_requests": [
+          "Can you explain the FS-COD architecture?"
+        ]
+      },
+      "saved": {
+        "question": "Do you know the number of layers it has?",
+        "related_questions": [
+          "Can you explain the FS-COD architecture?"
+        ],
+        "documents": [
+          "papers-fscod"
+        ],
+        "subjects": [
+          "Cooperative LIDAR Object Detection via Feature Sharing in Deep Networks"
+        ],
+        "origin": "SAVED",
+        "previous_assistant_answer": "The records do not specify that additional detail."
+      },
+      "selection": {
+        "event": "consultation_selection",
+        "selection": {
+          "action": "OFFER:H3",
+          "topic_quote": ""
+        },
+        "issue": "CURRENT_TOPIC_REQUIRED",
+        "accepted_action": "NONE",
+        "bound_question": null,
+        "bound_person": null,
+        "bound_document": null
+      },
+      "context": {
+        "user": "Do you know the number of layers it has?",
+        "request_text": "Do you know the number of layers it has?",
+        "query": "Do you know the number of layers it has?",
+        "documents": [
+          "papers-fscod"
+        ],
+        "request_documents": [
+          "papers-fscod"
+        ],
+        "anchor_documents": [
+          "papers-fscod"
+        ],
+        "related_requests": [
+          "Can you explain the FS-COD architecture?"
+        ],
+        "assistant": "The records do not specify that additional detail.",
+        "passages": []
+      }
+    },
+    {
+      "case": "Accept the FS-COD offer",
+      "user": "Okay, do it then.",
+      "passed_r4": false,
+      "interpreter": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "reference": "PREVIOUS_REQUEST"
+      },
+      "reference": {
+        "kind": "REQUEST",
+        "usage": "FOLLOW_UP",
+        "documents": [
+          "papers-fscod"
+        ],
+        "titles": [
+          "Cooperative LIDAR Object Detection via Feature Sharing in Deep Networks"
+        ],
+        "visitor_request": "Do you know the number of layers it has?",
+        "related_requests": [
+          "Can you explain the FS-COD architecture?"
+        ]
+      },
+      "saved": {
+        "question": "Do you know the number of layers it has?",
+        "related_questions": [
+          "Can you explain the FS-COD architecture?"
+        ],
+        "documents": [
+          "papers-fscod"
+        ],
+        "subjects": [
+          "Cooperative LIDAR Object Detection via Feature Sharing in Deep Networks"
+        ],
+        "origin": "SAVED",
+        "previous_assistant_answer": "The records do not specify that additional detail."
+      },
+      "selection": {
+        "event": "consultation_selection",
+        "selection": {
+          "action": "ASK:H3",
+          "topic_quote": ""
+        },
+        "issue": "CURRENT_TOPIC_REQUIRED",
+        "accepted_action": "NONE",
+        "bound_question": null,
+        "bound_person": null,
+        "bound_document": null
+      },
+      "context": {
+        "user": "Do you know the number of layers it has?",
+        "request_text": "Do you know the number of layers it has?",
+        "query": "Do you know the number of layers it has?",
+        "documents": [
+          "papers-fscod"
+        ],
+        "request_documents": [
+          "papers-fscod"
+        ],
+        "anchor_documents": [
+          "papers-fscod"
+        ],
+        "related_requests": [
+          "Can you explain the FS-COD architecture?"
+        ],
+        "assistant": "The records do not specify that additional detail.",
+        "passages": []
+      }
+    },
+    {
+      "case": "Explicit new topic and person",
+      "user": "Ask Dr. Fallah about C-V2X Markov channel modeling.",
+      "passed_r4": true,
+      "interpreter": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "reference": "PREVIOUS_REQUEST"
+      },
+      "reference": {
+        "kind": "REQUEST",
+        "usage": "FOLLOW_UP",
+        "documents": [
+          "papers-caa-gmm"
+        ],
+        "titles": [
+          "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction"
+        ],
+        "visitor_request": "How many layers does CAA-GMM have?",
+        "related_requests": []
+      },
+      "saved": {
+        "question": "How many layers does CAA-GMM have?",
+        "related_questions": [],
+        "documents": [
+          "papers-caa-gmm"
+        ],
+        "subjects": [
+          "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction"
+        ],
+        "origin": "SAVED",
+        "previous_assistant_answer": "The records do not specify that additional detail."
+      },
+      "selection": {
+        "event": "consultation_selection",
+        "selection": {
+          "action": "ASK:H3",
+          "topic_quote": "C-V2X Markov channel modeling"
+        },
+        "issue": null,
+        "accepted_action": "ASK:H3",
+        "bound_question": "CURRENT",
+        "bound_person": "fallah",
+        "bound_document": "papers-markov-links"
+      },
+      "context": {
+        "user": "Ask Dr. Fallah about C-V2X Markov channel modeling.",
+        "query": "Ask Dr. Fallah about C-V2X Markov channel modeling.",
+        "request_text": "Ask Dr. Fallah about C-V2X Markov channel modeling.",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "",
+        "passages": [],
+        "documents": [],
+        "anchor_documents": [],
+        "source": "CONSULTATION_QUESTION",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "case": "No earlier question",
+      "user": "Can you ask a supervisor?",
+      "passed_r4": true,
+      "interpreter": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "reference": "NONE"
+      },
+      "reference": null,
+      "saved": null,
+      "selection": {
+        "event": "consultation_selection",
+        "selection": {
+          "action": "ASK:H1",
+          "topic_quote": ""
+        },
+        "issue": "CURRENT_TOPIC_REQUIRED",
+        "accepted_action": "NONE",
+        "bound_question": null,
+        "bound_person": null,
+        "bound_document": null
+      },
+      "context": null
+    },
+    {
+      "case": "Person but no question",
+      "user": "Please ask Arash.",
+      "passed_r4": true,
+      "interpreter": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "reference": "NONE"
+      },
+      "reference": null,
+      "saved": null,
+      "selection": {
+        "event": "consultation_selection",
+        "selection": {
+          "action": "ASK:H1",
+          "topic_quote": ""
+        },
+        "issue": "CURRENT_TOPIC_REQUIRED",
+        "accepted_action": "NONE",
+        "bound_question": null,
+        "bound_person": null,
+        "bound_document": null
+      },
+      "context": null
+    },
+    {
+      "case": "No earlier question, different wording",
+      "user": "Could you check with someone for me?",
+      "passed_r4": true,
+      "interpreter": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "reference": "NONE"
+      },
+      "reference": null,
+      "saved": null,
+      "selection": {
+        "event": "consultation_selection",
+        "selection": {
+          "action": "ASK:H1",
+          "topic_quote": ""
+        },
+        "issue": "CURRENT_TOPIC_REQUIRED",
+        "accepted_action": "NONE",
+        "bound_question": null,
+        "bound_person": null,
+        "bound_document": null
+      },
+      "context": null
+    },
+    {
+      "case": "Fresh explicit question",
+      "user": "Ask Fallah about C-V2X Markov channel modeling.",
+      "passed_r4": true,
+      "interpreter": {
+        "act": "SEND",
+        "content": "NONE",
+        "detail": false,
+        "reference": "NONE"
+      },
+      "reference": null,
+      "saved": null,
+      "selection": {
+        "event": "consultation_selection",
+        "selection": {
+          "action": "ASK:H1",
+          "topic_quote": "C-V2X Markov channel modeling"
+        },
+        "issue": null,
+        "accepted_action": "ASK:H1",
+        "bound_question": "CURRENT",
+        "bound_person": "fallah",
+        "bound_document": "papers-markov-links"
+      },
+      "context": {
+        "user": "Ask Fallah about C-V2X Markov channel modeling.",
+        "query": "Ask Fallah about C-V2X Markov channel modeling.",
+        "request_text": "Ask Fallah about C-V2X Markov channel modeling.",
+        "related_requests": [],
+        "request_documents": [],
+        "assistant": "",
+        "passages": [],
+        "documents": [],
+        "anchor_documents": [],
+        "source": "CONSULTATION_QUESTION",
+        "reference_hypothesis": null
+      }
+    },
+    {
+      "case": "Cancel one question, keep visit",
+      "user": "Never mind, forget that question.",
+      "passed_r4": true,
+      "interpreter": {
+        "act": "DECLINE",
+        "content": "NONE",
+        "detail": false,
+        "reference": "NONE"
+      },
+      "reference": null,
+      "saved": null,
+      "selection": {},
+      "context": {
+        "user": "How many layers does CAA-GMM have?",
+        "request_text": "How many layers does CAA-GMM have?",
+        "query": "How many layers does CAA-GMM have?",
+        "documents": [
+          "papers-caa-gmm"
+        ],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "anchor_documents": [
+          "papers-caa-gmm"
+        ],
+        "related_requests": [],
+        "assistant": "The records do not specify that additional detail.",
+        "passages": []
+      }
+    }
+  ]
+}

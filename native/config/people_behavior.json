@@ -1,0 +1,13 @@
+{
+  "search_speed": 0.20,
+  "search_yaw_speed": 0.30,
+  "approach_speed": 0.60,
+  "approach_yaw_speed": 0.90,
+  "search_half_angle_deg": 60.0,
+  "search_dwell_s": 1.5,
+  "reposition_interval_s": 45.0,
+  "reposition_step_m": 0.5,
+  "model_idle_s": 0.0,
+  "center_half_size_m": 0.65,
+  "edge_return_margin_m": 0.30
+}

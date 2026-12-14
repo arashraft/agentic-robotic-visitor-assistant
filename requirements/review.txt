@@ -1,0 +1,6 @@
+# Dependencies for local development and automated Linux host tests.
+# Jetson runtime environments use their separate requirement files.
+langgraph==1.0.3
+httpx==0.28.1
+PyYAML==6.0.2
+numpy==1.26.4

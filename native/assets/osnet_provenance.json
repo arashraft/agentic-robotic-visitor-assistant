@@ -1,0 +1,30 @@
+{
+  "architecture": "osnet_x1_0",
+  "input": [
+    1,
+    3,
+    256,
+    128
+  ],
+  "output": [
+    1,
+    512
+  ],
+  "training": "MSMT17 combineall",
+  "source_commit": "f8cd150fdf77e8d9e1ed143b7f308c2c609ded50",
+  "source_url": "https://github.com/KaiyangZhou/deep-person-reid",
+  "weights_url": "https://huggingface.co/kaiyangzhou/osnet/resolve/a5c5cc037c24235cda3b21085b93ad77c9616224/osnet_x1_0_msmt17_combineall_256x128_amsgrad_ep150_stp60_lr0.0015_b64_fb10_softmax_labelsmooth_flip_jitter.pth",
+  "weights_sha256": "48df972f72887b95cf3b43b3a07c3a7d2398381aea0f9cae64a7ef11d512b727",
+  "onnx_sha256": "94698b135b82f7a822bfeb415be08553903f49d5c15c0f770f603a2acc770d0e",
+  "export": {
+    "torch": "2.5.1+cpu",
+    "onnx": "1.17.0",
+    "opset": 13,
+    "mode": "eval",
+    "batch": 1,
+    "pretrained": false,
+    "strict_weight_load": true,
+    "seeded_input": null
+  },
+  "numerical_check": "PyTorch CPU versus ONNX Runtime CPU allclose rtol=1e-3, atol=1e-4; max absolute difference 5.15e-5"
+}

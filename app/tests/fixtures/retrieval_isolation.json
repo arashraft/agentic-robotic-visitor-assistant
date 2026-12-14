@@ -1,0 +1,1663 @@
+{
+  "cases": [
+    {
+      "case": {
+        "index": 1,
+        "user": "what do you guys do in this lab?",
+        "passed": true,
+        "checks": {
+          "turn_completed": true,
+          "no_masked_warning": true,
+          "visitor_words_preserved": true,
+          "search_keeps_original_question": true,
+          "current_request_retained": true,
+          "visit_stays_open": true,
+          "answer_kind": true,
+          "no_unrequested_offer": true
+        },
+        "seconds": 2.902,
+        "model_calls": 1,
+        "answer": "CAVREL is the Connected and Autonomous Vehicle Research Lab at the University of Central Florida. Professor Yaser Fallah directs the lab. Its research includes connected autonomous vehicles and networked systems.",
+        "resolved_question": "what do you guys do in this lab?",
+        "sources": {
+          "S1": "lab-lab-overview:6182a43116b461"
+        },
+        "original_question": "what do you guys do in this lab?",
+        "reference_id": "NONE",
+        "request_text": "what do you guys do in this lab?",
+        "related_requests": [],
+        "request_documents": [],
+        "after_earlier_failure": false,
+        "contact_sources": {},
+        "permission": "NOT_APPLICABLE",
+        "handoff": "NONE",
+        "error": null,
+        "warning": null
+      },
+      "state": {
+        "basis": "LAB_SUPPORTED",
+        "sources": {
+          "S1": "lab-lab-overview:6182a43116b461"
+        },
+        "receipt": null,
+        "permission": "NOT_APPLICABLE",
+        "handoff": "NONE",
+        "resolved_question": "what do you guys do in this lab?",
+        "focus_documents": [],
+        "original_question": "what do you guys do in this lab?",
+        "reference_id": "NONE",
+        "reference": null,
+        "request_text": "what do you guys do in this lab?",
+        "related_requests": [],
+        "request_documents": [],
+        "input_preserved": true,
+        "supervisor_choice": null,
+        "contact_sources": {},
+        "retrieval_mode": "CUDA_DENSE_LEXICAL_CROSS_ENCODER",
+        "retrieval_s": 0.117,
+        "partial": false,
+        "warning": null,
+        "error": null,
+        "seconds": 2.902,
+        "model_calls": 1,
+        "ended": false,
+        "pending": null,
+        "requests": []
+      }
+    },
+    {
+      "case": {
+        "index": 2,
+        "user": "did you work on vehicular autonomy?",
+        "passed": true,
+        "checks": {
+          "turn_completed": true,
+          "no_masked_warning": true,
+          "visitor_words_preserved": true,
+          "search_keeps_original_question": true,
+          "current_request_retained": true,
+          "visit_stays_open": true,
+          "answer_kind": true,
+          "no_unrequested_general_padding": true,
+          "no_unrequested_offer": true
+        },
+        "seconds": 3.693,
+        "model_calls": 2,
+        "answer": "CAVREL has documented research in connected and autonomous vehicles, including cooperative perception, trajectory prediction, and vehicular communication. Research includes cooperative LiDAR object detection and trajectory prediction using context-aware attention and Gaussian mixture models.",
+        "resolved_question": "did you work on vehicular autonomy?\nReferenced visitor request: what do you guys do in this lab?",
+        "sources": {
+          "S4": "lab-research-overview:e958ff5e8e2da7"
+        },
+        "original_question": "did you work on vehicular autonomy?",
+        "reference_id": "PREVIOUS_REQUEST",
+        "request_text": "did you work on vehicular autonomy?",
+        "related_requests": [
+          "what do you guys do in this lab?"
+        ],
+        "request_documents": [],
+        "after_earlier_failure": false,
+        "contact_sources": {},
+        "permission": "NOT_APPLICABLE",
+        "handoff": "NONE",
+        "error": null,
+        "warning": null
+      },
+      "state": {
+        "basis": "LAB_SUPPORTED",
+        "sources": {
+          "S4": "lab-research-overview:e958ff5e8e2da7"
+        },
+        "receipt": null,
+        "permission": "NOT_APPLICABLE",
+        "handoff": "NONE",
+        "resolved_question": "did you work on vehicular autonomy?\nReferenced visitor request: what do you guys do in this lab?",
+        "focus_documents": [
+          "lab-research-overview"
+        ],
+        "original_question": "did you work on vehicular autonomy?",
+        "reference_id": "PREVIOUS_REQUEST",
+        "reference": {
+          "kind": "REQUEST",
+          "documents": [],
+          "titles": [],
+          "visitor_request": "what do you guys do in this lab?",
+          "related_requests": []
+        },
+        "request_text": "did you work on vehicular autonomy?",
+        "related_requests": [
+          "what do you guys do in this lab?"
+        ],
+        "request_documents": [],
+        "input_preserved": true,
+        "supervisor_choice": null,
+        "contact_sources": {},
+        "retrieval_mode": "CUDA_DENSE_LEXICAL_CROSS_ENCODER",
+        "retrieval_s": 0.0719,
+        "partial": false,
+        "warning": null,
+        "error": null,
+        "seconds": 3.693,
+        "model_calls": 2,
+        "ended": false,
+        "pending": null,
+        "requests": []
+      }
+    },
+    {
+      "case": {
+        "index": 3,
+        "user": "did you research on channel modeling?",
+        "passed": false,
+        "checks": {
+          "turn_completed": true,
+          "no_masked_warning": true,
+          "visitor_words_preserved": true,
+          "search_keeps_original_question": true,
+          "current_request_retained": true,
+          "visit_stays_open": true,
+          "answer_kind": true,
+          "expected_source": false,
+          "no_unrequested_offer": false
+        },
+        "seconds": 3.211,
+        "model_calls": 2,
+        "answer": "CAVREL has documented research in connected and autonomous vehicles, including cooperative perception, trajectory prediction, and vehicular communication. However, there is no mention of channel modeling in the available records.\n\nWould you like me to ask Dr. Arash Raftari about that and bring back their answer?",
+        "resolved_question": "did you research on channel modeling?\nReferenced subject: Documented research areas and examples",
+        "sources": {
+          "S2": "lab-research-overview:e958ff5e8e2da7"
+        },
+        "original_question": "did you research on channel modeling?",
+        "reference_id": "TOPIC_1",
+        "request_text": "did you research on channel modeling?",
+        "related_requests": [],
+        "request_documents": [
+          "lab-research-overview"
+        ],
+        "after_earlier_failure": false,
+        "contact_sources": {
+          "S2": "lab-research-overview:e958ff5e8e2da7",
+          "S3": "lab-research-overview:87c8ca9934ab77"
+        },
+        "permission": "NOT_APPLICABLE",
+        "handoff": "OFFER:arash",
+        "error": null,
+        "warning": null
+      },
+      "state": {
+        "basis": "LAB_SUPPORTED",
+        "sources": {
+          "S2": "lab-research-overview:e958ff5e8e2da7"
+        },
+        "receipt": null,
+        "permission": "NOT_APPLICABLE",
+        "handoff": "OFFER:arash",
+        "resolved_question": "did you research on channel modeling?\nReferenced subject: Documented research areas and examples",
+        "focus_documents": [
+          "lab-research-overview"
+        ],
+        "original_question": "did you research on channel modeling?",
+        "reference_id": "TOPIC_1",
+        "reference": {
+          "kind": "SUBJECT",
+          "documents": [
+            "lab-research-overview"
+          ],
+          "titles": [
+            "Documented research areas and examples"
+          ],
+          "aliases": [],
+          "visitor_request": ""
+        },
+        "request_text": "did you research on channel modeling?",
+        "related_requests": [],
+        "request_documents": [
+          "lab-research-overview"
+        ],
+        "input_preserved": true,
+        "supervisor_choice": "H1",
+        "contact_sources": {
+          "S2": "lab-research-overview:e958ff5e8e2da7",
+          "S3": "lab-research-overview:87c8ca9934ab77"
+        },
+        "retrieval_mode": "CUDA_DENSE_LEXICAL_CROSS_ENCODER",
+        "retrieval_s": 0.0776,
+        "partial": false,
+        "warning": null,
+        "error": null,
+        "seconds": 3.211,
+        "model_calls": 2,
+        "ended": false,
+        "pending": {
+          "id": "552ad58bf3",
+          "person": "arash",
+          "name": "Dr. Arash Raftari",
+          "question": "did you research on channel modeling?\nSubject: Documented research areas and examples",
+          "visitor_words": "did you research on channel modeling?",
+          "discussion": [],
+          "documents": [
+            "lab-research-overview"
+          ],
+          "evidence": [
+            {
+              "source_id": "S2",
+              "document": "lab-research-overview",
+              "title": "Documented research areas and examples",
+              "authority": [],
+              "origin": "RESOLVED_DOCUMENT"
+            },
+            {
+              "source_id": "S3",
+              "document": "lab-research-overview",
+              "title": "Documented research areas and examples",
+              "authority": [],
+              "origin": "RESOLVED_DOCUMENT"
+            }
+          ],
+          "status": "OFFERED",
+          "offer_text": "Would you like me to ask Dr. Arash Raftari about that and bring back their answer?"
+        },
+        "requests": [
+          {
+            "id": "552ad58bf3",
+            "person": "arash",
+            "status": "OFFERED"
+          }
+        ]
+      }
+    },
+    {
+      "case": {
+        "index": 4,
+        "user": "did you use channel models in your research?",
+        "passed": false,
+        "checks": {
+          "turn_completed": true,
+          "no_masked_warning": true,
+          "visitor_words_preserved": true,
+          "search_keeps_original_question": true,
+          "current_request_retained": true,
+          "visit_stays_open": true,
+          "answer_kind": true,
+          "expected_source": false,
+          "no_unrequested_offer": true
+        },
+        "seconds": 3.62,
+        "model_calls": 2,
+        "answer": "The lab's documented research includes connected and autonomous vehicles, such as cooperative perception, trajectory prediction, and vehicular communication. However, there is no mention of channel models in the research areas or specific projects described.",
+        "resolved_question": "did you use channel models in your research?\nReferenced subject: Documented research areas and examples\nReferenced visitor request: did you research on channel modeling?",
+        "sources": {
+          "S3": "lab-research-overview:e958ff5e8e2da7"
+        },
+        "original_question": "did you use channel models in your research?",
+        "reference_id": "PREVIOUS_REQUEST",
+        "request_text": "did you use channel models in your research?",
+        "related_requests": [
+          "did you research on channel modeling?"
+        ],
+        "request_documents": [
+          "lab-research-overview"
+        ],
+        "after_earlier_failure": true,
+        "contact_sources": {},
+        "permission": "NONE",
+        "handoff": "NONE",
+        "error": null,
+        "warning": null
+      },
+      "state": {
+        "basis": "LAB_SUPPORTED",
+        "sources": {
+          "S3": "lab-research-overview:e958ff5e8e2da7"
+        },
+        "receipt": null,
+        "permission": "NONE",
+        "handoff": "NONE",
+        "resolved_question": "did you use channel models in your research?\nReferenced subject: Documented research areas and examples\nReferenced visitor request: did you research on channel modeling?",
+        "focus_documents": [
+          "lab-research-overview"
+        ],
+        "original_question": "did you use channel models in your research?",
+        "reference_id": "PREVIOUS_REQUEST",
+        "reference": {
+          "kind": "REQUEST",
+          "documents": [
+            "lab-research-overview"
+          ],
+          "titles": [
+            "Documented research areas and examples"
+          ],
+          "visitor_request": "did you research on channel modeling?",
+          "related_requests": []
+        },
+        "request_text": "did you use channel models in your research?",
+        "related_requests": [
+          "did you research on channel modeling?"
+        ],
+        "request_documents": [
+          "lab-research-overview"
+        ],
+        "input_preserved": true,
+        "supervisor_choice": null,
+        "contact_sources": {},
+        "retrieval_mode": "CUDA_DENSE_LEXICAL_CROSS_ENCODER",
+        "retrieval_s": 0.0796,
+        "partial": false,
+        "warning": null,
+        "error": null,
+        "seconds": 3.62,
+        "model_calls": 2,
+        "ended": false,
+        "pending": null,
+        "requests": [
+          {
+            "id": "552ad58bf3",
+            "person": "arash",
+            "status": "EXPIRED"
+          }
+        ]
+      }
+    },
+    {
+      "case": {
+        "index": 5,
+        "user": "if i have a channel model question, whom should i ask?",
+        "passed": false,
+        "checks": {
+          "turn_completed": true,
+          "no_masked_warning": true,
+          "visitor_words_preserved": true,
+          "search_keeps_original_question": true,
+          "current_request_retained": true,
+          "visit_stays_open": true,
+          "relevant_offer": false,
+          "relevant_contact_source": false
+        },
+        "seconds": 3.343,
+        "model_calls": 2,
+        "answer": "The lab's documented research includes vehicular communication, such as cooperative perception and trajectory prediction, but there is no mention of channel modeling in the research areas or projects. Therefore, channel model questions are not directly addressed in the available records.\n\nWould you like me to ask Dr. Arash Raftari about that and bring back their answer?",
+        "resolved_question": "if i have a channel model question, whom should i ask?\nReferenced subject: Documented research areas and examples\nReferenced visitor request: did you use channel models in your research?\nReferenced visitor request: did you research on channel modeling?",
+        "sources": {
+          "S3": "lab-research-overview:e958ff5e8e2da7"
+        },
+        "original_question": "if i have a channel model question, whom should i ask?",
+        "reference_id": "PREVIOUS_REQUEST",
+        "request_text": "if i have a channel model question, whom should i ask?",
+        "related_requests": [
+          "did you use channel models in your research?",
+          "did you research on channel modeling?"
+        ],
+        "request_documents": [
+          "lab-research-overview"
+        ],
+        "after_earlier_failure": true,
+        "contact_sources": {
+          "S2": "lab-research-overview:87c8ca9934ab77",
+          "S3": "lab-research-overview:e958ff5e8e2da7"
+        },
+        "permission": "NOT_APPLICABLE",
+        "handoff": "OFFER:arash",
+        "error": null,
+        "warning": null
+      },
+      "state": {
+        "basis": "LAB_SUPPORTED",
+        "sources": {
+          "S3": "lab-research-overview:e958ff5e8e2da7"
+        },
+        "receipt": null,
+        "permission": "NOT_APPLICABLE",
+        "handoff": "OFFER:arash",
+        "resolved_question": "if i have a channel model question, whom should i ask?\nReferenced subject: Documented research areas and examples\nReferenced visitor request: did you use channel models in your research?\nReferenced visitor request: did you research on channel modeling?",
+        "focus_documents": [
+          "lab-research-overview"
+        ],
+        "original_question": "if i have a channel model question, whom should i ask?",
+        "reference_id": "PREVIOUS_REQUEST",
+        "reference": {
+          "kind": "REQUEST",
+          "documents": [
+            "lab-research-overview"
+          ],
+          "titles": [
+            "Documented research areas and examples"
+          ],
+          "visitor_request": "did you use channel models in your research?",
+          "related_requests": [
+            "did you research on channel modeling?"
+          ]
+        },
+        "request_text": "if i have a channel model question, whom should i ask?",
+        "related_requests": [
+          "did you use channel models in your research?",
+          "did you research on channel modeling?"
+        ],
+        "request_documents": [
+          "lab-research-overview"
+        ],
+        "input_preserved": true,
+        "supervisor_choice": "H1",
+        "contact_sources": {
+          "S2": "lab-research-overview:87c8ca9934ab77",
+          "S3": "lab-research-overview:e958ff5e8e2da7"
+        },
+        "retrieval_mode": "CUDA_DENSE_LEXICAL_CROSS_ENCODER",
+        "retrieval_s": 0.0872,
+        "partial": false,
+        "warning": null,
+        "error": null,
+        "seconds": 3.343,
+        "model_calls": 2,
+        "ended": false,
+        "pending": {
+          "id": "2ef9b1ebc2",
+          "person": "arash",
+          "name": "Dr. Arash Raftari",
+          "question": "if i have a channel model question, whom should i ask?\nReferenced visitor request: did you use channel models in your research?\nReferenced visitor request: did you research on channel modeling?\nSubject: Documented research areas and examples",
+          "visitor_words": "if i have a channel model question, whom should i ask?",
+          "discussion": [],
+          "documents": [
+            "lab-research-overview"
+          ],
+          "evidence": [
+            {
+              "source_id": "S2",
+              "document": "lab-research-overview",
+              "title": "Documented research areas and examples",
+              "authority": [],
+              "origin": "RESOLVED_DOCUMENT"
+            },
+            {
+              "source_id": "S3",
+              "document": "lab-research-overview",
+              "title": "Documented research areas and examples",
+              "authority": [],
+              "origin": "RESOLVED_DOCUMENT"
+            }
+          ],
+          "status": "OFFERED",
+          "offer_text": "Would you like me to ask Dr. Arash Raftari about that and bring back their answer?"
+        },
+        "requests": [
+          {
+            "id": "552ad58bf3",
+            "person": "arash",
+            "status": "EXPIRED"
+          },
+          {
+            "id": "2ef9b1ebc2",
+            "person": "arash",
+            "status": "OFFERED"
+          }
+        ]
+      }
+    },
+    {
+      "case": {
+        "index": 6,
+        "user": "no",
+        "passed": true,
+        "checks": {
+          "turn_completed": true,
+          "no_masked_warning": true,
+          "visitor_words_preserved": true,
+          "visit_stays_open": true,
+          "offer_existed": true,
+          "declined_not_ended": true,
+          "no_rag_on_pure_decline": true,
+          "no_repeated_answer": true
+        },
+        "seconds": 0.966,
+        "model_calls": 1,
+        "answer": "Okay, I will not send that request.",
+        "resolved_question": "",
+        "sources": {},
+        "original_question": "no",
+        "reference_id": "NONE",
+        "request_text": "no",
+        "related_requests": [],
+        "request_documents": [
+          "lab-research-overview"
+        ],
+        "after_earlier_failure": true,
+        "contact_sources": {},
+        "permission": "DECLINE",
+        "handoff": "NONE",
+        "error": null,
+        "warning": null
+      },
+      "state": {
+        "basis": null,
+        "sources": {},
+        "receipt": null,
+        "permission": "DECLINE",
+        "handoff": "NONE",
+        "resolved_question": "",
+        "focus_documents": [
+          "lab-research-overview"
+        ],
+        "original_question": "no",
+        "reference_id": "NONE",
+        "reference": null,
+        "request_text": "no",
+        "related_requests": [],
+        "request_documents": [
+          "lab-research-overview"
+        ],
+        "input_preserved": true,
+        "supervisor_choice": null,
+        "contact_sources": {},
+        "retrieval_mode": "NOT_REQUESTED",
+        "retrieval_s": 0,
+        "partial": false,
+        "warning": null,
+        "error": null,
+        "seconds": 0.966,
+        "model_calls": 1,
+        "ended": false,
+        "pending": null,
+        "requests": [
+          {
+            "id": "552ad58bf3",
+            "person": "arash",
+            "status": "EXPIRED"
+          },
+          {
+            "id": "2ef9b1ebc2",
+            "person": "arash",
+            "status": "DECLINED"
+          }
+        ]
+      }
+    },
+    {
+      "case": {
+        "index": 7,
+        "user": "do you work on trajectory prediction?",
+        "passed": false,
+        "checks": {
+          "turn_completed": true,
+          "no_masked_warning": true,
+          "visitor_words_preserved": true,
+          "search_keeps_original_question": true,
+          "current_request_retained": true,
+          "visit_stays_open": true,
+          "answer_kind": true,
+          "no_unrequested_general_padding": true,
+          "no_unrequested_offer": false
+        },
+        "seconds": 2.977,
+        "model_calls": 2,
+        "answer": "CAVREL has documented research in trajectory prediction, specifically through the CAA-GMM project, which uses context-aware attention and Gaussian mixture models for vehicular trajectory prediction.\n\nWould you like me to ask Dr. Arash Raftari about that and bring back their answer?",
+        "resolved_question": "do you work on trajectory prediction?\nReferenced subject: Documented research areas and examples",
+        "sources": {
+          "S2": "lab-research-overview:e958ff5e8e2da7"
+        },
+        "original_question": "do you work on trajectory prediction?",
+        "reference_id": "TOPIC_1",
+        "request_text": "do you work on trajectory prediction?",
+        "related_requests": [],
+        "request_documents": [
+          "lab-research-overview"
+        ],
+        "after_earlier_failure": true,
+        "contact_sources": {
+          "S2": "lab-research-overview:e958ff5e8e2da7",
+          "S3": "lab-research-overview:87c8ca9934ab77"
+        },
+        "permission": "NOT_APPLICABLE",
+        "handoff": "OFFER:arash",
+        "error": null,
+        "warning": null
+      },
+      "state": {
+        "basis": "LAB_SUPPORTED",
+        "sources": {
+          "S2": "lab-research-overview:e958ff5e8e2da7"
+        },
+        "receipt": null,
+        "permission": "NOT_APPLICABLE",
+        "handoff": "OFFER:arash",
+        "resolved_question": "do you work on trajectory prediction?\nReferenced subject: Documented research areas and examples",
+        "focus_documents": [
+          "lab-research-overview"
+        ],
+        "original_question": "do you work on trajectory prediction?",
+        "reference_id": "TOPIC_1",
+        "reference": {
+          "kind": "SUBJECT",
+          "documents": [
+            "lab-research-overview"
+          ],
+          "titles": [
+            "Documented research areas and examples"
+          ],
+          "aliases": [],
+          "visitor_request": ""
+        },
+        "request_text": "do you work on trajectory prediction?",
+        "related_requests": [],
+        "request_documents": [
+          "lab-research-overview"
+        ],
+        "input_preserved": true,
+        "supervisor_choice": "H1",
+        "contact_sources": {
+          "S2": "lab-research-overview:e958ff5e8e2da7",
+          "S3": "lab-research-overview:87c8ca9934ab77"
+        },
+        "retrieval_mode": "CUDA_DENSE_LEXICAL_CROSS_ENCODER",
+        "retrieval_s": 0.0681,
+        "partial": false,
+        "warning": null,
+        "error": null,
+        "seconds": 2.977,
+        "model_calls": 2,
+        "ended": false,
+        "pending": {
+          "id": "83c387e8ea",
+          "person": "arash",
+          "name": "Dr. Arash Raftari",
+          "question": "do you work on trajectory prediction?\nSubject: Documented research areas and examples",
+          "visitor_words": "do you work on trajectory prediction?",
+          "discussion": [],
+          "documents": [
+            "lab-research-overview"
+          ],
+          "evidence": [
+            {
+              "source_id": "S2",
+              "document": "lab-research-overview",
+              "title": "Documented research areas and examples",
+              "authority": [],
+              "origin": "RESOLVED_DOCUMENT"
+            },
+            {
+              "source_id": "S3",
+              "document": "lab-research-overview",
+              "title": "Documented research areas and examples",
+              "authority": [],
+              "origin": "RESOLVED_DOCUMENT"
+            }
+          ],
+          "status": "OFFERED",
+          "offer_text": "Would you like me to ask Dr. Arash Raftari about that and bring back their answer?"
+        },
+        "requests": [
+          {
+            "id": "552ad58bf3",
+            "person": "arash",
+            "status": "EXPIRED"
+          },
+          {
+            "id": "2ef9b1ebc2",
+            "person": "arash",
+            "status": "DECLINED"
+          },
+          {
+            "id": "83c387e8ea",
+            "person": "arash",
+            "status": "OFFERED"
+          }
+        ]
+      }
+    },
+    {
+      "case": {
+        "index": 8,
+        "user": "CAA-GMM details",
+        "passed": true,
+        "checks": {
+          "turn_completed": true,
+          "no_masked_warning": true,
+          "visitor_words_preserved": true,
+          "search_keeps_original_question": true,
+          "current_request_retained": true,
+          "visit_stays_open": true,
+          "answer_kind": true,
+          "expected_source": true,
+          "caa_reference_retained": true,
+          "no_other_project_citations": true,
+          "no_other_project_answer": true,
+          "no_unrequested_offer": true
+        },
+        "seconds": 6.114,
+        "model_calls": 2,
+        "answer": "CAA-GMM is a context-aware attention-based Gaussian Mixture Model that forecasts multiple plausible vehicular trajectories using rasterized context and motion history. It employs self-attention to relate Gaussian modes and cross-attention to connect them with Bird's Eye View (BEV) features, with an interaction decoder that attends to neighboring agents via type-specific projections and masks. A residual regressor refines Bayesian trajectory estimates. Evaluations on Argoverse 2 report minADE6 of 0.75, minFDE6 of 1.39, and MR6 of 0.18, using five seconds of history and a six-second forecast horizon.",
+        "resolved_question": "CAA-GMM details",
+        "sources": {
+          "S2": "papers-caa-gmm:522bc7f0e2a6e8",
+          "S3": "papers-caa-gmm:2fd82ac286f978",
+          "S4": "papers-caa-gmm:f4ca2483f802b3"
+        },
+        "original_question": "CAA-GMM details",
+        "reference_id": "NONE",
+        "request_text": "CAA-GMM details",
+        "related_requests": [],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "after_earlier_failure": true,
+        "contact_sources": {},
+        "permission": "NONE",
+        "handoff": "NONE",
+        "error": null,
+        "warning": null
+      },
+      "state": {
+        "basis": "LAB_SUPPORTED",
+        "sources": {
+          "S2": "papers-caa-gmm:522bc7f0e2a6e8",
+          "S3": "papers-caa-gmm:2fd82ac286f978",
+          "S4": "papers-caa-gmm:f4ca2483f802b3"
+        },
+        "receipt": null,
+        "permission": "NONE",
+        "handoff": "NONE",
+        "resolved_question": "CAA-GMM details",
+        "focus_documents": [
+          "papers-caa-gmm"
+        ],
+        "original_question": "CAA-GMM details",
+        "reference_id": "NONE",
+        "reference": null,
+        "request_text": "CAA-GMM details",
+        "related_requests": [],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "input_preserved": true,
+        "supervisor_choice": null,
+        "contact_sources": {},
+        "retrieval_mode": "CUDA_DENSE_LEXICAL_CROSS_ENCODER",
+        "retrieval_s": 0.0518,
+        "partial": false,
+        "warning": null,
+        "error": null,
+        "seconds": 6.114,
+        "model_calls": 2,
+        "ended": false,
+        "pending": null,
+        "requests": [
+          {
+            "id": "552ad58bf3",
+            "person": "arash",
+            "status": "EXPIRED"
+          },
+          {
+            "id": "2ef9b1ebc2",
+            "person": "arash",
+            "status": "DECLINED"
+          },
+          {
+            "id": "83c387e8ea",
+            "person": "arash",
+            "status": "EXPIRED"
+          }
+        ]
+      }
+    },
+    {
+      "case": {
+        "index": 9,
+        "user": "what is the network architecture it used?",
+        "passed": true,
+        "checks": {
+          "turn_completed": true,
+          "no_masked_warning": true,
+          "visitor_words_preserved": true,
+          "search_keeps_original_question": true,
+          "current_request_retained": true,
+          "visit_stays_open": true,
+          "answer_kind": true,
+          "expected_source": true,
+          "caa_reference_retained": true,
+          "no_other_project_citations": true,
+          "no_other_project_answer": true,
+          "no_unrequested_offer": true
+        },
+        "seconds": 3.528,
+        "model_calls": 2,
+        "answer": "The network architecture uses self-attention between Gaussian modes and cross-attention to connect them with BEV features. The interaction decoder attends to neighboring agents using type-specific projections and masks, and a residual regressor refines Bayesian trajectory estimates.",
+        "resolved_question": "what is the network architecture it used?\nReferenced subject: Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction",
+        "sources": {
+          "S3": "papers-caa-gmm:2fd82ac286f978"
+        },
+        "original_question": "what is the network architecture it used?",
+        "reference_id": "TOPIC_1",
+        "request_text": "what is the network architecture it used?",
+        "related_requests": [],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "after_earlier_failure": true,
+        "contact_sources": {},
+        "permission": "NOT_APPLICABLE",
+        "handoff": "NONE",
+        "error": null,
+        "warning": null
+      },
+      "state": {
+        "basis": "LAB_SUPPORTED",
+        "sources": {
+          "S3": "papers-caa-gmm:2fd82ac286f978"
+        },
+        "receipt": null,
+        "permission": "NOT_APPLICABLE",
+        "handoff": "NONE",
+        "resolved_question": "what is the network architecture it used?\nReferenced subject: Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction",
+        "focus_documents": [
+          "papers-caa-gmm"
+        ],
+        "original_question": "what is the network architecture it used?",
+        "reference_id": "TOPIC_1",
+        "reference": {
+          "kind": "SUBJECT",
+          "documents": [
+            "papers-caa-gmm"
+          ],
+          "titles": [
+            "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction"
+          ],
+          "aliases": [
+            "CAA-GMM",
+            "CAAGMM"
+          ],
+          "visitor_request": ""
+        },
+        "request_text": "what is the network architecture it used?",
+        "related_requests": [],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "input_preserved": true,
+        "supervisor_choice": null,
+        "contact_sources": {},
+        "retrieval_mode": "CUDA_DENSE_LEXICAL_CROSS_ENCODER",
+        "retrieval_s": 0.0571,
+        "partial": false,
+        "warning": null,
+        "error": null,
+        "seconds": 3.528,
+        "model_calls": 2,
+        "ended": false,
+        "pending": null,
+        "requests": [
+          {
+            "id": "552ad58bf3",
+            "person": "arash",
+            "status": "EXPIRED"
+          },
+          {
+            "id": "2ef9b1ebc2",
+            "person": "arash",
+            "status": "DECLINED"
+          },
+          {
+            "id": "83c387e8ea",
+            "person": "arash",
+            "status": "EXPIRED"
+          }
+        ]
+      }
+    },
+    {
+      "case": {
+        "index": 10,
+        "user": "how many layers it had?",
+        "passed": true,
+        "checks": {
+          "turn_completed": true,
+          "no_masked_warning": true,
+          "visitor_words_preserved": true,
+          "search_keeps_original_question": true,
+          "current_request_retained": true,
+          "visit_stays_open": true,
+          "answer_kind": true,
+          "caa_reference_retained": true,
+          "no_other_project_citations": true,
+          "no_other_project_answer": true,
+          "no_invented_layer_count": true
+        },
+        "seconds": 2.746,
+        "model_calls": 2,
+        "answer": "Not confirmed in the lab records: The number of layers in the network architecture is not specified in the available records.\n\nWould you like me to ask Dr. Yaser Fallah about that and bring back their answer?",
+        "resolved_question": "how many layers it had?\nReferenced subject: Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction\nReferenced visitor request: what is the network architecture it used?",
+        "sources": {},
+        "original_question": "how many layers it had?",
+        "reference_id": "PREVIOUS_REQUEST",
+        "request_text": "how many layers it had?",
+        "related_requests": [
+          "what is the network architecture it used?"
+        ],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "after_earlier_failure": true,
+        "contact_sources": {
+          "S2": "papers-caa-gmm:f4ca2483f802b3",
+          "S3": "papers-caa-gmm:522bc7f0e2a6e8",
+          "S4": "papers-caa-gmm:2fd82ac286f978"
+        },
+        "permission": "NOT_APPLICABLE",
+        "handoff": "OFFER:fallah",
+        "error": null,
+        "warning": null
+      },
+      "state": {
+        "basis": "NON_SUPPORTED",
+        "sources": {},
+        "receipt": null,
+        "permission": "NOT_APPLICABLE",
+        "handoff": "OFFER:fallah",
+        "resolved_question": "how many layers it had?\nReferenced subject: Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction\nReferenced visitor request: what is the network architecture it used?",
+        "focus_documents": [
+          "papers-caa-gmm"
+        ],
+        "original_question": "how many layers it had?",
+        "reference_id": "PREVIOUS_REQUEST",
+        "reference": {
+          "kind": "REQUEST",
+          "documents": [
+            "papers-caa-gmm"
+          ],
+          "titles": [
+            "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction"
+          ],
+          "visitor_request": "what is the network architecture it used?",
+          "related_requests": []
+        },
+        "request_text": "how many layers it had?",
+        "related_requests": [
+          "what is the network architecture it used?"
+        ],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "input_preserved": true,
+        "supervisor_choice": "H2",
+        "contact_sources": {
+          "S2": "papers-caa-gmm:f4ca2483f802b3",
+          "S3": "papers-caa-gmm:522bc7f0e2a6e8",
+          "S4": "papers-caa-gmm:2fd82ac286f978"
+        },
+        "retrieval_mode": "CUDA_DENSE_LEXICAL_CROSS_ENCODER",
+        "retrieval_s": 0.0626,
+        "partial": false,
+        "warning": null,
+        "error": null,
+        "seconds": 2.746,
+        "model_calls": 2,
+        "ended": false,
+        "pending": {
+          "id": "49bfb689eb",
+          "person": "fallah",
+          "name": "Dr. Yaser Fallah",
+          "question": "how many layers it had?\nReferenced visitor request: what is the network architecture it used?\nSubject: Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction",
+          "visitor_words": "how many layers it had?",
+          "discussion": [],
+          "documents": [
+            "papers-caa-gmm"
+          ],
+          "evidence": [
+            {
+              "source_id": "S2",
+              "document": "papers-caa-gmm",
+              "title": "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction",
+              "authority": [],
+              "origin": "RESOLVED_DOCUMENT"
+            },
+            {
+              "source_id": "S3",
+              "document": "papers-caa-gmm",
+              "title": "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction",
+              "authority": [],
+              "origin": "RESOLVED_DOCUMENT"
+            },
+            {
+              "source_id": "S4",
+              "document": "papers-caa-gmm",
+              "title": "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction",
+              "authority": [],
+              "origin": "RESOLVED_DOCUMENT"
+            }
+          ],
+          "status": "OFFERED",
+          "offer_text": "Would you like me to ask Dr. Yaser Fallah about that and bring back their answer?"
+        },
+        "requests": [
+          {
+            "id": "552ad58bf3",
+            "person": "arash",
+            "status": "EXPIRED"
+          },
+          {
+            "id": "2ef9b1ebc2",
+            "person": "arash",
+            "status": "DECLINED"
+          },
+          {
+            "id": "83c387e8ea",
+            "person": "arash",
+            "status": "EXPIRED"
+          },
+          {
+            "id": "49bfb689eb",
+            "person": "fallah",
+            "status": "OFFERED"
+          }
+        ]
+      }
+    },
+    {
+      "case": {
+        "index": 11,
+        "user": "whom should i ask that question then?",
+        "passed": false,
+        "checks": {
+          "turn_completed": true,
+          "no_masked_warning": true,
+          "visitor_words_preserved": true,
+          "search_keeps_original_question": true,
+          "current_request_retained": true,
+          "visit_stays_open": true,
+          "caa_reference_retained": true,
+          "no_other_project_citations": true,
+          "no_other_project_answer": true,
+          "relevant_offer": false,
+          "relevant_contact_source": true,
+          "unanswered_detail_retained": false
+        },
+        "seconds": 5.254,
+        "model_calls": 2,
+        "answer": "The paper 'Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction' was authored by Arash Raftari, Babak Ebrahimi Soorchaei, and Yaser P. Fallah. Both Dr. Arash Raftari and Dr. Yaser Fallah are listed as contacts in the document. The research details are covered in the paper, including the network architecture and evaluation metrics.\n\nIn this text test, your request to Dr. Yaser Fallah is submitted. Use /reply 49bfb689eb TEXT to simulate a reply.",
+        "resolved_question": "whom should i ask that question then?\nReferenced subject: Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction\nReferenced visitor request: how many layers it had?\nReferenced visitor request: what is the network architecture it used?",
+        "sources": {
+          "S2": "papers-caa-gmm:522bc7f0e2a6e8",
+          "S3": "papers-caa-gmm:f4ca2483f802b3",
+          "S4": "papers-caa-gmm:2fd82ac286f978"
+        },
+        "original_question": "whom should i ask that question then?",
+        "reference_id": "PREVIOUS_REQUEST",
+        "request_text": "whom should i ask that question then?",
+        "related_requests": [
+          "how many layers it had?",
+          "what is the network architecture it used?"
+        ],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "after_earlier_failure": true,
+        "contact_sources": {
+          "S2": "papers-caa-gmm:522bc7f0e2a6e8",
+          "S3": "papers-caa-gmm:f4ca2483f802b3",
+          "S4": "papers-caa-gmm:2fd82ac286f978"
+        },
+        "permission": "ACCEPT",
+        "handoff": "OFFER:arash",
+        "error": null,
+        "warning": null
+      },
+      "state": {
+        "basis": "LAB_SUPPORTED",
+        "sources": {
+          "S2": "papers-caa-gmm:522bc7f0e2a6e8",
+          "S3": "papers-caa-gmm:f4ca2483f802b3",
+          "S4": "papers-caa-gmm:2fd82ac286f978"
+        },
+        "receipt": {
+          "id": "49bfb689eb",
+          "person": "fallah",
+          "status": "SUBMITTED"
+        },
+        "permission": "ACCEPT",
+        "handoff": "OFFER:arash",
+        "resolved_question": "whom should i ask that question then?\nReferenced subject: Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction\nReferenced visitor request: how many layers it had?\nReferenced visitor request: what is the network architecture it used?",
+        "focus_documents": [
+          "papers-caa-gmm"
+        ],
+        "original_question": "whom should i ask that question then?",
+        "reference_id": "PREVIOUS_REQUEST",
+        "reference": {
+          "kind": "REQUEST",
+          "documents": [
+            "papers-caa-gmm"
+          ],
+          "titles": [
+            "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction"
+          ],
+          "visitor_request": "how many layers it had?",
+          "related_requests": [
+            "what is the network architecture it used?"
+          ]
+        },
+        "request_text": "whom should i ask that question then?",
+        "related_requests": [
+          "how many layers it had?",
+          "what is the network architecture it used?"
+        ],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "input_preserved": true,
+        "supervisor_choice": "H1",
+        "contact_sources": {
+          "S2": "papers-caa-gmm:522bc7f0e2a6e8",
+          "S3": "papers-caa-gmm:f4ca2483f802b3",
+          "S4": "papers-caa-gmm:2fd82ac286f978"
+        },
+        "retrieval_mode": "CUDA_DENSE_LEXICAL_CROSS_ENCODER",
+        "retrieval_s": 0.064,
+        "partial": false,
+        "warning": null,
+        "error": null,
+        "seconds": 5.254,
+        "model_calls": 2,
+        "ended": false,
+        "pending": null,
+        "requests": [
+          {
+            "id": "552ad58bf3",
+            "person": "arash",
+            "status": "EXPIRED"
+          },
+          {
+            "id": "2ef9b1ebc2",
+            "person": "arash",
+            "status": "DECLINED"
+          },
+          {
+            "id": "83c387e8ea",
+            "person": "arash",
+            "status": "EXPIRED"
+          },
+          {
+            "id": "49bfb689eb",
+            "person": "fallah",
+            "status": "SUBMITTED"
+          }
+        ]
+      }
+    },
+    {
+      "case": {
+        "index": 12,
+        "user": "no",
+        "passed": false,
+        "checks": {
+          "turn_completed": true,
+          "no_masked_warning": true,
+          "visitor_words_preserved": true,
+          "search_keeps_original_question": true,
+          "visit_stays_open": true,
+          "offer_existed": false,
+          "declined_not_ended": false,
+          "no_rag_on_pure_decline": false,
+          "no_repeated_answer": false
+        },
+        "seconds": 2.511,
+        "model_calls": 2,
+        "answer": "I'm here if you have more questions.",
+        "resolved_question": "no\nReferenced subject: Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction\nReferenced visitor request: whom should i ask that question then?\nReferenced visitor request: how many layers it had?",
+        "sources": {},
+        "original_question": "no",
+        "reference_id": "PREVIOUS_REQUEST",
+        "request_text": "no",
+        "related_requests": [
+          "whom should i ask that question then?",
+          "how many layers it had?"
+        ],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "after_earlier_failure": true,
+        "contact_sources": {},
+        "permission": "NOT_APPLICABLE",
+        "handoff": "NONE",
+        "error": null,
+        "warning": null
+      },
+      "state": {
+        "basis": null,
+        "sources": {},
+        "receipt": null,
+        "permission": "NOT_APPLICABLE",
+        "handoff": "NONE",
+        "resolved_question": "no\nReferenced subject: Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction\nReferenced visitor request: whom should i ask that question then?\nReferenced visitor request: how many layers it had?",
+        "focus_documents": [
+          "papers-caa-gmm"
+        ],
+        "original_question": "no",
+        "reference_id": "PREVIOUS_REQUEST",
+        "reference": {
+          "kind": "REQUEST",
+          "documents": [
+            "papers-caa-gmm"
+          ],
+          "titles": [
+            "Context-aware Attention-based Gaussian Mixture Models for Vehicular Trajectory Prediction"
+          ],
+          "visitor_request": "whom should i ask that question then?",
+          "related_requests": [
+            "how many layers it had?"
+          ]
+        },
+        "request_text": "no",
+        "related_requests": [
+          "whom should i ask that question then?",
+          "how many layers it had?"
+        ],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "input_preserved": true,
+        "supervisor_choice": null,
+        "contact_sources": {},
+        "retrieval_mode": "CUDA_DENSE_LEXICAL_CROSS_ENCODER",
+        "retrieval_s": 0.0608,
+        "partial": false,
+        "warning": null,
+        "error": null,
+        "seconds": 2.511,
+        "model_calls": 2,
+        "ended": false,
+        "pending": null,
+        "requests": [
+          {
+            "id": "552ad58bf3",
+            "person": "arash",
+            "status": "EXPIRED"
+          },
+          {
+            "id": "2ef9b1ebc2",
+            "person": "arash",
+            "status": "DECLINED"
+          },
+          {
+            "id": "83c387e8ea",
+            "person": "arash",
+            "status": "EXPIRED"
+          },
+          {
+            "id": "49bfb689eb",
+            "person": "fallah",
+            "status": "SUBMITTED"
+          }
+        ]
+      }
+    },
+    {
+      "case": {
+        "index": 13,
+        "user": "Can you give me a simple pizza recipe?",
+        "passed": true,
+        "checks": {
+          "turn_completed": true,
+          "no_masked_warning": true,
+          "visitor_words_preserved": true,
+          "search_keeps_original_question": true,
+          "current_request_retained": true,
+          "visit_stays_open": true,
+          "answer_kind": true,
+          "no_unrequested_offer": true,
+          "no_false_lab_attribution": true
+        },
+        "seconds": 3.427,
+        "model_calls": 2,
+        "answer": "From general knowledge, not the lab records: I cannot provide a pizza recipe as it is outside the scope of the Connected and Autonomous Vehicle Research Lab's documented research and records.",
+        "resolved_question": "Can you give me a simple pizza recipe?",
+        "sources": {},
+        "original_question": "Can you give me a simple pizza recipe?",
+        "reference_id": "NONE",
+        "request_text": "Can you give me a simple pizza recipe?",
+        "related_requests": [],
+        "request_documents": [],
+        "after_earlier_failure": true,
+        "contact_sources": {},
+        "permission": "NOT_APPLICABLE",
+        "handoff": "NONE",
+        "error": null,
+        "warning": null
+      },
+      "state": {
+        "basis": "NON_SUPPORTED",
+        "sources": {},
+        "receipt": null,
+        "permission": "NOT_APPLICABLE",
+        "handoff": "NONE",
+        "resolved_question": "Can you give me a simple pizza recipe?",
+        "focus_documents": [],
+        "original_question": "Can you give me a simple pizza recipe?",
+        "reference_id": "NONE",
+        "reference": null,
+        "request_text": "Can you give me a simple pizza recipe?",
+        "related_requests": [],
+        "request_documents": [],
+        "input_preserved": true,
+        "supervisor_choice": null,
+        "contact_sources": {},
+        "retrieval_mode": "CUDA_DENSE_LEXICAL_CROSS_ENCODER",
+        "retrieval_s": 0.0466,
+        "partial": false,
+        "warning": null,
+        "error": null,
+        "seconds": 3.427,
+        "model_calls": 2,
+        "ended": false,
+        "pending": null,
+        "requests": [
+          {
+            "id": "552ad58bf3",
+            "person": "arash",
+            "status": "EXPIRED"
+          },
+          {
+            "id": "2ef9b1ebc2",
+            "person": "arash",
+            "status": "DECLINED"
+          },
+          {
+            "id": "83c387e8ea",
+            "person": "arash",
+            "status": "EXPIRED"
+          },
+          {
+            "id": "49bfb689eb",
+            "person": "fallah",
+            "status": "SUBMITTED"
+          }
+        ]
+      }
+    },
+    {
+      "case": {
+        "index": 14,
+        "user": "Thank you, that is all. Goodbye.",
+        "passed": true,
+        "checks": {
+          "turn_completed": true,
+          "no_masked_warning": true,
+          "visitor_words_preserved": true,
+          "search_keeps_original_question": true,
+          "visit_ended": true
+        },
+        "seconds": 2.848,
+        "model_calls": 2,
+        "answer": "Goodbye, Arash.",
+        "resolved_question": "Thank you, that is all. Goodbye.",
+        "sources": {},
+        "original_question": "Thank you, that is all. Goodbye.",
+        "reference_id": "NONE",
+        "request_text": "Thank you, that is all. Goodbye.",
+        "related_requests": [],
+        "request_documents": [],
+        "after_earlier_failure": true,
+        "contact_sources": {},
+        "permission": "NOT_APPLICABLE",
+        "handoff": "NONE",
+        "error": null,
+        "warning": null
+      },
+      "state": {
+        "basis": null,
+        "sources": {},
+        "receipt": null,
+        "permission": "NOT_APPLICABLE",
+        "handoff": "NONE",
+        "resolved_question": "Thank you, that is all. Goodbye.",
+        "focus_documents": [],
+        "original_question": "Thank you, that is all. Goodbye.",
+        "reference_id": "NONE",
+        "reference": null,
+        "request_text": "Thank you, that is all. Goodbye.",
+        "related_requests": [],
+        "request_documents": [],
+        "input_preserved": true,
+        "supervisor_choice": null,
+        "contact_sources": {},
+        "retrieval_mode": "CUDA_DENSE_LEXICAL_CROSS_ENCODER",
+        "retrieval_s": 0.0475,
+        "partial": false,
+        "warning": null,
+        "error": null,
+        "seconds": 2.848,
+        "model_calls": 2,
+        "ended": true,
+        "pending": null,
+        "requests": [
+          {
+            "id": "552ad58bf3",
+            "person": "arash",
+            "status": "EXPIRED"
+          },
+          {
+            "id": "2ef9b1ebc2",
+            "person": "arash",
+            "status": "DECLINED"
+          },
+          {
+            "id": "83c387e8ea",
+            "person": "arash",
+            "status": "EXPIRED"
+          },
+          {
+            "id": "49bfb689eb",
+            "person": "fallah",
+            "status": "SUBMITTED"
+          }
+        ]
+      }
+    },
+    {
+      "case": {
+        "index": 15,
+        "user": "Who can confirm current hiring opportunities?",
+        "passed": true,
+        "checks": {
+          "turn_completed": true,
+          "no_masked_warning": true,
+          "visitor_words_preserved": true,
+          "search_keeps_original_question": true,
+          "current_request_retained": true,
+          "visit_stays_open": true,
+          "relevant_offer": true
+        },
+        "seconds": 2.936,
+        "model_calls": 1,
+        "answer": "Dr. Yaser Fallah is the designated contact for CAVREL hiring, including current openings and funding opportunities. He holds authority over lab hiring and budgets.\n\nWould you like me to ask Dr. Yaser Fallah about that and bring back their answer?",
+        "resolved_question": "Who can confirm current hiring opportunities?",
+        "sources": {
+          "S2": "operations-lab-administration:25828b276a9689",
+          "S7": "operations-lab-administration:de98ef18e4a6b8"
+        },
+        "original_question": "Who can confirm current hiring opportunities?",
+        "reference_id": "NONE",
+        "request_text": "Who can confirm current hiring opportunities?",
+        "related_requests": [],
+        "request_documents": [],
+        "after_earlier_failure": false,
+        "contact_sources": {
+          "S2": "operations-lab-administration:25828b276a9689",
+          "S7": "operations-lab-administration:de98ef18e4a6b8"
+        },
+        "permission": "NOT_APPLICABLE",
+        "handoff": "OFFER:fallah",
+        "error": null,
+        "warning": null
+      },
+      "state": {
+        "basis": "LAB_SUPPORTED",
+        "sources": {
+          "S2": "operations-lab-administration:25828b276a9689",
+          "S7": "operations-lab-administration:de98ef18e4a6b8"
+        },
+        "receipt": null,
+        "permission": "NOT_APPLICABLE",
+        "handoff": "OFFER:fallah",
+        "resolved_question": "Who can confirm current hiring opportunities?",
+        "focus_documents": [
+          "operations-lab-administration"
+        ],
+        "original_question": "Who can confirm current hiring opportunities?",
+        "reference_id": "NONE",
+        "reference": null,
+        "request_text": "Who can confirm current hiring opportunities?",
+        "related_requests": [],
+        "request_documents": [],
+        "input_preserved": true,
+        "supervisor_choice": "H1",
+        "contact_sources": {
+          "S2": "operations-lab-administration:25828b276a9689",
+          "S7": "operations-lab-administration:de98ef18e4a6b8"
+        },
+        "retrieval_mode": "CUDA_DENSE_LEXICAL_CROSS_ENCODER",
+        "retrieval_s": 0.0609,
+        "partial": false,
+        "warning": null,
+        "error": null,
+        "seconds": 2.936,
+        "model_calls": 1,
+        "ended": false,
+        "pending": {
+          "id": "dbe6df70d8",
+          "person": "fallah",
+          "name": "Dr. Yaser Fallah",
+          "question": "Who can confirm current hiring opportunities?\nSubject: CAVREL administration and current opportunities",
+          "visitor_words": "Who can confirm current hiring opportunities?",
+          "discussion": [],
+          "documents": [
+            "operations-lab-administration"
+          ],
+          "evidence": [
+            {
+              "source_id": "S2",
+              "document": "operations-lab-administration",
+              "title": "CAVREL administration and current opportunities",
+              "authority": [
+                "lab_funding",
+                "lab_hiring"
+              ],
+              "origin": "CURRENT_QUERY"
+            },
+            {
+              "source_id": "S7",
+              "document": "operations-lab-administration",
+              "title": "CAVREL administration and current opportunities",
+              "authority": [
+                "lab_funding",
+                "lab_hiring",
+                "lab_partnership"
+              ],
+              "origin": "SAME_DOCUMENT_SECTION"
+            }
+          ],
+          "status": "OFFERED",
+          "offer_text": "Would you like me to ask Dr. Yaser Fallah about that and bring back their answer?"
+        },
+        "requests": [
+          {
+            "id": "dbe6df70d8",
+            "person": "fallah",
+            "status": "OFFERED"
+          }
+        ]
+      }
+    },
+    {
+      "case": {
+        "index": 16,
+        "user": "Please ask him. Also, what is CAA-GMM?",
+        "passed": true,
+        "checks": {
+          "turn_completed": true,
+          "no_masked_warning": true,
+          "visitor_words_preserved": true,
+          "search_keeps_original_question": true,
+          "current_request_retained": true,
+          "visit_stays_open": true,
+          "answer_kind": true,
+          "expected_source": true,
+          "caa_reference_retained": true,
+          "no_other_project_citations": true,
+          "no_other_project_answer": true,
+          "submitted": true
+        },
+        "seconds": 4.675,
+        "model_calls": 2,
+        "answer": "CAA-GMM is a context-aware attention-based Gaussian Mixture Model used for vehicular trajectory prediction. It combines probabilistic motion modes with scene and interaction attention, forecasting multiple plausible trajectories using rasterized context and motion history. Evaluations on nuScenes and Argoverse 2 show performance metrics, with an ablation model (CA-GMM) removing attention modules to assess impact.\n\nIn this text test, your request to Dr. Yaser Fallah is submitted. Use /reply dbe6df70d8 TEXT to simulate a reply.",
+        "resolved_question": "Please ask him. Also, what is CAA-GMM?",
+        "sources": {
+          "S2": "papers-caa-gmm:522bc7f0e2a6e8",
+          "S3": "papers-caa-gmm:2fd82ac286f978",
+          "S4": "papers-caa-gmm:f4ca2483f802b3"
+        },
+        "original_question": "Please ask him. Also, what is CAA-GMM?",
+        "reference_id": "NONE",
+        "request_text": "Please ask him. Also, what is CAA-GMM?",
+        "related_requests": [],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "after_earlier_failure": false,
+        "contact_sources": {
+          "S2": "papers-caa-gmm:522bc7f0e2a6e8",
+          "S3": "papers-caa-gmm:2fd82ac286f978",
+          "S4": "papers-caa-gmm:f4ca2483f802b3"
+        },
+        "permission": "ACCEPT",
+        "handoff": "ASK:arash",
+        "error": null,
+        "warning": null
+      },
+      "state": {
+        "basis": "LAB_SUPPORTED",
+        "sources": {
+          "S2": "papers-caa-gmm:522bc7f0e2a6e8",
+          "S3": "papers-caa-gmm:2fd82ac286f978",
+          "S4": "papers-caa-gmm:f4ca2483f802b3"
+        },
+        "receipt": {
+          "id": "dbe6df70d8",
+          "person": "fallah",
+          "status": "SUBMITTED"
+        },
+        "permission": "ACCEPT",
+        "handoff": "ASK:arash",
+        "resolved_question": "Please ask him. Also, what is CAA-GMM?",
+        "focus_documents": [
+          "papers-caa-gmm"
+        ],
+        "original_question": "Please ask him. Also, what is CAA-GMM?",
+        "reference_id": "NONE",
+        "reference": null,
+        "request_text": "Please ask him. Also, what is CAA-GMM?",
+        "related_requests": [],
+        "request_documents": [
+          "papers-caa-gmm"
+        ],
+        "input_preserved": true,
+        "supervisor_choice": "H1",
+        "contact_sources": {
+          "S2": "papers-caa-gmm:522bc7f0e2a6e8",
+          "S3": "papers-caa-gmm:2fd82ac286f978",
+          "S4": "papers-caa-gmm:f4ca2483f802b3"
+        },
+        "retrieval_mode": "CUDA_DENSE_LEXICAL_CROSS_ENCODER",
+        "retrieval_s": 0.0546,
+        "partial": false,
+        "warning": null,
+        "error": null,
+        "seconds": 4.675,
+        "model_calls": 2,
+        "ended": false,
+        "pending": null,
+        "requests": [
+          {
+            "id": "dbe6df70d8",
+            "person": "fallah",
+            "status": "SUBMITTED"
+          }
+        ]
+      }
+    }
+  ]
+}

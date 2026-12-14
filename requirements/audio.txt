@@ -1,0 +1,16 @@
+# Explicit non-GPU support packages. setup.py installs the two supplied GPU
+# wheels, faster-whisper and Piper separately without resolving CPU ORT.
+numpy==1.26.4
+scipy==1.15.3
+opencv-python==4.11.0.86
+PyYAML==6.0.3
+av==17.1.0
+tokenizers==0.22.2
+huggingface_hub==0.36.2
+soundfile==0.14.0
+coloredlogs==15.0.1
+flatbuffers==25.12.19
+packaging==26.3
+protobuf==7.36.1
+pathvalidate==3.3.1
+tqdm==4.70.1

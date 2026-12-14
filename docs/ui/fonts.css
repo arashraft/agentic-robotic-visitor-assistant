@@ -1,0 +1,7 @@
+/* Bundled SIL Open Font License fonts. Embedded by build_guide.py for offline use. */
+@font-face {font-family:"Lora";font-style:normal;font-weight:400;font-display:swap;src:url("../assets/fonts/Lora_400Regular.woff") format("woff");}
+@font-face {font-family:"Lora";font-style:italic;font-weight:400;font-display:swap;src:url("../assets/fonts/Lora_400Regular_Italic.woff") format("woff");}
+@font-face {font-family:"IBM Plex Sans";font-style:normal;font-weight:400;font-display:swap;src:url("../assets/fonts/IBMPlexSans_400Regular.woff") format("woff");}
+@font-face {font-family:"IBM Plex Sans";font-style:normal;font-weight:700;font-display:swap;src:url("../assets/fonts/IBMPlexSans_700Bold.woff") format("woff");}
+@font-face {font-family:"IBM Plex Sans";font-style:italic;font-weight:400;font-display:swap;src:url("../assets/fonts/IBMPlexSans_400Regular_Italic.woff") format("woff");}
+@font-face {font-family:"DM Mono";font-style:normal;font-weight:400;font-display:swap;src:url("../assets/fonts/DMMono_400Regular.woff") format("woff");}

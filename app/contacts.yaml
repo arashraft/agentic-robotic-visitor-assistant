@@ -1,0 +1,10 @@
+schema: 1
+people:
+  arash:
+    name: Dr. Arash Raftari
+    aliases: [Arash, Arash Raftari]
+    profile_documents: [people-arash-raftari]
+  fallah:
+    name: Dr. Yaser Fallah
+    aliases: [Fallah, Yaser, Yaser Fallah]
+    profile_documents: [lab-fallah-research, operations-lab-administration]

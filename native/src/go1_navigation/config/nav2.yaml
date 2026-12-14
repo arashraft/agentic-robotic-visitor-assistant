@@ -1,0 +1,341 @@
+planner_server:
+  ros__parameters:
+    use_sim_time: false
+    expected_planner_frequency: 3.0
+    planner_plugins:
+    - GridBased
+    GridBased:
+      plugin: nav2_smac_planner/SmacPlanner2D
+      tolerance: 0.25
+      allow_unknown: false
+      max_iterations: 100000
+      max_on_approach_iterations: 1000
+      max_planning_time: 0.2
+      cost_travel_multiplier: 2.0
+      smoother:
+        max_iterations: 100
+        w_smooth: 0.3
+        w_data: 0.2
+        tolerance: 1.0e-10
+controller_server:
+  ros__parameters:
+    use_sim_time: false
+    controller_frequency: 20.0
+    odom_topic: /go1_nav5/odom
+    min_x_velocity_threshold: 0.001
+    min_y_velocity_threshold: 0.001
+    min_theta_velocity_threshold: 0.001
+    failure_tolerance: 1.0
+    progress_checker_plugin: progress_checker
+    goal_checker_plugins:
+    - goal_checker
+    - waypoint_checker
+    - human_checker
+    controller_plugins:
+    - FollowPath
+    - FollowHuman
+    progress_checker:
+      plugin: nav2_controller::SimpleProgressChecker
+      required_movement_radius: 0.05
+      movement_time_allowance: 15.0
+    goal_checker:
+      plugin: nav2_controller::SimpleGoalChecker
+      xy_goal_tolerance: 0.3
+      yaw_goal_tolerance: 3.142
+      stateful: true
+    waypoint_checker:
+      plugin: nav2_controller::SimpleGoalChecker
+      xy_goal_tolerance: 0.1
+      yaw_goal_tolerance: 3.142
+      stateful: true
+    FollowPath:
+      plugin: nav2_mppi_controller::MPPIController
+      motion_model: Omni
+      time_steps: 40
+      model_dt: 0.05
+      batch_size: 500
+      iteration_count: 1
+      vx_std: 0.25
+      vy_std: 0.18
+      wz_std: 0.45
+      vx_max: 0.6
+      vx_min: -0.3
+      vy_max: 0.3
+      wz_max: 0.9
+      prune_distance: 2.5
+      transform_tolerance: 0.1
+      temperature: 0.3
+      gamma: 0.015
+      visualize: false
+      regenerate_noises: false
+      retry_attempt_limit: 1
+      critics:
+      - ConstraintCritic
+      - CostCritic
+      - GoalCritic
+      - PathAlignCritic
+      - PathFollowCritic
+      - PathAngleCritic
+      - PreferForwardCritic
+      ConstraintCritic:
+        enabled: true
+        cost_power: 1
+        cost_weight: 4.0
+      CostCritic:
+        enabled: true
+        cost_power: 1
+        cost_weight: 3.81
+        critical_cost: 300.0
+        consider_footprint: true
+        collision_cost: 1000000.0
+        near_goal_distance: 0.5
+      GoalCritic:
+        enabled: true
+        cost_power: 1
+        cost_weight: 5.0
+        threshold_to_consider: 1.2
+      PathAlignCritic:
+        enabled: true
+        cost_power: 1
+        cost_weight: 8.0
+        max_path_occupancy_ratio: 0.05
+        trajectory_point_step: 4
+        threshold_to_consider: 0.4
+        offset_from_furthest: 8
+        use_path_orientations: false
+      PathFollowCritic:
+        enabled: true
+        cost_power: 1
+        cost_weight: 5.0
+        offset_from_furthest: 5
+        threshold_to_consider: 1.2
+      PathAngleCritic:
+        enabled: true
+        cost_power: 1
+        cost_weight: 2.0
+        offset_from_furthest: 4
+        threshold_to_consider: 0.4
+        max_angle_to_furthest: 1.0
+        forward_preference: true
+      PreferForwardCritic:
+        enabled: true
+        cost_power: 1
+        cost_weight: 2.0
+        threshold_to_consider: 0.4
+    human_checker:
+      plugin: nav2_controller::SimpleGoalChecker
+      xy_goal_tolerance: 0.1
+      yaw_goal_tolerance: 0.15
+      stateful: false
+    FollowHuman:
+      plugin: nav2_mppi_controller::MPPIController
+      motion_model: Omni
+      time_steps: 40
+      model_dt: 0.05
+      batch_size: 500
+      iteration_count: 1
+      vx_std: 0.25
+      vy_std: 0.18
+      wz_std: 0.45
+      vx_max: 0.6
+      vx_min: -0.3
+      vy_max: 0.3
+      wz_max: 0.9
+      prune_distance: 2.5
+      transform_tolerance: 0.1
+      temperature: 0.3
+      gamma: 0.015
+      visualize: false
+      regenerate_noises: false
+      retry_attempt_limit: 1
+      critics:
+      - ConstraintCritic
+      - CostCritic
+      - GoalCritic
+      - GoalAngleCritic
+      - PathAlignCritic
+      - PathFollowCritic
+      - PathAngleCritic
+      - PreferForwardCritic
+      ConstraintCritic:
+        enabled: true
+        cost_power: 1
+        cost_weight: 4.0
+      CostCritic:
+        enabled: true
+        cost_power: 1
+        cost_weight: 3.81
+        critical_cost: 300.0
+        consider_footprint: true
+        collision_cost: 1000000.0
+        near_goal_distance: 0.5
+      GoalCritic:
+        enabled: true
+        cost_power: 1
+        cost_weight: 5.0
+        threshold_to_consider: 1.2
+      PathAlignCritic:
+        enabled: true
+        cost_power: 1
+        cost_weight: 8.0
+        max_path_occupancy_ratio: 0.05
+        trajectory_point_step: 4
+        threshold_to_consider: 0.4
+        offset_from_furthest: 8
+        use_path_orientations: true
+      PathFollowCritic:
+        enabled: true
+        cost_power: 1
+        cost_weight: 5.0
+        offset_from_furthest: 5
+        threshold_to_consider: 1.2
+      PathAngleCritic:
+        enabled: false
+        cost_power: 1
+        cost_weight: 2.0
+        offset_from_furthest: 4
+        threshold_to_consider: 0.4
+        max_angle_to_furthest: 1.0
+        forward_preference: true
+      PreferForwardCritic:
+        enabled: true
+        cost_power: 1
+        cost_weight: 1.0
+        threshold_to_consider: 0.4
+      GoalAngleCritic:
+        enabled: true
+        cost_power: 1
+        cost_weight: 8.0
+        threshold_to_consider: 3.0
+local_costmap:
+  local_costmap:
+    ros__parameters:
+      use_sim_time: false
+      global_frame: go1_odom
+      robot_base_frame: go1_base_footprint
+      transform_tolerance: 0.15
+      resolution: 0.05
+      update_frequency: 10.0
+      publish_frequency: 5.0
+      track_unknown_space: true
+      always_send_full_costmap: true
+      plugins:
+      - static_layer
+      - inflation_layer
+      static_layer:
+        plugin: nav2_costmap_2d::StaticLayer
+        map_topic: /go1_nav5/world_map
+        map_subscribe_transient_local: true
+        first_map_only: false
+        use_maximum: false
+      inflation_layer:
+        plugin: nav2_costmap_2d::InflationLayer
+        cost_scaling_factor: 4.0
+        inflation_radius: 0.8
+      rolling_window: true
+      width: 6
+      height: 6
+      footprint: '[[0.4, 0.3], [0.4, -0.3], [-0.4, -0.3], [-0.4, 0.3]]'
+      footprint_padding: 0.04
+global_costmap:
+  global_costmap:
+    ros__parameters:
+      use_sim_time: false
+      global_frame: go1_odom
+      robot_base_frame: go1_base_footprint
+      transform_tolerance: 0.15
+      resolution: 0.05
+      update_frequency: 5.0
+      publish_frequency: 2.0
+      track_unknown_space: true
+      always_send_full_costmap: true
+      plugins:
+      - static_layer
+      - inflation_layer
+      static_layer:
+        plugin: nav2_costmap_2d::StaticLayer
+        map_topic: /go1_nav5/world_map
+        map_subscribe_transient_local: true
+        first_map_only: false
+        use_maximum: false
+      inflation_layer:
+        plugin: nav2_costmap_2d::InflationLayer
+        cost_scaling_factor: 4.0
+        inflation_radius: 0.8
+      rolling_window: false
+      robot_radius: 0.5860575509783138
+      footprint_padding: 0.0
+behavior_server:
+  ros__parameters:
+    use_sim_time: false
+    costmap_topic: local_costmap/costmap_raw
+    footprint_topic: local_costmap/published_footprint
+    cycle_frequency: 20.0
+    behavior_plugins:
+    - spin
+    global_frame: go1_odom
+    robot_base_frame: go1_base_footprint
+    transform_tolerance: 0.15
+    simulate_ahead_time: 1.5
+    max_rotational_vel: 0.9
+    min_rotational_vel: 0.35
+    rotational_acc_lim: 1.5
+    spin:
+      plugin: nav2_behaviors/Spin
+velocity_smoother:
+  ros__parameters:
+    use_sim_time: false
+    smoothing_frequency: 50.0
+    scale_velocities: true
+    feedback: OPEN_LOOP
+    max_velocity:
+    - 0.6
+    - 0.3
+    - 0.9
+    min_velocity:
+    - -0.3
+    - -0.3
+    - -0.9
+    max_accel:
+    - 0.6
+    - 0.5
+    - 1.5
+    max_decel:
+    - -0.8
+    - -0.8
+    - -1.6
+    odom_topic: /go1_nav5/odom
+    odom_duration: 0.1
+    deadband_velocity:
+    - 0.0
+    - 0.0
+    - 0.0
+    velocity_timeout: 0.2
+live_world:
+  ros__parameters:
+    use_sim_time: false
+    raw_cloud: /zed/zed_node/point_cloud/cloud_registered
+    depth_max_age: 0.5
+    odom_max_age: 0.3
+    half_length: 0.44
+    half_width: 0.33999999999999997
+    speed: 0.6
+    side_speed: 0.3
+    reverse_speed: 0.3
+    yaw_speed: 0.9
+    range: 3.0
+    obstacle_height: 0.1
+    history: 3.0
+    forward_history: 0.3
+    cloud_stride: 3
+lifecycle_manager:
+  ros__parameters:
+    use_sim_time: false
+    autostart: false
+    bond_timeout: 4.0
+    attempt_respawn_reconnection: false
+    node_names:
+    - planner_server
+    - controller_server
+    - behavior_server
+    - velocity_smoother
