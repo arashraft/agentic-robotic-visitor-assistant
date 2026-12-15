@@ -2,6 +2,10 @@
 
 A **Unitree Go1 EDU visitor assistant for a research lab**: ask a question aloud, get an answer from reviewed lab documents, or authorize the robot to consult a human supervisor and bring back a confirmed reply. This repository contains the software that connects that conversation to the people and movement around it.
 
+## [Open the interactive project website →](https://arashraft.github.io/agentic-robotic-visitor-assistant/)
+
+Explore the project architecture, detailed dialogue engine, knowledge base, installation guide, and instructions for modifying or extending each module. The website includes interactive diagrams, searchable source code, and module navigation.
+
 The project brings together conversation and physical interaction. It connects a local language model with speech, document retrieval, person recognition and navigation on a **Jetson AGX Orin running ROS 2 Humble**. The code covers the complete interaction: noticing a request, approaching a person, holding a conversation, consulting someone else when authorized, and delivering the result.
 
 The main design challenge is keeping that interaction coherent as the robot changes location and speaking partner. It must remember whose question it is carrying, which person was selected to answer it, what the visitor authorized, and which messages have actually been delivered. Those responsibilities shape the dialogue engine, mission logic and identity checks throughout the project.
@@ -158,11 +162,11 @@ This is a project-specific robot implementation with an expected `/mnt/nvme` lay
 
 ## Browse the documentation interactively
 
-Open [docs/index.html](docs/index.html) in a browser for interactive architecture diagrams, module navigation, searchable source and copyable commands. The guide works offline. The Markdown pages provide the same project documentation directly in the repository.
+Visit the [interactive project guide](https://arashraft.github.io/agentic-robotic-visitor-assistant/) for interactive architecture diagrams, module navigation, searchable source and copyable commands. For an offline copy, download or clone this repository and open `docs/index.html` in your browser. The Markdown pages provide the same project documentation directly in the repository.
 
 ## Demonstration video
 
-**Soon to be published.** The demonstration will show a visitor conversation, supervisor consultation and return to the visitor. [Open the demonstration page](docs/demo-video.md).
+**Soon to be published.** The demonstration will show a visitor conversation, supervisor consultation and return to the visitor. [Open the demonstration page](https://arashraft.github.io/agentic-robotic-visitor-assistant/#demo-video).
 
 ## License
 
